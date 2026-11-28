@@ -1,0 +1,38 @@
+執行時間: 2026-11-28 22:59 UTC
+上次記錄 ID: 2026-11-28_117695820000000000 (SHA: 24cad8ce65da6e57d49fcdca4336c3af25d0d758)
+
+【步驟 1 - 讀取上次 ID】
+成功：上次貼文 ID = 117695820000000000 (2026-11-28，約 19:03 UTC / 14:03 PM EST)
+這是由 run2 設定的近似 ID，對應 Shannon Bream/AI 術語/SEC 貼文 (~2:03 PM EST)
+
+【步驟 2 - 抓取最新貼文】
+方法 A（truthsocial.com RSS/API）: 被 egress proxy 封鎖 (HTTP 403)
+方法 B（WebSearch）: 成功執行多次搜尋
+方法 C（thetrumparchive.com / trumpstruth.org）: 被 egress proxy 封鎖 (ENOTFOUND)
+
+搜尋結果摘要:
+- trumpstruth.org 顯示 Nov 28 最高 status 為 43770（11:10 AM EST 影片貼文）
+- WebSearch 找到 Nov 28 貼文：
+  * 09:21-09:23 AM EST: 多張 East Potomac 淹水圖片（ID ~117694512-117694516）→ 已在 run2 中記錄
+  * 09:23 AM EST: "Trash Island/Act of God" 貼文 (ID: 117694516326406752) → 已在 run2 中記錄
+  * 11:10 AM EST: 影片貼文 → 已在 run2 中記錄（近似 ID 117695820000000000）
+  * ~14:03 EST: Shannon Bream/AI/SEC 貼文 (ID: 117695820000000000 近似) → 已在 run2 中記錄
+- 未找到任何 ID > 117695820000000000 的新貼文
+- 2:03 PM EST 之後（即 19:03 UTC 後至 22:59 UTC）無新貼文發現
+
+【步驟 3 - 比較結果】
+所有確認貼文 ID 均 <= last_seen_id (117695820000000000)
+無新貼文需要處理
+
+【步驟 4-6 - 分析 / 上傳 / 推播】
+跳過 — 無新貼文
+
+【結論】
+本次執行未發現新貼文，state/last_seen_id.txt 維持不變。
+Telegram 推播: 未執行（無新貼文）
+LINE 通知: 未執行（無新貼文）
+
+資料來源限制:
+- truthsocial.com: 被 egress proxy 封鎖
+- 多數新聞聚合器網站: 被 egress proxy 封鎖 (ENOTFOUND)
+- 只能透過 WebSearch 取得間接資訊
