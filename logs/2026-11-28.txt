@@ -88,3 +88,47 @@ WebSearch 資訊摘要（僅供參考，非確認新貼文）:
   - 額外 5 則圖片貼文（43756-43760）ID 未確認
   - Nov 28 貼文：未找到
   - 新 last_seen_id: 2026-11-27_117690636694612578
+
+---
+## 第三次執行（本次）
+
+**執行時間：** 2026-11-28 UTC（晚間）
+
+步驟 1 - 讀取上次 ID:
+  上次記錄: 2026-11-28_117695820000000000 (SHA: 24cad8ce65da6e57d49fcdca4336c3af25d0d758)
+  狀態: 成功
+
+步驟 2 - 抓取貼文:
+  方法 A (truthsocial.com): 失敗 - 網路封鎖 (ENOTFOUND)
+  方法 B (WebSearch): 執行
+  方法 C (thetrumparchive.com): 失敗 - 網路封鎖 (ENOTFOUND)
+  trumpstruth.org: 失敗 - 網路封鎖 (ENOTFOUND)
+  trumpalert.app / kadoa.com / presidency.ucsb.edu: 失敗 - 網路封鎖
+
+步驟 3 - 比較結果:
+  上次 ID: 117695820000000000 (Nov 28, 2:03 PM EST)
+  WebSearch 顯示 Nov 28 貼文:
+    - 9:21-9:22 AM EST: 多則圖片貼文（洪水）→ 已在前次執行捕獲 (117694516326406752)
+    - 11:10 AM EST: 影片貼文 "There you go. Nice. Between that." → 已在前次執行捕獲範圍
+    - 2:03 PM EST: AI/SEC/Shannon Bream 貼文 → 已捕獲 (117695820000000000)
+    - kadoa.com 額外標記：同一篇 AI/SEC 貼文也被計為「提及 Fox News」
+    - 傍晚/晚間新貼文：未找到
+  "China Loving WSJ" 攻擊貼文：確認為 2025 年舊貼文（搜尋結果標示 579 天前），非 Nov 28 新貼文
+  結論: 無新貼文（last_seen_id 之後無更新）
+
+步驟 5 - GitHub 上傳:
+  無新內容需上傳
+
+步驟 6 - Telegram 重試（前次執行失敗）:
+  嘗試推播已捕獲的 Nov 28 兩則貼文
+  結果: 失敗 - api.telegram.org:443 被 proxy 拒絕 (HTTP 403, connect_rejected)
+  Telegram 推播持續被 egress 政策封鎖
+
+步驟 7 - LINE:
+  前次執行已透過 git push 觸發 GitHub Actions，LINE 推播由 workflow 處理
+
+---
+本次執行結果: 無新貼文
+  - last_seen_id 維持: 2026-11-28_117695820000000000
+  - Telegram 推播: 持續失敗（proxy 封鎖）
+  - 建議: 在 session 設定中允許 api.telegram.org 的 egress 連線
