@@ -1,0 +1,43 @@
+# Trump Truth Social 監控日誌 - 2026-11-29
+
+## 執行時間
+2026-11-29T03:55:59Z
+
+## 上次記錄貼文 ID
+2026-11-28_117695820000000000
+
+## 搜尋結果摘要
+
+### 直接存取（全部失敗 - 網路限制）
+- truthsocial.com：ENOTFOUND（網路限制）
+- thetrumparchive.com：ENOTFOUND（網路限制）
+- kadoa.com：ENOTFOUND（網路限制）
+- trumpalert.app：ENOTFOUND（網路限制）
+- yahoo.com：ENOTFOUND（網路限制）
+- thehill.com：ENOTFOUND（網路限制）
+- time.com：ENOTFOUND（網路限制）
+- foxnews.com：ENOTFOUND（網路限制）
+
+### WebSearch 搜尋結果
+搜尋三次，未找到任何 2026-11-29 的新貼文。
+最新索引貼文均為 2026-11-28。
+
+### 已知貼文 ID（搜尋中出現，均舊於 last_seen_id）
+- 117694511762025684 < 117695820000000000
+- 117681042348270942 < 117695820000000000
+- 117666713950631493 < 117695820000000000
+- 117644724699997043 < 117695820000000000
+
+## 結論
+本次監控（2026-11-29）未偵測到比上次記錄 ID（117695820000000000）更新的貼文。
+未建立新貼文分析檔案，未發送通知。
+
+## GitHub Push 狀態
+直接 API 寫入：被代理封鎖（HTTP 403）
+改用 git commit/push。
+
+## 建議
+若需完整監控，請在環境網路設定中允許以下網域：
+- truthsocial.com
+- thetrumparchive.com
+- kadoa.com / trumpalert.app
