@@ -1,0 +1,38 @@
+Trump Truth Social 監控日誌 - 2026-11-29
+
+執行時間: 2026-11-29 11:58 UTC
+上次記錄 ID: 2026-11-28_117695820000000000
+
+嘗試方法：
+1. WebFetch https://truthsocial.com/@realDonaldTrump.rss -> 失敗：ENOTFOUND (網域被封鎖)
+2. WebFetch https://truthsocial.com/api/v1/accounts/.../statuses -> 未嘗試（主域封鎖）
+3. WebFetch https://www.thetrumparchive.com/ -> 失敗：ENOTFOUND (網域被封鎖)
+4. WebFetch https://trumpstruth.org/statuses/43770 -> 失敗：ENOTFOUND (網域被封鎖)
+5. WebFetch https://www.kadoa.com/potus/truth -> 失敗：ENOTFOUND (網域被封鎖)
+6. WebFetch https://www.trumpalert.app/ -> 失敗：ENOTFOUND (網域被封鎖)
+7. WebSearch "Trump Truth Social November 29 2026" -> 未找到 2026-11-29 新貼文
+8. WebSearch 多次延伸搜尋 -> 未找到任何 2026-11-29 新貼文
+9. 多個新聞網站嘗試 (Yahoo, AOL, Fox News, Daily Beast, Time, NPR, Washington Times, New Republic, Daily Glitch, Political.org) -> 全部 ENOTFOUND (網域被封鎖)
+10. GitHub API PUT (寫入 logs/) -> 失敗：proxy 封鎖寫入操作
+
+搜尋摘要（WebSearch 取得）：
+- 透過搜尋找到的最新 Truth Social 貼文均來自 2026-11-28
+- 2026-11-28 已確認的貼文（由 trumpstruth.org 存檔，透過搜尋索引取得）：
+  * ID 117694939618513531 - 11:10 AM EST 視訊貼文
+  * ID 117683512952489451 - 圖片貼文（洪水聯邦公園相關）
+  * ID 117666713950631493 - 貼文
+  * ID 117665529427047942 - 貼文
+  * "Veto Corleone" AI 圖片貼文（AOL 報導，Nov 28）
+  * 感恩節深夜貼文（12:47 AM，抱怨負面新聞報導）
+- 以上所有貼文 ID 均小於 last_seen_id (117695820000000000)，均已於先前記錄
+- 未找到 2026-11-29 新貼文（搜尋引擎可能尚未索引當天貼文）
+
+結論：無新貼文，不建立貼文檔，不推播通知。
+
+需要在 Session 網路設定中允許以下網域以改善監控效果：
+- truthsocial.com
+- thetrumparchive.com
+- trumpstruth.org
+- kadoa.com
+- trumpalert.app
+（以及大多數新聞媒體網站）
