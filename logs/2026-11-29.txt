@@ -1,0 +1,48 @@
+監控執行日誌 - 2026-11-29
+
+執行時間 (UTC): 2026-11-29
+最後讀取 ID: 2026-11-28_117695820000000000
+最後讀取 SHA: 24cad8ce65da6e57d49fcdca4336c3af25d0d758
+
+## 嘗試方法
+
+### 方法 A: WebFetch - Truth Social RSS/API
+- URL: https://truthsocial.com/@realDonaldTrump.rss
+- 結果: DNS 解析失敗 (truthsocial.com 不在此環境的允許網域清單中)
+- URL: https://truthsocial.com/api/v1/accounts/107780257626128497/statuses
+- 結果: 相同錯誤
+
+### 方法 B: WebSearch
+- 搜尋: "Trump Truth Social posts today November 29 2026"
+- 搜尋: "Trump Truth Social November 29 2026 latest posts"
+- 搜尋: "Trump Truth Social November 28 29 2026 David Sanger golf course judge new"
+- 結果: 未找到 2026-11-29 的具體貼文
+- 最新已知貼文: 2026-11-28 (AI/SI/Shannon Bream 貼文, ID: 117695616171059915 - 比 last_seen_id 更舊)
+- 注意: git log 顯示此前執行已處理 2026-11-28 東波多馬克球場貼文及 AI/SEC 貼文
+
+### 方法 C: WebFetch - Trump Archive 及新聞網站
+- thetrumparchive.com: DNS 解析失敗
+- www.presidency.ucsb.edu: DNS 解析失敗
+- thehill.com: DNS 解析失敗
+- time.com: DNS 解析失敗
+- foxnews.com: DNS 解析失敗
+- yahoo.com: DNS 解析失敗
+- aol.com: DNS 解析失敗
+- thedailybeast.com: DNS 解析失敗
+- 其他多個新聞網站: 相同錯誤
+
+## 結論
+
+- 此環境的網路政策限制了對大多數外部網站的訪問
+- 未找到比 last_seen_id (2026-11-28_117695820000000000) 更新的貼文
+- 2026-11-29 目前沒有已知新貼文
+- last_seen_id 未更新（無新貼文確認）
+
+## 建議
+- 允許以下網域訪問以提高監控效果:
+  * truthsocial.com
+  * thetrumparchive.com
+  * thehill.com
+  * presidency.ucsb.edu
+  * time.com
+  * foxnews.com
