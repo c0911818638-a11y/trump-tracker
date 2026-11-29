@@ -1,0 +1,28 @@
+執行時間: 2026-11-29 21:59:38 UTC
+上次記錄 ID: 2026-11-28_117695820000000000
+
+【步驟 1 - 讀取上次 ID】
+成功：上次貼文 ID = 117695820000000000 (2026-11-28)
+SHA: 24cad8ce65da6e57d49fcdca4336c3af25d0d758
+
+【步驟 2 - 抓取最新貼文】
+方法 A（WebFetch）: truthsocial.com 被 egress 政策封鎖（ENOTFOUND）
+方法 B（WebSearch）: 成功搜尋 November 29, 2026 貼文
+方法 C（WebFetch thetrumparchive.com, trumpstruth.org, trumpalert.app）: 全部被封鎖（ENOTFOUND）
+
+WebSearch 結果：
+- 搜尋「Trump Truth Social November 29 2026」→ 未發現新貼文
+- 搜尋「Trump Truth Social latest posts today」→ 最新為 2026-11-28 14:02 EST
+- 確認找到的最新 ID：117695614932536229（2026-11-28 14:02 EST，Fox/WSJ 貼文）
+- 另一筆：117695820000000000（2026-11-28 14:03 EST，Shannon Bream / SEC 貼文）→ 已是上次記錄 ID
+
+【步驟 3 - 比較新舊 ID】
+最新搜尋到的 ID（117695614932536229, 117695820000000000）均 ≤ 上次記錄（117695820000000000）
+結論：**未發現新貼文**
+
+【步驟 4-6 - 無需執行】
+無新貼文，不建立分析檔案，不推播 Telegram/LINE
+
+【備注】
+- 川普週末（11/29）目前尚無新 Truth Social 貼文被新聞媒體索引
+- 下次執行時若有新貼文將自動抓取並分析
