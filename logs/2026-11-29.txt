@@ -1,0 +1,38 @@
+執行時間: 2026-11-29
+狀態: 無法取得貼文（網路限制）
+
+嘗試方法：
+1. WebFetch: truthsocial.com (@realDonaldTrump RSS) → ENOTFOUND（網域封鎖）
+2. WebFetch: truthsocial.com API → ENOTFOUND（網域封鎖）
+3. WebFetch: thetrumparchive.com → ENOTFOUND（網域封鎖）
+4. WebSearch: "Trump Truth Social posts today 2026-11-29" → 有結果，但無法取得確切貼文 ID
+5. WebFetch: www.trumpstruth.org → ENOTFOUND（網域封鎖）
+6. WebFetch: www.kadoa.com/potus/truth → ENOTFOUND（網域封鎖）
+7. WebFetch: www.trumpalert.app → ENOTFOUND（網域封鎖）
+8. WebFetch: www.yahoo.com → ENOTFOUND（網域封鎖）
+9. WebFetch: www.thehill.com → ENOTFOUND（網域封鎖）
+10. WebFetch: time.com → ENOTFOUND（網域封鎖）
+11. WebFetch: www.foxnews.com → ENOTFOUND（網域封鎖）
+12. WebFetch: www.thedailybeast.com → ENOTFOUND（網域封鎖）
+13. WebFetch: npr.org → ENOTFOUND（網域封鎖）
+14. WebFetch: www.presidency.ucsb.edu → ENOTFOUND（網域封鎖）
+15. WebFetch: m.washingtontimes.com → ENOTFOUND（網域封鎖）
+
+WebSearch 摘要：
+- 上次記錄貼文 ID：117695820000000000（2026-11-28）
+- 搜尋找到的最新貼文 ID：117683199090516818（小於上次記錄 ID）
+- 2026-11-26（感恩節）：攻擊 NYT 記者 David Sanger、索馬利亞移民、GDP 數據調查請求
+- 2026-11-28：影像/視頻貼文（無文字內容）
+- 2026-11-29：未找到新貼文
+- 結論：根據搜尋結果，未發現新貼文（但因無法直接存取，不能100%確認）
+
+建議：請允許以下網域存取以確保監控正常運作：
+- truthsocial.com
+- thetrumparchive.com
+- trumpstruth.org
+- kadoa.com
+- trumpalert.app
+或設定 GitHub Actions 以在允許存取的環境中執行此任務。
+
+Telegram 推播: 未執行（無新貼文確認）
+GitHub 更新: 未執行（無新貼文確認）
