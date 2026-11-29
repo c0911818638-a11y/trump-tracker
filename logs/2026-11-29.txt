@@ -1,0 +1,46 @@
+# 監控日誌 - 2026-11-29
+
+**執行時間：** 2026-11-29T12:56:39Z
+
+## 執行結果：無法取得貼文
+
+### 嘗試方法：
+
+1. **方法 A - Truth Social RSS：** FAILED
+   - https://truthsocial.com/@realDonaldTrump.rss → DNS 解析失敗（網域未在允許清單中）
+   - https://truthsocial.com/api/v1/accounts/107780257626128497/statuses → DNS 解析失敗
+
+2. **方法 B - WebSearch：** 部分成功（取得摘要但無法存取原文）
+   - 搜尋到來自 The Hill、Yahoo News、CBS News、Fox News、NPR 等新聞網站的結果
+   - 所有新聞網站均無法存取（DNS 解析失敗）
+   - 搜尋摘要顯示可能有 Nov 28-29 新貼文，但無法確認內容或 ID
+
+3. **方法 C - Trump Archive：** FAILED
+   - https://www.thetrumparchive.com/ → DNS 解析失敗
+
+### 被封鎖的網域：
+- truthsocial.com
+- www.thetrumparchive.com
+- www.yahoo.com
+- www.cbsnews.com
+- thehill.com
+- www.foxnews.com
+- www.npr.org
+- time.com
+- www.thedailybeast.com
+- political.org
+- www.kadoa.com
+- www.trumpalert.app
+
+### 原因：
+本 cloud session 的網路出口政策（egress policy）限制了可存取的外部網域，導致無法取得 Truth Social 貼文資料。
+
+### 建議：
+需在 session 的網路設定中新增允許清單（allowlist），或配置可存取 Truth Social API 的代理伺服器。
+詳見：https://code.claude.com/docs/en/claude-code-on-the-web
+
+### 上次記錄的貼文 ID：
+2026-11-28_117695820000000000
+
+### 下次執行：
+此次未更新 state/last_seen_id.txt，下次執行將從同一 ID 繼續比較。
