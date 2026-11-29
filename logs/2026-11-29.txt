@@ -1,0 +1,51 @@
+執行時間: 2026-11-29 UTC
+上次記錄 ID: 2026-11-28_117695820000000000
+
+【步驟 1 - 讀取上次 ID】
+成功：上次貼文 ID = 117695820000000000 (2026-11-28)
+SHA: 24cad8ce65da6e57d49fcdca4336c3af25d0d758
+
+【步驟 2 - 抓取最新貼文】
+方法 A（WebFetch）: truthsocial.com 被 egress 政策封鎖（ENOTFOUND）
+方法 B（WebSearch）: 執行多次搜尋，結果如下
+方法 C（WebFetch thetrumparchive.com）: 被 egress 政策封鎖（ENOTFOUND）
+trumpstruth.org: 被 egress 政策封鎖（ENOTFOUND）
+trumpalert.app: 被 egress 政策封鎖（ENOTFOUND）
+x.com: 被 egress 政策封鎖（ENOTFOUND）
+yahoo.com / aol.com / foxnews.com: 被 egress 政策封鎖（ENOTFOUND）
+reuters.com: 被 egress 政策封鎖
+
+WebSearch 搜尋結果：
+- 搜尋 "Trump Truth Social posts November 29 2026"：未找到 11/29 新貼文
+- 搜尋 "Trump truth social post November 29 2026 statement"：未找到 11/29 新貼文
+- 最新可找到的內容為 11/26-28 感恩節期間貼文，均已由前次執行（2026-11-28_run2）處理
+
+已知感恩節期間貼文（已於前次執行中捕捉）：
+- 感恩節長篇貼文（11/26）：攻擊政敵、記者、索馬利亞移民議題
+- GDP修正調查（11/26）：稱 Q3 GDP 修正為「創紀錄錯誤」，要求追查
+- Veto Corleone AI 圖片（11/27）：模仿教父梗，預示否決民主黨法案
+- 東波多馬克公園洪水貼文（11/28 09:21 AM EST）：已捕捉，ID 117694516326406752
+- SEC/AI 術語貼文（11/28 02:03 PM EST）：已捕捉，ID 117695820000000000
+
+【步驟 3 - 比較新舊 ID】
+未找到比 117695820000000000 更新的貼文
+結論：今日（11/29）目前無新貼文，或搜尋引擎尚未索引今日內容
+
+【步驟 4 - 無新貼文可分析】
+N/A
+
+【步驟 5 - GitHub 上傳】
+無新貼文，不上傳貼文文件
+state/last_seen_id.txt 維持不變（117695820000000000）
+
+【步驟 6 - Telegram 推播】
+Telegram 推播失敗：api.telegram.org:443 被 egress proxy 拒絕（HTTP 403）
+原因：此 session 的網路政策不允許連接 api.telegram.org
+（此問題為系統層級限制，每次執行均遇到相同問題）
+
+【步驟 7 - LINE 通知】
+無新貼文，GitHub push 未觸發，LINE 備援通知未觸發
+
+【執行摘要】
+本次執行未發現新貼文。網路限制仍然存在（truthsocial.com、大多數新聞存檔網站、Telegram API 均無法訪問）。
+下次執行將從 last_seen_id = 2026-11-28_117695820000000000 繼續比較。
