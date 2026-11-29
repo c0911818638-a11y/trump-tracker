@@ -1,0 +1,28 @@
+執行時間: 2026-11-29 UTC
+上次記錄貼文 ID: 2026-11-28_117695820000000000
+
+執行結果: 無法取得新貼文
+
+錯誤記錄:
+- truthsocial.com: DNS 解析失敗（網路政策封鎖）
+- thetrumparchive.com: DNS 解析失敗（網路政策封鎖）
+- trumpstruth.org: DNS 解析失敗（網路政策封鎖）
+- trumpalert.app: DNS 解析失敗（網路政策封鎖）
+- kadoa.com: DNS 解析失敗（網路政策封鎖）
+- x.com: DNS 解析失敗（網路政策封鎖）
+- yahoo.com: DNS 解析失敗（網路政策封鎖）
+- time.com: DNS 解析失敗（網路政策封鎖）
+- cnbc.com: DNS 解析失敗（網路政策封鎖）
+- huffpost.com: DNS 解析失敗（網路政策封鎖）
+- npr.org: DNS 解析失敗（網路政策封鎖）
+- aol.com: DNS 解析失敗（網路政策封鎖）
+
+WebSearch 結果: 只找到 2026-11-26 至 11-28 感恩節期間舊貼文，
+所有找到的貼文 ID（如 117684866618422751、117683199090516818）
+均低於上次記錄 ID（117695820000000000），確認為舊貼文。
+
+無法確認 2026-11-29 是否有新貼文。
+
+未推播 Telegram 或 LINE。
+未建立貼文分析檔案。
+last_seen_id.txt 保持不變。
