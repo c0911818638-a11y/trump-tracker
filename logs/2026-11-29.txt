@@ -1,0 +1,41 @@
+# 監控日誌 2026-11-29
+
+**執行時間：** 2026-11-29 UTC（自動排程）
+**上次已知貼文 ID：** 2026-11-28_117695820000000000
+
+## 執行結果
+
+未找到新的 Trump Truth Social 貼文。
+
+## 嘗試方法
+
+1. **方法 A（WebFetch - truthsocial.com RSS）：** 失敗 - truthsocial.com 在此 session 的網路 egress 政策中被封鎖（ENOTFOUND）
+2. **方法 A（WebFetch - truthsocial.com API）：** 失敗 - 同上
+3. **方法 B（WebSearch 多次）：** 部分成功 - 找到關於 2026-11-26 至 2026-11-28 貼文的報導，但所有確認的貼文 ID（117683xxx–117684xxx）均小於上次已知 ID（117695820000000000），表示均為已處理過的舊貼文。搜尋未索引到 2026-11-29 的新貼文。
+4. **方法 C（WebFetch - thetrumparchive.com）：** 失敗 - 該域名無法解析
+5. **trumpstruth.org：** 失敗 - 該域名無法解析
+6. **其他新聞來源（Yahoo、Fox News、Time、ABC News、NPR、Daily Beast、AOL、X.com 等）：** 全部失敗 - 均被網路 egress 政策封鎖
+
+## 封鎖域名清單
+
+以下域名在此 session 中無法存取（需在 session 網路設定中加入允許清單）：
+- truthsocial.com（主要來源）
+- thetrumparchive.com（備援來源）
+- trumpstruth.org（備援來源）
+- trumpalert.app
+- kadoa.com
+- yahoo.com
+- foxnews.com
+- time.com
+- abcnews.com
+- npr.org
+- thedailybeast.com
+- political.org
+- aol.com
+- x.com
+
+## 結論
+
+由於網路限制，本次執行無法確認是否有新的 Truth Social 貼文。
+搜尋引擎索引未顯示 2026-11-29 的新貼文。
+未更新 last_seen_id，未觸發 Telegram 或 LINE 通知。
