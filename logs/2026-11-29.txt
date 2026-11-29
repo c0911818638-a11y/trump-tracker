@@ -1,0 +1,28 @@
+# 監控日誌 2026-11-29
+
+## 執行時間
+2026-11-29 05:56:31 UTC
+
+## 狀態
+未發現新貼文
+
+## 詳細資訊
+- 上次記錄貼文 ID：2026-11-28_117695820000000000
+- 嘗試取得方式：
+  1. WebFetch truthsocial.com/@realDonaldTrump.rss -> 失敗（網域封鎖）
+  2. WebFetch truthsocial.com/api -> 失敗（網域封鎖）
+  3. WebFetch thetrumparchive.com -> 失敗（網域封鎖）
+  4. WebFetch trumpstruth.org -> 失敗（網域封鎖）
+  5. WebFetch kadoa.com -> 失敗（網域封鎖）
+  6. WebFetch trumpalert.app -> 失敗（網域封鎖）
+  7. WebSearch 多次搜尋 -> 未找到 2026-11-29 新貼文
+
+## 搜尋結果摘要
+搜尋多個來源（Yahoo News、The Daily Beast、The Hill、NPR、trumpstruth.org 等），
+最新的貼文均來自 2026-11-28，包括：
+- 2026-11-28 09:21 AM EST：多張洪水/公園圖片貼文
+- 2026-11-28 11:10 AM EST：影片貼文（ID: 117694939618513531）
+- 2026-11-28 14:02-14:03 EST：批評 Shannon Bream / AI 術語相關貼文
+
+## 結論
+本次執行未發現新於 last_seen_id 的貼文，不進行推播。
