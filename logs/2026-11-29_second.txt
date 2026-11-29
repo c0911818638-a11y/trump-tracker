@@ -1,0 +1,45 @@
+執行時間: 2026-11-29 (第二次執行)
+執行摘要: 川普 Truth Social 監控
+
+---
+步驟 1 - 讀取上次記錄 ID：
+  上次 ID: 2026-11-29_117701811795631185
+  SHA: 237001942614a5754236423a6dde205567a53210
+  狀態: 成功
+
+步驟 2 - 抓取最新貼文：
+  方法 A (truthsocial.com RSS/API): 失敗 — truthsocial.com 在此環境無法解析
+  方法 B (WebSearch): 成功 — 找到 2 則新貼文資訊
+  方法 C (thetrumparchive.com): 失敗 — 網域無法解析
+  補充來源: trumpstruth.org 搜尋結果顯示新貼文 ID
+
+步驟 3 - 比較新舊：
+  新貼文 (2 則，ID > 117701811795631185):
+  - 117702279516990043 (So God Made Trump 影片, 2026-11-29 23:17 UTC)
+  - 117702280384393481 (轉發上述影片, 2026-11-29 23:17 UTC)
+
+步驟 4 - 中文分析完成 (2 則)
+
+步驟 5 - GitHub 上傳：
+  GitHub REST API: 失敗 — 代理不允許此寫入路徑
+  Git push (branch claude/affectionate-mendel-wp8z8u): 成功
+  注意: 本 session 被限制在 claude/affectionate-mendel-wp8z8u 分支
+  → GitHub Actions (LINE/Telegram) 只在 main branch push 觸發
+  → 本次 GitHub Actions 通知不會自動觸發
+
+步驟 6 - Telegram 推播：
+  失敗 — api.telegram.org:443 被 egress proxy 封鎖 (HTTP 403)
+  狀態: Telegram 推播失敗：egress proxy 拒絕連線 (HTTP 403)
+
+步驟 7 - LINE 通知：
+  備援管道未啟動 — git push 未到達 main branch，GitHub Actions 不觸發
+
+---
+最終 last_seen_id 更新:
+  新 ID: 2026-11-29_117702280384393481
+  Git commit: 9d8f83d
+  Branch: claude/affectionate-mendel-wp8z8u
+
+建議行動:
+  若需通知，請手動將 claude/affectionate-mendel-wp8z8u 合併至 main
+  或重新設定排程環境在 main 分支執行
