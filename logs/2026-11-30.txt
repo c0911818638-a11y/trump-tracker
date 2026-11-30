@@ -1,49 +1,46 @@
-【執行摘要】2026-11-30
+監控執行記錄 - 2026-11-30
+============================
 
-執行時間: 2026-11-30 UTC
+執行時間: 2026-11-30 (UTC)
+上次記錄貼文 ID: 2026-11-29_117703231401820060
 
-【上次記錄】
-last_seen_id: 2026-11-29_117701811795631185
+步驟 1 - 讀取上次 ID: 成功
+  最後貼文 ID: 117703231401820060
+  對應貼文: "Spain has a chance to be great again..." (2026-11-29 22:19 ET)
+  SHA: b1acea4fd96a3be1991382fee2a27a88651c55d4
 
-【新貼文發現】
-共找到 3 則新貼文（來源：WebSearch 多來源交叉比對，trumpstruth.org 存檔）
-（注意：本次皆為影片貼文或轉發貼文，完整文字因網路限制無法取得）
+步驟 2 - 抓取最新貼文:
+  方法 A (WebFetch truthsocial.com): 失敗 - 網域被 egress 政策封鎖
+  方法 B (WebSearch): 成功 - 透過搜尋引擎取得部分資訊
+  方法 C (WebFetch thetrumparchive.com): 失敗 - 網域被封鎖
 
-1. 貼文 ID: 117702279516990043
-   時間: 2026-11-29 23:17 UTC（6:17 PM EST）
-   主題: "God Made Trump" 宗教彌賽亞影片貼文
-   檔案: posts/2026-11-29_117702279516990043.md
+網路封鎖清單 (本 session 無法存取):
+  - truthsocial.com
+  - thetrumparchive.com
+  - trumpstruth.org
+  - bizpacreview.com
+  - thedailybeast.com
+  - yahoo.com / aol.com
+  - washingtonpost.com
+  - ibtimes.co.uk / realitytea.com
+  - tampafp.com / fourweekmba.com
+  - kadoa.com / trumpalert.app
+  - supertrumptracker.com
+  - presidency.ucsb.edu
+  - thehill.com
 
-2. 貼文 ID: 117702462673152629
-   時間: 2026-11-30 00:04 UTC（7:04 PM EST, Nov 29）
-   主題: 西班牙大選結果 & 副總統邊境視察 & 高爾夫（影片）
-   檔案: posts/2026-11-29_117702462673152629.md
+步驟 3 - 比較結果:
+  透過 WebSearch 和 GitHub (lionelbuh/bigbeautifulflop issues) 確認:
+  - 11/29 Trump 最後一篇貼文為 10:19 PM ET 的西班牙選舉貼文 (ID: 117703231401820060)
+  - 此 ID 與 last_seen_id 相同，表示無新貼文
+  - 11/30 目前未發現任何新貼文 (搜尋未返回新貼文)
 
-3. 貼文 ID: 117702573890047408
-   時間: 2026-11-30 00:32 UTC（7:32 PM EST, Nov 29）
-   主題: 轉發（RT）他人圖片貼文
-   檔案: posts/2026-11-29_117702573890047408.md
+結論: 無新貼文需通知
+  - 未發送 Telegram 推播
+  - 未發送 LINE 通知
+  - 未更新 state/last_seen_id.txt
 
-【更新後 last_seen_id】
-2026-11-29_117702573890047408
-
-【GitHub Push】
-✅ 成功推送至 main 分支（觸發 GitHub Actions）
-✅ 成功推送至 claude/affectionate-mendel-wierdy 分支
-
-【Telegram 推播】
-直接 curl 被代理封鎖（HTTP 403）—— Telegram 推播失敗：代理不允許 api.telegram.org 連線
-⏳ 依賴 GitHub Actions telegram-notify.yml 自動推播（由 main 分支 push 觸發）
-
-【LINE 通知】
-⏳ 依賴 GitHub Actions line-notify.yml 自動推播（由 main 分支 push 觸發）
-
-【網路限制說明】
-- truthsocial.com：DNS 解析失敗（被封鎖）
-- thetrumparchive.com：DNS 解析失敗（被封鎖）
-- trumpstruth.org：DNS 解析失敗（被封鎖）
-- 大多數新聞網站：DNS 解析失敗（被封鎖）
-- api.telegram.org：代理拒絕連線（HTTP 403）
-- api.github.com（寫入）：代理拒絕連線
-- 資料來源：WebSearch 搜尋結果交叉比對、第三方存檔摘要
-- 本次貼文皆為影片或轉發貼文，文字內容依片段轉錄重建
+建議: 請在 Claude Code on the web 環境設定中允許以下網域以提升監控品質:
+  - truthsocial.com
+  - thetrumparchive.com
+  - presidency.ucsb.edu
