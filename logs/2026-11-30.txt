@@ -1,0 +1,31 @@
+執行時間：2026-11-30 UTC
+任務：監控川普 Truth Social 貼文
+
+【狀態】未找到新貼文
+
+【上次記錄 ID】2026-11-29_117701811795631185
+
+【嘗試方法】
+1. WebFetch https://truthsocial.com/@realDonaldTrump.rss → 失敗（ENOTFOUND，域名被網路政策封鎖）
+2. WebFetch https://truthsocial.com/api/v1/accounts/107780257626128497/statuses → 失敗（ENOTFOUND）
+3. WebSearch "Trump Truth Social posts today November 30 2026" → 無 11/30 結果
+4. WebFetch supertrumptracker.com → 失敗（ENOTFOUND）
+5. WebFetch trumpalert.app → 失敗（ENOTFOUND）
+6. WebFetch kadoa.com → 失敗（ENOTFOUND）
+7. WebFetch thetrumparchive.com → 失敗（ENOTFOUND）
+8. WebFetch washingtonpost.com → 失敗（ENOTFOUND）
+9. WebFetch yahoo.com → 失敗（ENOTFOUND）
+10. WebFetch x.com → 失敗（ENOTFOUND）
+11. WebFetch mediaite.com → 失敗（ENOTFOUND）
+12. WebFetch ground.news → 失敗（ENOTFOUND）
+
+【搜尋摘要】
+WebSearch 可用，但僅搜到 11/28-29 的貼文資訊：
+- 11/28：批評 Fox News 主播 Shannon Bream 使用 "Artificial Intelligence" 一詞（應稱 "Super Intelligence"）
+- 11/29：Fox News 主播仍繼續使用 "AI" 一詞（WaPo 報導）
+- 無 11/30 新貼文被搜索引擎索引
+
+【結論】
+雲端環境網路政策封鎖大多數外部網站。
+無法確認是否有 ID > 117701811795631185 的新貼文。
+未發現 2026-11-30 的新貼文，不更新 last_seen_id.txt，不推播通知。
