@@ -1,0 +1,43 @@
+【執行摘要】2026-11-30 第五次執行
+
+執行時間: 2026-11-30 ~22:00 UTC
+
+【上次記錄】
+last_seen_id: 2026-11-29_117703231401820060（西班牙大選恭賀貼文，11/29 22:19 EST）
+SHA: b1acea4fd96a3be1991382fee2a27a88651c55d4
+
+【新貼文發現】
+1 則新貼文（圖片貼文）：
+  貼文 ID: 117707589529384323
+  時間: 2026-11-30 21:47 UTC（4:47 PM EST）
+  類型: 圖片貼文（Image Post）
+  內容: 無法取得（圖片內容，系統無法存取）
+  來源確認: Trump's Truth Archive (trumpstruth.org/statuses/43786)
+  檔案: posts/2026-11-30_117707589529384323.md
+
+背景資訊（來自 WebSearch，2026-11-30 新聞）：
+- 川普宣布對14個主要貿易夥伴加徵新關稅（最高40%，預計1月底生效）
+- 建議以色列暫緩對伊朗攻擊，直到新政府組建
+- 對澤倫斯基凍結烏克蘭衝突方案表示支持
+- 推動 SEC 強制使用「超級智慧（SI）」取代「AI」術語
+- 川普辯稱 Starlink 可能被伊朗使用（SpaceX 否認）
+
+【更新後 last_seen_id】
+2026-11-30_117707589529384323
+
+【GitHub Push】
+⏳ 透過 git push 推送至 main 分支
+
+【Telegram 推播】
+❌ api.telegram.org 被代理封鎖（HTTP 403）—— 直接 curl 無法使用
+依賴 GitHub Actions 自動推播
+
+【LINE 通知】
+⏳ 依賴 GitHub Actions line-notify.yml（由 main 分支 push 觸發）
+
+【網路限制說明】
+- truthsocial.com：DNS 解析失敗（被封鎖）
+- 大多數新聞網站：DNS 解析失敗（被封鎖）
+- api.telegram.org：代理拒絕連線（HTTP 403）
+- api.github.com（寫入）：代理拒絕連線（需使用 git push）
+- 資料來源：WebSearch 搜尋結果（Trump's Truth Archive 搜尋快取）
