@@ -1,49 +1,22 @@
-【執行摘要】2026-11-30
+監控執行時間: 2026-11-30 UTC
+最後記錄 ID: 2026-11-29_117702573890047408 (2026-11-29 19:32 EST)
 
-執行時間: 2026-11-30 UTC
+執行結果: 未發現新貼文
 
-【上次記錄】
-last_seen_id: 2026-11-29_117701811795631185
+嘗試方法:
+1. WebFetch https://truthsocial.com/@realDonaldTrump.rss -> 失敗 (網域封鎖)
+2. WebFetch https://truthsocial.com/api/v1/accounts/.../statuses -> 失敗 (網域封鎖)
+3. WebSearch 搜尋 Nov 30 2026 貼文 -> 未找到 Nov 30 新貼文
+4. WebFetch 多個存檔網站 (trumpstruth.org, kadoa.com, trumpalert.app,
+   supertrumptracker.com, forth.news, thehill.com, yahoo.com, npr.org,
+   washingtonpost.com, presidency.ucsb.edu) -> 全部網域封鎖
+5. WebSearch 額外多次搜尋 -> 最新可確認貼文仍為 Nov 29
 
-【新貼文發現】
-共找到 3 則新貼文（來源：WebSearch 多來源交叉比對，trumpstruth.org 存檔）
-（注意：本次皆為影片貼文或轉發貼文，完整文字因網路限制無法取得）
+搜尋到的最新貼文資訊 (已在上次執行記錄):
+- ID: 117702573890047408 (2026-11-29 19:32 EST) - 影片貼文
+- ID: 117702462673152629 (2026-11-29 19:04 EST) - 影片貼文
+- ID: 117702279516990043 (2026-11-29 18:17 EST) - 影片貼文
 
-1. 貼文 ID: 117702279516990043
-   時間: 2026-11-29 23:17 UTC（6:17 PM EST）
-   主題: "God Made Trump" 宗教彌賽亞影片貼文
-   檔案: posts/2026-11-29_117702279516990043.md
-
-2. 貼文 ID: 117702462673152629
-   時間: 2026-11-30 00:04 UTC（7:04 PM EST, Nov 29）
-   主題: 西班牙大選結果 & 副總統邊境視察 & 高爾夫（影片）
-   檔案: posts/2026-11-29_117702462673152629.md
-
-3. 貼文 ID: 117702573890047408
-   時間: 2026-11-30 00:32 UTC（7:32 PM EST, Nov 29）
-   主題: 轉發（RT）他人圖片貼文
-   檔案: posts/2026-11-29_117702573890047408.md
-
-【更新後 last_seen_id】
-2026-11-29_117702573890047408
-
-【GitHub Push】
-✅ 成功推送至 main 分支（觸發 GitHub Actions）
-✅ 成功推送至 claude/affectionate-mendel-wierdy 分支
-
-【Telegram 推播】
-直接 curl 被代理封鎖（HTTP 403）—— Telegram 推播失敗：代理不允許 api.telegram.org 連線
-⏳ 依賴 GitHub Actions telegram-notify.yml 自動推播（由 main 分支 push 觸發）
-
-【LINE 通知】
-⏳ 依賴 GitHub Actions line-notify.yml 自動推播（由 main 分支 push 觸發）
-
-【網路限制說明】
-- truthsocial.com：DNS 解析失敗（被封鎖）
-- thetrumparchive.com：DNS 解析失敗（被封鎖）
-- trumpstruth.org：DNS 解析失敗（被封鎖）
-- 大多數新聞網站：DNS 解析失敗（被封鎖）
-- api.telegram.org：代理拒絕連線（HTTP 403）
-- api.github.com（寫入）：代理拒絕連線
-- 資料來源：WebSearch 搜尋結果交叉比對、第三方存檔摘要
-- 本次貼文皆為影片或轉發貼文，文字內容依片段轉錄重建
+結論: 自上次記錄貼文 (2026-11-29 19:32 EST) 至今未發現新貼文。
+     可能原因: 尚無新貼文，或因網路限制無法確認。
+     不更新 last_seen_id.txt，不建立貼文分析檔，不推播通知。
