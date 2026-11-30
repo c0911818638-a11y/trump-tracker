@@ -1,49 +1,9 @@
-【執行摘要】2026-11-30
-
-執行時間: 2026-11-30 UTC
-
-【上次記錄】
-last_seen_id: 2026-11-29_117701811795631185
-
-【新貼文發現】
-共找到 3 則新貼文（來源：WebSearch 多來源交叉比對，trumpstruth.org 存檔）
-（注意：本次皆為影片貼文或轉發貼文，完整文字因網路限制無法取得）
-
-1. 貼文 ID: 117702279516990043
-   時間: 2026-11-29 23:17 UTC（6:17 PM EST）
-   主題: "God Made Trump" 宗教彌賽亞影片貼文
-   檔案: posts/2026-11-29_117702279516990043.md
-
-2. 貼文 ID: 117702462673152629
-   時間: 2026-11-30 00:04 UTC（7:04 PM EST, Nov 29）
-   主題: 西班牙大選結果 & 副總統邊境視察 & 高爾夫（影片）
-   檔案: posts/2026-11-29_117702462673152629.md
-
-3. 貼文 ID: 117702573890047408
-   時間: 2026-11-30 00:32 UTC（7:32 PM EST, Nov 29）
-   主題: 轉發（RT）他人圖片貼文
-   檔案: posts/2026-11-29_117702573890047408.md
-
-【更新後 last_seen_id】
-2026-11-29_117702573890047408
-
-【GitHub Push】
-✅ 成功推送至 main 分支（觸發 GitHub Actions）
-✅ 成功推送至 claude/affectionate-mendel-wierdy 分支
-
-【Telegram 推播】
-直接 curl 被代理封鎖（HTTP 403）—— Telegram 推播失敗：代理不允許 api.telegram.org 連線
-⏳ 依賴 GitHub Actions telegram-notify.yml 自動推播（由 main 分支 push 觸發）
-
-【LINE 通知】
-⏳ 依賴 GitHub Actions line-notify.yml 自動推播（由 main 分支 push 觸發）
-
-【網路限制說明】
-- truthsocial.com：DNS 解析失敗（被封鎖）
-- thetrumparchive.com：DNS 解析失敗（被封鎖）
-- trumpstruth.org：DNS 解析失敗（被封鎖）
-- 大多數新聞網站：DNS 解析失敗（被封鎖）
-- api.telegram.org：代理拒絕連線（HTTP 403）
-- api.github.com（寫入）：代理拒絕連線
-- 資料來源：WebSearch 搜尋結果交叉比對、第三方存檔摘要
-- 本次貼文皆為影片或轉發貼文，文字內容依片段轉錄重建
+[2026-11-30] 執行時間: 2026-11-30T (UTC)
+狀態: 無新貼文
+上次記錄 ID: 2026-11-29_117703231401820060
+搜尋方式: WebSearch（truthsocial.com DNS 無法解析，使用搜尋備援）
+搜尋結果:
+  - 找到 2026-11-29 的貼文（西班牙選舉、影視立法、伊朗制裁、高爾夫球場），
+    但所有貼文 ID 均低於上次記錄 ID，代表先前已處理過。
+  - 未找到 2026-11-30 新貼文（Factbase 顯示當日無貼文，索引尚未更新）。
+結論: 自上次執行以來無新貼文，無需推播通知。
