@@ -28,10 +28,11 @@ last_seen_id: 2026-11-29_117701811795631185
 2026-11-29_117702573890047408
 
 【GitHub Push】
-⏳ 透過 git push 至 claude/affectionate-mendel-wierdy 分支
+✅ 成功推送至 main 分支（觸發 GitHub Actions）
+✅ 成功推送至 claude/affectionate-mendel-wierdy 分支
 
 【Telegram 推播】
-直接 curl 被代理封鎖（HTTP 403）
+直接 curl 被代理封鎖（HTTP 403）—— Telegram 推播失敗：代理不允許 api.telegram.org 連線
 ⏳ 依賴 GitHub Actions telegram-notify.yml 自動推播（由 main 分支 push 觸發）
 
 【LINE 通知】
