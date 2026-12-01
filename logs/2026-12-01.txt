@@ -1,0 +1,22 @@
+執行時間：2026-12-01 UTC
+狀態：失敗 — 無法取得貼文
+
+錯誤記錄：
+- 上次記錄貼文 ID：2026-11-30_117707589529384323
+- 嘗試方法 A（WebFetch truthsocial.com RSS）：失敗 — 網域不在允許清單（getaddrinfo ENOTFOUND truthsocial.com）
+- 嘗試方法 A（WebFetch truthsocial.com API）：未嘗試（同網域）
+- 嘗試方法 B（WebSearch）：有搜尋結果片段，但無法取得完整貼文文字或 ID
+- 嘗試方法 C（WebFetch thetrumparchive.com）：失敗 — 網域不在允許清單
+- 嘗試方法 C（WebFetch trumpstruth.org）：失敗 — 網域不在允許清單
+- 其他嘗試（trumpalert.app, kadoa.com, x.com, yahoo.com, cbsnews.com, poynter.org, washingtonian.com, state.gov, news.sbs.co.kr, presidency.ucsb.edu）：全部失敗 — 網域不在允許清單
+
+根本原因：此 Claude Code 雲端 session 的 egress 政策封鎖了幾乎所有外部網域，僅 WebSearch 後端可使用，但無法取得完整結構化貼文資料。
+
+建議：
+1. 在 session 的 network policy 中加入以下允許網域：
+   - truthsocial.com
+   - thetrumparchive.com 或 trumpstruth.org（備援）
+   - trumpalert.app 或 kadoa.com（聚合器）
+2. 或改用 GitHub Actions 執行本監控腳本（環境限制較少）
+
+下次執行：不執行 Telegram 推播（無新貼文資料）
