@@ -1,0 +1,56 @@
+# 監控執行日誌 2026-12-01
+
+## 執行時間
+UTC: 2026-12-01 06:57:36
+
+## 上次記錄貼文 ID
+2026-11-30_117707589529384323
+
+## 步驟 2：抓取貼文結果
+
+### 方法 A：WebFetch 直接存取
+- https://truthsocial.com/@realDonaldTrump.rss → 失敗：getaddrinfo ENOTFOUND (域名未在允許清單)
+- https://truthsocial.com/api/v1/accounts/107780257626128497/statuses → 未嘗試（主域名已被封鎖）
+
+### 方法 B：WebSearch 搜尋
+- 搜尋「Trump Truth Social posts today December 1 2026」→ 僅找到 2026-11-29 的貼文（Spain 選舉, 高爾夫球場），這些均早於上次記錄的 ID（2026-11-30）
+- 搜尋「Trump Truth Social November 30 December 1 2026」→ 未找到確認的新貼文
+- WebSearch 能存取，但無法確認 2026-11-30 之後的新貼文文字
+
+### 方法 C：Trump Archive
+- https://www.thetrumparchive.com/ → 失敗：getaddrinfo ENOTFOUND (域名未在允許清單)
+
+### 其他嘗試的第三方網站（均被封鎖）
+- www.kadoa.com → ENOTFOUND
+- www.trumpstruth.org → ENOTFOUND
+- www.trumpalert.app → ENOTFOUND
+- www.newsweek.com → ENOTFOUND
+- thehill.com → ENOTFOUND
+- yahoo.com → ENOTFOUND
+- www.msn.com → ENOTFOUND
+- www.nbcnews.com → HTTP 000
+- probsee.com → ENOTFOUND
+
+## 步驟 6：Telegram 推播
+- api.telegram.org → 403 Forbidden（代理政策不允許此主機）
+
+## WebSearch 找到的最新相關資訊
+- 2026-11-29 22:19 ET：川普在 Truth Social 貼文祝賀西班牙右翼人民黨贏得選舉
+- 2026-11-29：川普貼文稱東波托馬克高爾夫球場遭暴風雨破壞為「天災」（act of God）
+- 未找到確認的 2026-11-30 或 2026-12-01 新貼文
+
+## 結論
+本次執行環境（雲端遠端執行環境）的出站網路政策封鎖了所有主要外部域名，包括：
+- Truth Social 官方網站
+- 所有第三方貼文追蹤器
+- 主要新聞網站
+- Telegram API
+
+無法確認是否有新貼文。建議在網路設定中允許以下域名以恢復監控功能：
+- truthsocial.com
+- api.telegram.org
+- thetrumparchive.com 或其他追蹤器
+
+## 建議行動
+請至 https://code.claude.com/docs/en/claude-code-on-the-web 查看如何調整雲端執行環境的網路策略，
+允許 truthsocial.com 及 api.telegram.org。
