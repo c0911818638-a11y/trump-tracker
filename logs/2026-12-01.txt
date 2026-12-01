@@ -1,0 +1,35 @@
+2026-12-01 Trump Truth Social Monitoring Log
+==========================================
+Execution Time: 2026-12-01 09:56:14 UTC
+Last Known Post ID: 2026-11-30_117707589529384323
+
+ERROR: Unable to fetch new posts via any method.
+
+Attempted Methods:
+1. WebFetch https://truthsocial.com/@realDonaldTrump.rss
+   Result: FAILED - getaddrinfo ENOTFOUND truthsocial.com (host blocked by network policy)
+
+2. WebFetch https://truthsocial.com/api/v1/accounts/107780257626128497/statuses
+   Result: FAILED - same domain blocked
+
+3. WebFetch https://www.trumpalert.app/latest-trump-truth-social-posts
+   Result: FAILED - getaddrinfo ENOTFOUND (host blocked)
+
+4. WebFetch https://www.trumpstruth.org/
+   Result: FAILED - getaddrinfo ENOTFOUND (host blocked)
+
+5. WebFetch https://www.kadoa.com/potus/truth
+   Result: FAILED - getaddrinfo ENOTFOUND (host blocked)
+
+6. WebFetch https://www.thetrumparchive.com/
+   Result: FAILED - getaddrinfo ENOTFOUND (host blocked)
+
+7. WebSearch 'Trump Truth Social posts December 1 2026'
+   Result: No specific Dec 1 2026 posts found in results
+
+8. WebSearch 'Trump Truth Social December 1 2026 today'
+   Result: No specific Dec 1 2026 posts found; last known posts from Nov 29-30 2026
+
+Conclusion: All fetch methods blocked by session network policy.
+Most external domains (truthsocial.com, yahoo.com, msn.com, thehill.com, npr.org, etc.) are unreachable.
+No new posts detected. No notifications sent.
