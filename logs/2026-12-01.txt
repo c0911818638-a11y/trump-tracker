@@ -1,0 +1,20 @@
+日期: 2026-12-01
+執行時間: 2026-12-01T02:56:21Z
+
+錯誤記錄：無法取得川普 Truth Social 貼文
+
+嘗試方法：
+1. WebFetch: truthsocial.com/@realDonaldTrump.rss -> ENOTFOUND (被 egress proxy 封鎖)
+2. WebFetch: thetrumparchive.com -> ENOTFOUND (被 egress proxy 封鎖)
+3. WebFetch: trumpstruth.org -> ENOTFOUND (被 egress proxy 封鎖)
+4. WebFetch: kadoa.com/potus/truth -> ENOTFOUND (被 egress proxy 封鎖)
+5. WebFetch: presidency.ucsb.edu -> ENOTFOUND (被 egress proxy 封鎖)
+6. WebFetch: trumpalert.app -> ENOTFOUND (被 egress proxy 封鎖)
+7. WebFetch: forth.news -> ENOTFOUND (被 egress proxy 封鎖)
+8. WebSearch: 無 December 1, 2026 貼文資料
+9. WebFetch: ca.news.yahoo.com -> ENOTFOUND (被 egress proxy 封鎖)
+
+結論：此 Cloud Session egress proxy 封鎖所有 Truth Social 相關資料來源。
+需要在環境設定中允許網域：truthsocial.com 或 thetrumparchive.com 等。
+
+上次記錄的貼文 ID：2026-11-30_117707589529384323
