@@ -1,54 +1,19 @@
-【執行摘要】2026-12-01 例行監控
+執行時間：2026-12-01（第二次執行）
+上次記錄 ID：2026-11-30_117707589529384323
 
-執行時間: 2026-12-01 UTC
+新貼文發現：3 則
 
-【上次記錄】
-last_seen_id: 2026-11-30_117707589529384323
-貼文時間: 2026-11-30 21:47 UTC (4:47 PM EST)
-貼文類型: 圖片貼文（Christmas tree photo）
-SHA: 751ec134d592419b3bc3ab380ffed71d6a71bc7d
+1. ID: 117712389382686861 (18:08 UTC)
+   主題：批評加州州長紐森赦免548名死刑犯，指示加速執行聯邦死刑
 
-【搜尋結果】
-未發現任何比 last_seen_id 更新的貼文。
+2. ID: 117712391683628483 (18:09 UTC)
+   主題：美國經濟以4.3%強勁增長，各項指標創歷史新高
 
-搜尋方式：
-- 方法 A（WebFetch truthsocial.com）: DNS 解析失敗（網路政策封鎖）
-- 方法 A（WebFetch truthsocial.com API）: DNS 解析失敗（網路政策封鎖）
-- 方法 B（WebSearch 多次搜尋）: 已執行，最新貼文仍為 2026-11-30
-- 方法 C（WebFetch thetrumparchive.com）: DNS 解析失敗（網路政策封鎖）
-- WebFetch 其他新聞/存檔網站（trumpstruth.org, trumpalert.app, kadoa.com, rollcall.com, yahoo.com, cbsnews.com, npr.org, wsls.com, conservativedailynews.com 等）: 全部 DNS 解析失敗
+3. ID: 117712392870528547 (18:09 UTC)
+   主題：宣示廢除USAID為重大成就，指控為左派資金池
 
-搜尋關鍵字已涵蓋：
-- "Trump Truth Social December 1 2026"
-- "Trump Truth Social posts today 2026-12-01"
-- "Trump midnight binge November 30 December 1 2026"
-- "Trump Truth Social Eisenkot Iran Israel December 1 2026"
-- "Super Intelligence Fox News Bream November 30 2026"
-- "Trump Truth Social new posts today December 2026"
+GitHub Push：成功（分支 claude/affectionate-mendel-l0cwh9）
+Telegram 推播：失敗——api.telegram.org 被 egress proxy 拒絕（HTTP 403）
+LINE 通知：由 GitHub Actions 自動處理（依賴 GitHub Push 成功）
 
-【已確認的 12 月 1 日公開資訊（非 Truth Social 貼文）】
-- 川普與以色列艾森科特通話，討論伊朗、解除哈馬斯武裝、亞伯拉罕協議（White House 未發聲明，川普未在 Truth Social 貼文）
-- 伊拉克 PM al-Zaidi 的支持貼文已在 11/28（星期五）發布，非 12/1 新貼文
-- Trump Media 宣布以比特幣還清 8.835 億美元可轉換票據（企業財務新聞，非 Truth Social 貼文）
-
-【結論】
-未發現 2026-12-01 日的新 Truth Social 貼文（在 last_seen_id 117707589529384323 之後）。
-搜尋引擎索引可能有時間延遲，無法完全排除今日稍後有新貼文的可能性。
-last_seen_id 維持不變: 2026-11-30_117707589529384323
-
-【GitHub Push】
-N/A（無新貼文，不更新 last_seen_id.txt）
-本執行日誌透過 git push 上傳
-
-【Telegram 推播】
-N/A（無新貼文，不推播）
-
-【LINE 通知】
-N/A（無新貼文）
-
-【網路限制說明】
-- truthsocial.com：DNS 解析失敗（被封鎖）
-- 大多數新聞/存檔網站：DNS 解析失敗（被封鎖）
-- api.telegram.org：被代理封鎖（HTTP 403）
-- api.github.com（寫入）：被代理封鎖
-- 僅 WebSearch 和 api.github.com（讀取）可用
+更新後 last_seen_id：2026-12-01_117712392870528547
