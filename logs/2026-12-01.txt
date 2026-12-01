@@ -1,0 +1,30 @@
+# 監控執行記錄 - 2026-12-01
+
+**執行時間：** 2026-12-01 UTC
+
+## 狀態
+未發現新貼文。
+
+## 上次記錄 ID
+117707589529384323（2026-11-30 4:47 PM EST）
+
+## 嘗試方法
+
+### 方法 A：直接 URL 抓取
+- truthsocial.com - **失敗**：域名被 session 網路政策封鎖
+
+### 方法 B：WebSearch 搜尋
+- 多次搜尋未發現晚於 ID 117707589529384323 的新貼文
+- 最新可辨識貼文為 2026-11-30 圖片貼文（即已追蹤的 last_seen_id）
+
+### 方法 C：第三方存檔網站
+以下網站均因網路政策封鎖：
+- thetrumparchive.com / trumpstruth.org / trumpalert.app / kadoa.com
+- msn.com / yahoo.com / thehill.com / thedailybeast.com / politifact.com
+
+## 結論
+搜尋結果顯示最新貼文（西班牙選舉、伊朗制裁、影視產業立法）均早於或等於 last_seen_id。
+目前無新貼文需推播。
+
+## 建議
+需在 session 網路政策中允許 truthsocial.com 及相關存檔網站以提升監控成效。
