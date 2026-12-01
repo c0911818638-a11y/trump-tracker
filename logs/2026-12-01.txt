@@ -1,0 +1,38 @@
+# 執行日誌：2026-12-01
+
+執行時間：2026-12-01 00:57:26 UTC
+最後記錄的貼文 ID：2026-11-30_117707589529384323
+
+## 執行結果
+
+無法取得新貼文。
+
+## 嘗試方式
+
+1. WebFetch https://truthsocial.com/@realDonaldTrump.rss -> 失敗（ENOTFOUND，網域未在允許清單）
+2. WebFetch https://truthsocial.com/api/v1/accounts/107780257626128497/statuses -> 失敗（ENOTFOUND）
+3. curl 直連 truthsocial.com -> 失敗（Proxy 403 Forbidden）
+4. WebFetch https://www.thetrumparchive.com/ -> 失敗（ENOTFOUND）
+5. WebFetch https://www.kadoa.com/potus/truth -> 失敗（ENOTFOUND）
+6. WebFetch https://www.trumpalert.app/latest-trump-truth-social-posts -> 失敗（ENOTFOUND）
+7. WebFetch https://www.trumpstruth.org/ -> 失敗（ENOTFOUND）
+8. WebSearch 多次搜尋 -> 未發現 2026-12-01 的新貼文
+
+## 搜尋結果摘要
+
+根據 WebSearch 搜尋結果，最新可索引貼文來自 2026-11-29（西班牙選舉相關），
+貼文 ID 均低於 last_seen_id（117707589529384323），即無新貼文。
+
+## 原因
+
+此雲端執行環境的網路政策封鎖了大部分外部網域，包含：
+- truthsocial.com
+- thetrumparchive.com
+- kadoa.com
+- trumpalert.app
+- trumpstruth.org
+- yahoo.com, msn.com, cnbc.com, newsweek.com, npr.org
+
+## 後續建議
+
+請在環境設定中開放 truthsocial.com 或 thetrumparchive.com 以便正常監控。
