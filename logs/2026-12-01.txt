@@ -1,0 +1,35 @@
+# 川普 Truth Social 監控日誌 - 2026-12-01
+
+**執行時間：** 2026-12-01T05:57:09Z
+**上次記錄貼文 ID：** 2026-11-30_117707589529384323
+
+## 執行結果
+
+**狀態：** 未發現新貼文
+
+## 嘗試的方法
+
+1. **方法 A（WebFetch - truthsocial.com）：** 失敗 - 網域被網路政策封鎖（ENOTFOUND）
+2. **方法 A（WebFetch - Truth Social API）：** 未嘗試（主域名已被封鎖）
+3. **方法 B（WebSearch）：** 部分成功 - 搜尋到的最新貼文為 2026-11-30，ID 低於上次記錄 ID
+4. **方法 C（WebFetch - thetrumparchive.com）：** 失敗 - 網域被網路政策封鎖
+
+## 被封鎖的網域
+
+- truthsocial.com
+- www.trumpstruth.org
+- www.trumpalert.app
+- www.kadoa.com
+- thetrumparchive.com
+- www.yahoo.com
+- www.newsweek.com
+- newrepublic.com
+- politifact.com
+- poynter.org
+- thehill.com
+
+## 結論
+
+透過 WebSearch 搜尋到的最新貼文 ID（來自搜尋快取）均低於上次記錄的 ID（117707589529384323）。
+目前無法確認是否有 2026-12-01 的新貼文，主要原因是多數新聞聚合網站被網路政策封鎖。
+本次不發送 Telegram 或 LINE 通知。
