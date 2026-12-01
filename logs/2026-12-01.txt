@@ -1,0 +1,8 @@
+2026-12-01 執行摘要：
+- 上次記錄貼文 ID：117707589529384323 (2026-11-30)
+- 方法 A (WebFetch truthsocial.com)：失敗 — 網域被 network policy 封鎖 (ENOTFOUND)
+- 方法 B (WebSearch)：已執行，未找到 2026-12-01 的確認新貼文；搜尋結果最新為 2026-11-30
+- 方法 C (WebFetch thetrumparchive.com)：失敗 — 網域被 network policy 封鎖 (ENOTFOUND)
+- 其他嘗試過的域名（均被封鎖）：trumpstruth.org, kadoa.com, trumpalert.app, rollcall.com, newsweek.com, politifact.com, foxnews.com, cnbc.com, forbes.com, aol.com, yahoo.com, morninghoney.com, x.com, thedailybeast.com, futurism.com, newrepublic.com
+- 結論：無法取得新貼文，今日不建立貼文檔，不推播 Telegram/LINE
+- 建議：在 Session 網路設定中加入 truthsocial.com 或其他替代來源的域名存取權限
