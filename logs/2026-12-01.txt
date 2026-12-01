@@ -1,0 +1,45 @@
+# 川普 Truth Social 監控日誌 - 2026-12-01
+
+執行時間：2026-12-01T00:00:00Z（排程自動執行）
+最後已知貼文 ID：2026-11-30_117707589529384323
+
+## 執行結果
+
+### 步驟 1：讀取上次記錄
+✅ 成功讀取 state/last_seen_id.txt
+- 上次貼文 ID：2026-11-30_117707589529384323
+- 檔案 SHA：751ec134d592419b3bc3ab380ffed71d6a71bc7d
+
+### 步驟 2：抓取川普最新貼文
+
+**方法 A（WebFetch）：**
+- ❌ truthsocial.com：DNS 解析失敗（網路政策封鎖）
+- ❌ 所有第三方追蹤站台（kadoa.com, trumpalert.app, thetrumparchive.com, trumpstruth.org, yahoo.com, msn.com, deadline.com）：均 DNS 解析失敗
+
+**方法 B（WebSearch）：**
+- ✅ 搜尋執行成功
+- 搜尋結果顯示最近貼文來自 2026-11-29 至 2026-11-30
+- 找到的貼文 ID（均早於 last_seen_id）：
+  - 117702280384393481（< 117707589529384323）
+  - 117666713950631493（< 117707589529384323）
+  - 117645456112067286（< 117707589529384323）
+  - 117571000109141399（< 117707589529384323）
+- 未找到任何 2026-12-01 的新貼文
+- 未找到任何 ID > 117707589529384323 的貼文
+
+**方法 C（Trump Archive）：**
+- ❌ thetrumparchive.com：DNS 解析失敗（網路政策封鎖）
+
+### 結論
+
+未發現新貼文。截至本次監控執行，川普最後已知發文為 2026-11-30。
+無需更新 last_seen_id.txt，無需推播 Telegram 或 LINE 通知。
+
+### 注意事項
+
+本 session 的網路政策僅允許部份域名存取。建議在 session 設定中允許以下域名以提升監控效果：
+- truthsocial.com
+- thetrumparchive.com
+- trumpstruth.org
+- kadoa.com
+- trumpalert.app
