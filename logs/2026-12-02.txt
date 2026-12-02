@@ -66,3 +66,31 @@ GitHub Actions line-notify.yml 由 main 分支 push 觸發
 - api.github.com（讀取）：可用
 - git push over HTTPS：可用
 - WebSearch：可用
+
+---
+
+【第二次執行】2026-12-02 05:57:45 UTC
+
+【上次記錄】
+last_seen_id: 2026-12-01_117713602284926155（2026-12-01 23:17 UTC / 6:17 PM EST）
+主題: 美國可負擔性和就業法案（BAAJA）兩黨通過
+
+【搜尋方式】
+- WebFetch truthsocial.com: DNS 解析失敗（網路政策封鎖）
+- WebFetch thetrumparchive.com: DNS 解析失敗（網路政策封鎖）
+- WebFetch 其他新聞/存檔網站（kadoa.com, unusualwhales.com, trumpalert.app, trumpstruth.org, rollcall.com, yahoo.com, newsquawk.com, msn.com）: 全部 DNS 解析失敗
+- WebSearch（extended）: 多次搜尋，未發現 ID > 117713602284926155 的新貼文
+
+【結論】
+未發現任何比 last_seen_id 更新的 2026-12-02 貼文。
+搜尋引擎可能尚未索引最新貼文，或川普尚未在 Truth Social 發文。
+last_seen_id 維持不變: 2026-12-01_117713602284926155
+
+【GitHub Push】
+N/A（無新貼文，不更新 last_seen_id.txt）
+
+【Telegram 推播】
+N/A（無新貼文，不推播）
+
+【LINE 通知】
+N/A（無新貼文）
