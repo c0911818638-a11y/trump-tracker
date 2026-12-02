@@ -1,68 +1,13 @@
-【執行摘要】2026-12-02 例行監控——發現 2 則新貼文
+執行時間: 2026-12-02T00:00:00Z (排程自動觸發)
+最後已知貼文 ID: 2026-12-01_117713602284926155
+最後已知貼文時間: 2026-12-01 23:17 UTC (6:17 PM ET)
+最後已知貼文內容: "Congratulations to both Republicans and Democrats for your Great Wisdom in passing the very Bipartisan American Affordability and Jobs Act of 2026..."
 
-執行時間: 2026-12-02 UTC
+檢查結果: 未發現新貼文
+- truthsocial.com: 被網路政策封鎖 (ENOTFOUND)
+- 其他追蹤站台 (trumpstruth.org, trumpalert.app, kadoa.com 等): 被網路政策封鎖
+- WebSearch 搜尋: 未找到任何日期為 2026-12-02 的新貼文
+- trumpstruth.org 最新索引貼文: status 43791 (= Truth Social ID 117713602284926155，與 last_seen_id 相同)
 
-【上次記錄】
-last_seen_id: 2026-12-01_117712392870528547
-貼文時間: 2026-12-01 18:09:30 UTC (1:09 PM EST)
-主題: USAID 解散
-SHA: c6c61e7c39aef62db4c58df4f0329f9240ebebdf
-
-【搜尋方式】
-- 方法 A（WebFetch truthsocial.com RSS）: DNS 解析失敗（網路政策封鎖）
-- 方法 A（WebFetch truthsocial.com API）: DNS 解析失敗（網路政策封鎖）
-- 方法 B（WebSearch 多次搜尋）: 已執行，發現新貼文資訊
-- 方法 C（WebFetch thetrumparchive.com）: DNS 解析失敗（網路政策封鎖）
-- WebFetch 其他新聞/存檔網站（trumpstruth.org, trumpalert.app, kadoa.com, rollcall.com, yahoo.com,
-  newsweek.com, breitbart.com, cbsnews.com, oann.com, cryptobriefing.com, etc.）: 全部 DNS 解析失敗
-
-【搜尋關鍵字】
-- "Trump Truth Social posts December 2 2026"
-- "Trump Truth Social new posts today December 2 2026 text content"
-- Trump Truth Social "American Affordability and Jobs Act" 2026 exact post text
-- Trump Truth Social "midterm" "2026" results questions post text
-- Trump Truth Social "Iraq" "al-Zaidi" "MAKE IRAQ GREAT AGAIN" December 2 2026
-- site:trumpstruth.org statuses 43792-43796
-
-【發現新貼文】2 則（比 last_seen_id 117712392870528547 更新）
-
-1. 貼文 ID: 117713111977092816（trumpstruth.org status 43790）
-   時間: 2026-12-01 21:12 UTC（美東時間下午 4:12）
-   主題: 川普支持伊拉克總理扎伊迪去武裝化反腐努力
-   重要程度: 高
-   檔案: posts/2026-12-01_117713111977092816.md
-
-2. 貼文 ID: 117713602284926155（trumpstruth.org status 43791）
-   時間: 2026-12-01 23:17 UTC（美東時間下午 6:17）
-   主題: 川普祝賀兩黨通過美國可負擔性和就業法案（BAAJA）
-   重要程度: 高
-   檔案: posts/2026-12-01_117713602284926155.md
-
-【2026-12-02 當日貼文】
-搜尋未發現任何 2026-12-02 日期的新 Truth Social 貼文（可能尚未發布或搜尋引擎未索引）
-
-【GitHub Push（步驟 5）】
-成功 — 推送至 main 分支
-- 新增 posts/2026-12-01_117713111977092816.md
-- 新增 posts/2026-12-01_117713602284926155.md
-- 更新 state/last_seen_id.txt → 2026-12-01_117713602284926155
-- 同時推送至開發分支 claude/affectionate-mendel-bwxo43
-注意: GitHub REST API 寫入被代理封鎖，改用 git push 直接推送至 main
-
-【Telegram 推播（步驟 6）】
-直接推播失敗 — api.telegram.org 被代理封鎖（HTTP 403）
-備援路徑: GitHub Actions telegram-notify.yml 已由 main 分支 push 觸發
-（posts/*.md 變更觸發條件已滿足）
-
-【LINE 通知（步驟 7）】
-GitHub Actions line-notify.yml 由 main 分支 push 觸發
-（posts/*.md 變更觸發條件已滿足）
-
-【網路限制說明】
-- truthsocial.com：DNS 解析失敗（被封鎖）
-- 大多數新聞/存檔網站：DNS 解析失敗（被封鎖）
-- api.telegram.org：被代理封鎖（HTTP 403）
-- api.github.com（寫入 REST API）：被代理封鎖
-- api.github.com（讀取）：可用
-- git push over HTTPS：可用
-- WebSearch：可用
+結論: 截至此次執行時，2026-12-01 18:17 ET 後無新貼文。
+未推播 Telegram 或 LINE (無新貼文)。
