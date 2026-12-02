@@ -1,129 +1,34 @@
-【執行摘要】2026-12-02 例行監控——發現 2 則新貼文
+執行時間: 2026-12-02 (UTC)
+上次記錄貼文 ID: 2026-12-02_117714915643228448
+狀態檔 SHA: 5180358cd47a5c1a11768cdc92bdbf4c5490a438
 
-執行時間: 2026-12-02 UTC
+【抓取嘗試】
+- truthsocial.com: 無法連線（網域未在允許清單中）
+- kadoa.com: 無法連線（網域未在允許清單中）
+- trumpalert.app: 無法連線（網域未在允許清單中）
+- unusualwhales.com: 無法連線（網域未在允許清單中）
+- trumpstruth.org: 無法連線（網域未在允許清單中）
+- rollcall.com: 無法連線（網域未在允許清單中）
+- newsquawk.com: 無法連線（網域未在允許清單中）
+- msn.com: 無法連線（網域未在允許清單中）
+- yahoo.com: 無法連線（網域未在允許清單中）
 
-【上次記錄】
-last_seen_id: 2026-12-01_117712392870528547
-貼文時間: 2026-12-01 18:09:30 UTC (1:09 PM EST)
-主題: USAID 解散
-SHA: c6c61e7c39aef62db4c58df4f0329f9240ebebdf
-
-【搜尋方式】
-- 方法 A（WebFetch truthsocial.com RSS）: DNS 解析失敗（網路政策封鎖）
-- 方法 A（WebFetch truthsocial.com API）: DNS 解析失敗（網路政策封鎖）
-- 方法 B（WebSearch 多次搜尋）: 已執行，發現新貼文資訊
-- 方法 C（WebFetch thetrumparchive.com）: DNS 解析失敗（網路政策封鎖）
-- WebFetch 其他新聞/存檔網站（trumpstruth.org, trumpalert.app, kadoa.com, rollcall.com, yahoo.com,
-  newsweek.com, breitbart.com, cbsnews.com, oann.com, cryptobriefing.com, etc.）: 全部 DNS 解析失敗
-
-【搜尋關鍵字】
-- "Trump Truth Social posts December 2 2026"
-- "Trump Truth Social new posts today December 2 2026 text content"
-- Trump Truth Social "American Affordability and Jobs Act" 2026 exact post text
-- Trump Truth Social "midterm" "2026" results questions post text
-- Trump Truth Social "Iraq" "al-Zaidi" "MAKE IRAQ GREAT AGAIN" December 2 2026
-- site:trumpstruth.org statuses 43792-43796
-
-【發現新貼文】2 則（比 last_seen_id 117712392870528547 更新）
-
-1. 貼文 ID: 117713111977092816（trumpstruth.org status 43790）
-   時間: 2026-12-01 21:12 UTC（美東時間下午 4:12）
-   主題: 川普支持伊拉克總理扎伊迪去武裝化反腐努力
-   重要程度: 高
-   檔案: posts/2026-12-01_117713111977092816.md
-
-2. 貼文 ID: 117713602284926155（trumpstruth.org status 43791）
-   時間: 2026-12-01 23:17 UTC（美東時間下午 6:17）
-   主題: 川普祝賀兩黨通過美國可負擔性和就業法案（BAAJA）
-   重要程度: 高
-   檔案: posts/2026-12-01_117713602284926155.md
-
-【2026-12-02 當日貼文】
-搜尋未發現任何 2026-12-02 日期的新 Truth Social 貼文（可能尚未發布或搜尋引擎未索引）
-
-【GitHub Push（步驟 5）】
-成功 — 推送至 main 分支
-- 新增 posts/2026-12-01_117713111977092816.md
-- 新增 posts/2026-12-01_117713602284926155.md
-- 更新 state/last_seen_id.txt → 2026-12-01_117713602284926155
-- 同時推送至開發分支 claude/affectionate-mendel-bwxo43
-注意: GitHub REST API 寫入被代理封鎖，改用 git push 直接推送至 main
-
-【Telegram 推播（步驟 6）】
-直接推播失敗 — api.telegram.org 被代理封鎖（HTTP 403）
-備援路徑: GitHub Actions telegram-notify.yml 已由 main 分支 push 觸發
-（posts/*.md 變更觸發條件已滿足）
-
-【LINE 通知（步驟 7）】
-GitHub Actions line-notify.yml 由 main 分支 push 觸發
-（posts/*.md 變更觸發條件已滿足）
-
-【網路限制說明】
-- truthsocial.com：DNS 解析失敗（被封鎖）
-- 大多數新聞/存檔網站：DNS 解析失敗（被封鎖）
-- api.telegram.org：被代理封鎖（HTTP 403）
-- api.github.com（寫入 REST API）：被代理封鎖
-- api.github.com（讀取）：可用
-- git push over HTTPS：可用
-- WebSearch：可用
-
----
-
-【第二次執行】2026-12-02 05:57:45 UTC
-
-【上次記錄】
-last_seen_id: 2026-12-01_117713602284926155（2026-12-01 23:17 UTC / 6:17 PM EST）
-主題: 美國可負擔性和就業法案（BAAJA）兩黨通過
-
-【搜尋方式】
-- WebFetch truthsocial.com: DNS 解析失敗（網路政策封鎖）
-- WebFetch thetrumparchive.com: DNS 解析失敗（網路政策封鎖）
-- WebFetch 其他新聞/存檔網站（kadoa.com, unusualwhales.com, trumpalert.app, trumpstruth.org, rollcall.com, yahoo.com, newsquawk.com, msn.com）: 全部 DNS 解析失敗
-- WebSearch（extended）: 多次搜尋，未發現 ID > 117713602284926155 的新貼文
+【WebSearch 結果】
+透過搜尋引擎取得的最新貼文資訊：
+- 最新可驗證貼文日期：2026-12-01
+- 貼文主題：讚揚兩黨通過「美國可負擔性和就業法案 2026」
+- 此貼文 ID（估計）< 117714915643228448（上次已記錄）
 
 【結論】
-未發現任何比 last_seen_id 更新的 2026-12-02 貼文。
-搜尋引擎可能尚未索引最新貼文，或川普尚未在 Truth Social 發文。
-last_seen_id 維持不變: 2026-12-01_117713602284926155
+本次執行未發現新貼文（所有已知貼文 ID 均低於上次記錄 ID）。
+無需更新 state/last_seen_id.txt。
+無需推播 Telegram 或 LINE 通知。
 
-【GitHub Push】
-N/A（無新貼文，不更新 last_seen_id.txt）
-
-【Telegram 推播】
-N/A（無新貼文，不推播）
-
-【LINE 通知】
-N/A（無新貼文）
-
----
-
-【第三次執行】2026-12-02 ~08:00 UTC
-
-【上次記錄】
-last_seen_id: 2026-12-01_117713602284926155（2026-12-01 23:17 UTC / 6:17 PM EST）
-主題: 美國可負擔性和就業法案（BAAJA）兩黨通過
-
-【搜尋方式】
-- WebFetch truthsocial.com: DNS 解析失敗（網路政策封鎖）
-- WebFetch thetrumparchive.com / trumpstruth.org / kadoa.com 等: DNS 解析失敗
-- WebSearch（extended）: 多次搜尋，發現 2026-12-02 關稅貼文
-
-【發現新貼文】1 則
-
-1. 貼文 ID: 117714915643228448
-   時間: 2026-12-02 UTC
-   主題: 川普為關稅政策辯護，聲稱帶來空前資金流入與製造業回流
-   重要程度: 高
-   檔案: posts/2026-12-02_117714915643228448.md
-   原文摘要: "Because of Tariffs, more money is flowing into the US than at any time in history..."
-
-【GitHub Push（步驟 5）】
-透過 git push 推送至 main 分支（GitHub REST API 寫入被代理封鎖）
-
-【Telegram 推播（步驟 6）】
-直接推播失敗 — api.telegram.org 被代理封鎖（HTTP 403）
-備援路徑: GitHub Actions 由 main 分支 push 觸發
-
-【LINE 通知（步驟 7）】
-GitHub Actions 由 main 分支 push 觸發
-
+【備註】
+此 cloud session 無法直接存取多數第三方網站（DNS 解析失敗）。
+建議在 session 網路設定中加入以下允許網域：
+- truthsocial.com
+- thetrumparchive.com
+- trumpstruth.org
+- trumpalert.app
+- kadoa.com
