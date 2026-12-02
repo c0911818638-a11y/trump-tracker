@@ -274,3 +274,21 @@ last_seen_id: 2026-12-02_117714915643228448（2026-12-01 23:51 PM EST）
 【LINE 通知（步驟 7）】
 GitHub Actions line-notify.yml 已由 main 分支 push 觸發（posts/*.md 變更觸發條件已滿足）
 
+
+---
+【第八次執行】2026-12-02 23:58 UTC
+=================================
+上次記錄 ID：117717429641526072（約翰韋恩機場，10:30 AM ET）
+
+【搜尋方式】
+- WebFetch truthsocial.com / thetrumparchive.com 等：全部 DNS 解析失敗（網路政策封鎖）
+- WebSearch（extended）：多次搜尋
+
+【搜尋結果】
+- 關稅「dummies」貼文 ID：117714915643228448 → 早於 last_seen_id，已記錄
+- 其他發現的貼文 ID：均低於 117717429641526072
+- 找到的 Dec 2 午後新貼文：無
+
+【結論】
+本次無新貼文，不需更新 last_seen_id 或推播通知。
+
