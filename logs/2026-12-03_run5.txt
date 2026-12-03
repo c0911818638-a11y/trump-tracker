@@ -25,8 +25,8 @@
   - git push: 嘗試推送至 main
 
 步驟 6: Telegram 推播
-  - 已嘗試推播
-  - 若失敗: api.telegram.org 被 proxy 封鎖（HTTP 403）
+  - 狀態: 失敗（api.telegram.org 被 proxy 封鎖，HTTP 403，connect_rejected）
+  - 錯誤: Telegram 推播失敗：api.telegram.org 被 egress proxy 封鎖（HTTP 403）
 
 步驟 7: LINE 通知
   - GitHub Actions 在 push to main 後自動觸發 line-notify.yml
