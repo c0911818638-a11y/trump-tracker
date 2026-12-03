@@ -8,7 +8,9 @@
 - ID: 117723302346950955
 - 時間: 2026-12-03 約 16:23 UTC (11:23 AM EST)
 - 主題: NVIDIA/黃仁勳聽證、攻擊華倫和布魯門薩爾
-- GitHub 上傳: 成功（git push）
-- Telegram 推播: 待執行
+- GitHub 上傳: 成功（git push 至 main）
+- Telegram 推播: 失敗（proxy 封鎖 api.telegram.org，HTTP 403）
+- LINE 推播: 依賴 GitHub Actions 自動觸發
 
-抓取方式: WebSearch（truthsocial.com 被 proxy 封鎖）
+抓取方式: WebSearch（truthsocial.com、thehill.com、yahoo.com 等被 proxy 封鎖，改用搜尋）
+錯誤記錄: Telegram 推播失敗 - api.telegram.org 被 egress proxy 封鎖（connect_rejected HTTP 403）
