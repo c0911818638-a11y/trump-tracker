@@ -77,3 +77,39 @@ GitHub Actions 由 main 分支 push 觸發（若 workflow 已設置）
 - api.github.com（讀取）：可用
 - git push over HTTPS：可用
 - WebSearch：可用
+
+---
+
+【第二次執行（同日）】
+執行時間: 2026-12-03 (UTC 更晚時間)
+last_seen_id: 2026-12-02_117719496641526072
+
+【搜尋結果】
+- 方法 A（WebFetch truthsocial.com RSS/API）: DNS 解析失敗
+- 方法 B（WebSearch 多次搜尋）: 已執行
+- 方法 C（WebFetch thetrumparchive.com 等多個存檔網站）: 全部 DNS 解析失敗
+
+【搜尋關鍵字】
+- "Trump Truth Social posts December 3 2026"
+- "Trump Truth Social Christmas tree lighting December 3 2026"
+- "Trump Truth Social new post December 3 2026 morning latest"
+- 多個針對 12/3 的日期限定搜尋
+
+【比較結果】
+搜尋未找到任何新貼文（ID > 117719496641526072）。
+最新搜尋結果仍為 2026-12-02 日的貼文（Joe Louis 赦免、關稅文章、橙縣機場），
+均已在上次執行時處理完畢。
+
+trumpstruth.org 最新存檔狀態仍為 43795（2026-12-02 影片貼文），
+未出現新的 43796+ 狀態（表示川普尚未發布 12/3 新貼文，或搜尋引擎尚未索引）。
+
+川普 12/3 預定行程：
+- 下午 2:15 PM ET：在內政部簽署法案
+- 下午 6:00 PM ET：國家聖誕樹點燈典禮
+（以上行程可能會產生相關 Truth Social 貼文，但本次搜尋未找到）
+
+【結論】
+本次執行：無新貼文
+state/last_seen_id.txt：維持不變（2026-12-02_117719496641526072）
+Telegram 推播：未推播（無新貼文）
+LINE 通知：未推播（無新貼文）
