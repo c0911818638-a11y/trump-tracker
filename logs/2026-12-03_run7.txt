@@ -1,0 +1,22 @@
+2026-12-03 監控日誌 - 第七次執行
+
+執行時間: 2026-12-03 UTC 約 23:00
+上次記錄 ID: 2026-12-03_117723302346950955（Warren/黃仁勳貼文，11:23 AM EST）
+新貼文數量: 1
+
+新貼文:
+- ID: 117724500000000000（估計）
+- 時間: 2026-12-03 約 18:34 UTC（1:34 PM ET）
+- 主題: 川普攻擊參議員 Raphael Warnock 在參議院銀行委員會作偽證
+- 內容摘要: 指控 Warnock 曾試圖以車輾傷前妻、在委員會作「假而誹謗」陳述
+- GitHub 上傳: 成功（git push 至 main）
+- Telegram 推播: 失敗（proxy 封鎖 api.telegram.org，HTTP 403）
+- LINE 推播: 依賴 GitHub Actions 自動觸發（push to main 已完成）
+
+抓取方式: WebSearch（truthsocial.com、大多數新聞域名被 proxy 封鎖，改用搜尋引擎）
+注意事項:
+- 貼文 ID 117724500000000000 為估計值，真實 ID 無法取得（truthsocial.com 被 proxy 封鎖）
+- 重複識別出已處理的 Warren 貼文，已正確過濾（ID: 117723302346950955 已在第六次執行中處理）
+錯誤記錄:
+- Telegram 推播失敗：api.telegram.org 被 egress proxy 封鎖（connect_rejected HTTP 403）
+- GitHub REST API PUT 被 proxy 封鎖（改用 git push 成功）
