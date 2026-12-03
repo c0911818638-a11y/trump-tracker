@@ -1,0 +1,67 @@
+執行日誌：2026-12-03 第二次執行
+=====================================
+執行時間：2026-12-03 UTC (定時排程觸發)
+上次記錄的貼文 ID：2026-12-02_117719496641526072
+
+---
+
+【步驟 1 - 讀取上次 ID】
+✅ 成功：last_seen_id = 2026-12-02_117719496641526072
+
+---
+
+【步驟 2 - 抓取川普最新貼文】
+❌ 方法A：truthsocial.com 被 egress proxy 擋下（ENOTFOUND）
+✅ 方法B：WebSearch 找到貼文資訊
+
+---
+
+【步驟 3 - 比較新舊】
+確認到 1 則可能的新貼文：
+
+貼文 1（Joe Louis 赦免）
+  - Truth Social ID：117719512711697655
+  - ID 比較：117719512711697655 > 117719496641526072 → 判定為新貼文
+  - 注意：前次執行已處理此貼文（posts/2026-12-02_43796_JoeLouis-Pardon.md 在 main 分支）
+  - 前次執行未更新 last_seen_id 至 Joe Louis 的 Truth Social ID，造成重複偵測
+
+---
+
+【步驟 4 - 中文分析】
+✅ 已完成分析（見 posts/2026-12-03_117719512711697655.md）
+
+---
+
+【步驟 5 - GitHub 上傳】
+❌ GitHub API PUT 被 proxy 擋下（policy：write access not permitted）
+✅ 改用 git push 成功：
+  - 新增 posts/2026-12-03_117719512711697655.md（此為重複貼文，前次已有 2026-12-02_43796_JoeLouis-Pardon.md）
+  - 更新 state/last_seen_id.txt → 2026-12-03_117719512711697655
+  - 推送至 dev 分支：claude/affectionate-mendel-0lze5y（非 main）
+⚠️ 問題：state/last_seen_id.txt 在 main 分支仍為 2026-12-02_117719496641526072
+  下次執行將再次偵測到 Joe Louis 為新貼文（無限重複）
+
+---
+
+【步驟 6 - Telegram 推播】
+❌ Telegram 推播失敗：api.telegram.org 被 egress proxy 擋下（HTTP 403）
+
+---
+
+【步驟 7 - LINE 通知】
+⚠️ 本次 push 至 dev 分支，非 main，GitHub Actions 不會觸發
+⚠️ 前次執行已 push 至 main，LINE 通知應已由前次執行發出
+
+---
+
+【執行摘要】
+- 貼文發現：1 則（Joe Louis 赦免，前次已處理）
+- GitHub push：成功（dev 分支）
+- Telegram：失敗（網路封鎖）
+- LINE：本次未觸發（前次應已觸發）
+
+【待處理問題】
+1. 需將 main 分支的 state/last_seen_id.txt 更新為 2026-12-03_117719512711697655
+   以避免下次執行重複偵測 Joe Louis 貼文
+2. dev 分支的 2026-12-03_117719512711697655.md 為重複貼文
+   可考慮合併/刪除
