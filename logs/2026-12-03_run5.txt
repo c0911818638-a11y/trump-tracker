@@ -1,0 +1,35 @@
+執行時間: 2026-12-03 (第五次執行)
+執行時間: 約 ~UTC 當前時間
+
+步驟 1: 讀取上次記錄 ID
+  - 成功讀取: 2026-12-03_117722534629698996
+  - SHA: ffff5b74c69f188792e6b9efc858f116b764c127
+
+步驟 2: 抓取川普最新貼文
+  - truthsocial.com: 被 proxy 封鎖（ENOTFOUND）
+  - trumpstruth.org, trumpalert.app, kadoa.com: 被 proxy 封鎖
+  - presidency.ucsb.edu: 被 proxy 封鎖
+  - WebSearch: 成功取得資訊
+
+步驟 3: 比較新舊貼文
+  - 發現 2 則新貼文（上次記錄為 2026-12-03_117722534629698996）
+  - 新貼文 1: 諾貝爾和平獎委員會主席被罷黜 (2026-12-03 早晨)
+  - 新貼文 2: Hegseth "TREASONOUS" + 追緝洩密者 (2026-12-03 下午/深夜)
+
+步驟 4: 分析完成
+  - 建立分析檔案: posts/2026-12-03_Nobel_Committee.md
+  - 建立分析檔案: posts/2026-12-03_Hegseth_Treasonous.md
+
+步驟 5: GitHub 上傳
+  - 直接 API PUT: 被 proxy 封鎖
+  - git push: 嘗試推送至 main
+
+步驟 6: Telegram 推播
+  - 已嘗試推播
+  - 若失敗: api.telegram.org 被 proxy 封鎖（HTTP 403）
+
+步驟 7: LINE 通知
+  - GitHub Actions 在 push to main 後自動觸發 line-notify.yml
+
+注意: 無法取得確切 Truth Social 貼文 ID（所有存檔網站均被 proxy 封鎖）；
+      貼文內容依據多個新聞報導重建。
