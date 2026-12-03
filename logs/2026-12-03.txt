@@ -1,79 +1,38 @@
-【執行摘要】2026-12-03 例行監控——發現 1 則新貼文（喬·路易斯死後赦免）
+== 執行摘要 2026-12-03 ==
 
-執行時間: 2026-12-03 UTC
+[步驟 1] 讀取 last_seen_id:
+  - 上次記錄: 2026-12-02_117719496641526072
+  - SHA: cdef999511a307cdebe54e74a3b03e72a21883d4
 
-【上次記錄】
-last_seen_id: 2026-12-02_117717429641526072
-貼文時間: 2026-12-02 15:30 UTC（美東時間 10:30 AM）
-主題: 橙縣更名約翰韋恩機場爭議
-trumpstruth.org status: 43793
-SHA: 0ebd596f4a304ad36731b6715dad12fd6663994e
+[步驟 2] 抓取川普貼文:
+  - truthsocial.com: 被網路政策阻擋 (ENOTFOUND)
+  - thetrumparchive.com: 被網路政策阻擋 (ENOTFOUND)
+  - 改用 WebSearch 搜尋最新貼文
+  - 透過搜尋結果確認新貼文
 
-【搜尋方式】
-- 方法 A（WebFetch truthsocial.com RSS）: DNS 解析失敗（網路政策封鎖）
-- 方法 A（WebFetch truthsocial.com API）: DNS 解析失敗（網路政策封鎖）
-- 方法 B（WebSearch 多次搜尋）: 已執行，發現新貼文資訊
-- 方法 C（WebFetch thetrumparchive.com）: DNS 解析失敗（網路政策封鎖）
-- WebFetch 其他新聞/存檔網站（trumpstruth.org, trumpalert.app, kadoa.com, rollcall.com, yahoo.com,
-  thedailybeast.com, huffpost.com, thehill.com, nbcnews.com, cbsnews.com, 247wallst.com,
-  irishstar.com, businesstoday.in, tribuneindia.com, express-gazette.com, wegotthiscovered.com,
-  jbiznews.com, rawstory.com, washingtonsun.com, ibtimes.co.uk, political.org, mezha.net,
-  foxnews.com 等）: 全部 DNS 解析失敗
+[步驟 3] 比較新舊:
+  - 確認新貼文: Joe Louis 赦免公告
+  - 貼文 ID: 117719512711697655 (> last_seen_id 117719496641526072)
+  - 貼文連結: https://truthsocial.com/@realDonaldTrump/posts/117719512711697655
+  - 發布時間: 2026-12-02 傍晚 EST (last_seen_id 後約 4 分鐘)
 
-【搜尋關鍵字】
-- "Trump Truth Social posts December 3 2026"
-- "Trump Truth Social new posts today December 3 2026 text content"
-- Trump Truth Social "Joe Louis" pardon full text December 2 2026
-- Trump Truth Social December 2 2026 video post "43795" OR "43794" content
-- Trump Truth Social "December 3" 2026 tariff pardon Christmas Vance
-- Trump news December 3 2026 latest Iran tariff midterm economy bill signing
-- site:trumpstruth.org statuses 43794-43797
-- Trump Truth Social midnight tariff rant 293 words full text December 2026
+[步驟 4] 中文分析: 已完成 (見 posts/2026-12-02_117719512711697655.md)
 
-【發現新貼文】1 則確認 + 2 則部分已知
+[步驟 5] GitHub 上傳:
+  - GitHub API 寫入: 被代理阻擋 (HTTP 403)
+  - 改用 git push: 成功推送至 claude/affectionate-mendel-aapt9f 分支
+  - 注意: 推送至開發分支 (非 main)，state/last_seen_id.txt 在 main 分支未更新
+  - GitHub Actions 工作流程 (LINE/Telegram) 需在 main 分支觸發
 
-1. 貼文 ID: 43796（trumpstruth.org status；Truth Social 原始 ID 因網路封鎖無法取得）
-   時間: 2026-12-02 ~00:20 UTC（美東時間下午 7:20 PM）
-   主題: 川普頒發喬·路易斯死後赦免（聯邦稅務）
-   重要程度: 中
-   檔案: posts/2026-12-02_43796_JoeLouis-Pardon.md
-   原文摘要: "It is my Honor today to give a Full and Complete Pardon to the Late, Great, Joe Louis..."
+[步驟 6] Telegram 推播:
+  - 狀態: 失敗
+  - 原因: Telegram 推播失敗：api.telegram.org 被 egress 政策阻擋 (HTTP 403)
+  - 此雲端執行環境的網路政策不允許連線至 api.telegram.org
 
-2. 貼文 ID: 43795（trumpstruth.org status；未分析）
-   時間: 2026-12-02 22:49 UTC（美東時間下午 5:49 PM）
-   類型: 影片貼文（video post）——內容因網路封鎖無法取得
-   備註: 未建立分析檔案（內容不明）
+[步驟 7] LINE 備援通知:
+  - 由於步驟 5 未推送至 main，GitHub Actions 工作流程未觸發
+  - line-notify.yml 和 telegram-notify.yml 只在 main 分支觸發
 
-3. 貼文 ID: 43794（trumpstruth.org status；未確認）
-   時間: 2026-12-02，約 15:30–22:49 UTC 之間
-   備註: 存在疑似，但因所有存檔網站均被封鎖，無法確認內容
-
-【2026-12-03 當日貼文】
-搜尋未發現任何 2026-12-03 日期的新 Truth Social 貼文（可能尚未發布或搜尋引擎未索引）
-川普當日行程：下午 2:15 PM ET 在內政部簽署法案；下午 6:00 PM ET 出席國家聖誕樹點燈典禮
-（上述行程來自 forth.news 新聞摘要，但對應 Truth Social 貼文未在搜尋結果中確認）
-
-【GitHub Push（步驟 5）】
-透過 git push 推送至 main 分支
-- 新增 posts/2026-12-02_43796_JoeLouis-Pardon.md
-- 更新 state/last_seen_id.txt → 2026-12-02_43796（trumpstruth.org 狀態格式）
-- 本日誌 logs/2026-12-03.txt
-
-注意: GitHub REST API 寫入被代理封鎖，改用 git push 直接推送至 main
-注意: Truth Social 原始 ID 因網路封鎖無法取得，本次以 trumpstruth.org 狀態編號 43796 更新 last_seen_id
-
-【Telegram 推播（步驟 6）】
-直接推播嘗試中——api.telegram.org 歷次執行均被代理封鎖（HTTP 403）
-備援路徑: GitHub Actions 由 main 分支 push 觸發（若 workflow 已設置）
-
-【LINE 通知（步驟 7）】
-GitHub Actions 由 main 分支 push 觸發（若 workflow 已設置）
-
-【網路限制說明】
-- truthsocial.com：DNS 解析失敗（被封鎖）
-- 大多數新聞/存檔網站（約 20+ 個域名）：DNS 解析失敗（被封鎖）
-- api.telegram.org：被代理封鎖（HTTP 403）
-- api.github.com（寫入 REST API）：被代理封鎖
-- api.github.com（讀取）：可用
-- git push over HTTPS：可用
-- WebSearch：可用
+== 建議行動 ==
+1. 合併 claude/affectionate-mendel-aapt9f 分支至 main 以更新狀態並觸發通知
+2. 或者在允許的網路環境中設定此監控系統
