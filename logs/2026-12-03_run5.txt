@@ -1,0 +1,67 @@
+【執行摘要】2026-12-03 第五次監控——無新貼文
+
+執行時間: 2026-12-03 15:03 UTC
+
+【上次記錄】
+last_seen_id: 2026-12-03_117722534629698996
+貼文時間: 2026-12-03 08:08 AM EST（13:08 UTC）
+主題: 否認 Washington Post 報導稱欲撤換 Pete Hegseth；稱 Hegseth 為「Secretary of War」
+trumpstruth.org status: 43798
+
+【搜尋方式】
+- 方法 A（WebFetch truthsocial.com RSS/API）: 被代理封鎖（403 Forbidden）
+- 方法 A（WebFetch thetrumparchive.com）: DNS 解析失敗
+- 方法 B（WebSearch 多次搜尋）: 已執行
+- WebFetch 新聞存檔網站（trumpstruth.org, trumpalert.app, kadoa.com, x.com,
+  thedailybeast.com, huffpost.com, thehill.com, nbcnews.com, cbsnews.com,
+  rawstory.com, foxnews.com, thehill.com, mediaite.com, aa.com.tr,
+  soapcentral.com, wegotthiscovered.com, rsbnetwork.com, wjla.com,
+  newsquawk.com, aljazeera.com, yahoo.com 等）: 全部 DNS 解析失敗或被代理封鎖
+
+【搜尋關鍵字】
+- "Trump Truth Social posts December 3 2026"
+- "Trump Truth Social new post December 3 2026"
+- "Trump Truth Social 117722" OR "117723" December 2026
+- Trump Truth Social December 3 2026 "world stage" OR "Nobel" OR "tariff" OR "China"
+- Trump announcement statement today December 3 2026
+- Trump "Joe Louis" pardon Truth Social post December 3 2026 ID
+- BAAJA "American Affordability and Jobs Act" passed House December 2026
+- Trump Truth Social "BAAJA" December 3 2026
+
+【搜尋發現】
+透過 WebSearch 確認的 2026-12-03 相關貼文：
+
+1. ID 117722534629698996（已記錄，=last_seen_id）：2026-12-03 08:08 AM EST
+   主題：否認 WaPo 報導撤換 Hegseth、稱「Treasonous」
+   - 完整否認撤換 Hegseth 的報導
+   - 稱 Hegseth 為「Secretary of War」「Bad A**」
+   - 提及委內瑞拉（"We won the war in Venezuela in one day"）
+   - 提及伊朗戰爭（"kicking the hell out of Iran"）
+
+其他已確認但「更早」的貼文（ID < last_seen_id，非新貼文）：
+- ID 117719512711697655：Joe Louis 拳擊手遺族赦免（2026-12-02）——已分析
+- 2026-12-02 John Wayne 機場改名反對——已分析
+- 2026-12-01/02 關稅深夜發文——已分析
+
+【未確認可能存在的新貼文】
+搜尋到以下可能相關的 headline，但無法確認其 ID 或是否比 last_seen_id 更新：
+- "US President Trump hails bipartisan American Affordability and Jobs Act 2026 on Truth Social"
+  （newsquawk.com，DNS 封鎖，日期待確認）
+  → 研究顯示 BAAJA 於 2026-11 月由參議院通過，眾議院尚待投票
+  → 此貼文可能為 11 月版本（較舊），無法確認為 12 月 3 日新貼
+
+【結論】
+未發現比 last_seen_id（117722534629698996）更新的貼文。
+本次監控（第 5 次，2026-12-03 15:03 UTC）無新貼文可推播。
+
+【未執行項目】
+- 步驟 5（GitHub 上傳貼文）：無新貼文，不需執行
+- 步驟 6（Telegram 推播）：無新貼文，不推播
+- 步驟 7（LINE 通知）：無新貼文，不推播
+
+【環境限制提醒】
+此 Claude Code 遠端執行環境的網路代理策略封鎖了幾乎所有外部新聞和社交媒體網站：
+- truthsocial.com（代理 403）
+- x.com / twitter.com（DNS 解析失敗）
+- 各大新聞網站（DNS 解析失敗）
+建議：在環境設定中允許 truthsocial.com 以實現直接 API 存取。
