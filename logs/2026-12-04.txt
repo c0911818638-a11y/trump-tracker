@@ -13,8 +13,9 @@
 - 2026-12-04_117727813560277332.md（Veto Corleone）
 - 2026-12-04_117727821553968595.md（Seditious Six）
 
-GitHub push 狀態：執行中
-Telegram 推播狀態：執行中
+GitHub push 狀態：成功（已推送至 main 分支，commit ff7ac70）
+Telegram 直接推播狀態：失敗（api.telegram.org 被 egress proxy 封鎖，與前幾次執行相同）
+GitHub Actions 觸發：已觸發（push to main with posts/*.md），將由 GitHub Actions 完成 Telegram 推播
 
 注意：
 - truthsocial.com 被 proxy 封鎖，改用 WebSearch 搜尋新聞報導取得貼文內容
