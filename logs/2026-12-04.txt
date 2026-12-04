@@ -1,29 +1,41 @@
-執行時間：2026-12-04 (UTC)
-上次 ID：2026-12-03_117724500000000000
-新 ID：2026-12-04_117727822070978218
+# 執行日誌 2026-12-04
 
-找到的新貼文（2026-12-04 早晨 ET）：
-1. ID 117727813560277332 - Veto Corleone 圖片（6:31 AM EST）
-2. ID 117727819363959528 - WINNING 圖形（6:32 AM EST）
-3. ID 117727819893453508 - 喬路易斯赦免圖片（6:32 AM EST，原始宣告已於 12-02 存檔）
-4. ID 117727821553968595 - Seditious Six 橫幅（6:33 AM EST）
-5. ID 117727822070978218 - 股市獲利圖形（6:33 AM EST）
+**執行時間：** 2026-12-04 21:57:27 UTC
+**上次記錄的貼文 ID：** 2026-12-04_117727822070978218
 
-存檔貼文（寫入 posts/）：
-- 2026-12-04_117727813560277332.md（Veto Corleone）
-- 2026-12-04_117727821553968595.md（Seditious Six）
+## 步驟 1：讀取上次記錄 ✅
+成功從 GitHub 讀取 last_seen_id.txt
+上次貼文 ID：117727822070978218
 
-GitHub push 狀態：成功（已推送至 main 分支，commit ff7ac70）
-Telegram 直接推播狀態：失敗（api.telegram.org 被 egress proxy 封鎖，與前幾次執行相同）
-GitHub Actions 觸發：已觸發（push to main with posts/*.md），將由 GitHub Actions 完成 Telegram 推播
+## 步驟 2：抓取川普最新貼文 ❌
 
-注意：
-- truthsocial.com 被 proxy 封鎖，改用 WebSearch 搜尋新聞報導取得貼文內容
-- thetrumparchive.com / trumpstruth.org / trumpalert.app / presidency.ucsb.edu 被 proxy 封鎖
-- 貼文 ID 與時間戳從搜尋結果中確認
+### 方法 A：直接訪問 Truth Social ❌
+- https://truthsocial.com/@realDonaldTrump.rss → DNS 解析失敗 (ENOTFOUND)
+- https://truthsocial.com/api/v1/accounts/107780257626128497/statuses → DNS 解析失敗 (ENOTFOUND)
 
----
-第二次執行時間：2026-12-04 13:58 UTC
-結果：無新貼文
-確認所有早晨貼文（6:31-6:33 AM EST）均已於上次執行存檔
-最後確認 ID：117727822070978218（U.S. STOCKS SURGE UNDER TRUMP，6:33 AM EST）
+### 方法 B：WebSearch 搜尋 ✅ (部分)
+搜尋到的貼文 ID：
+- 117727813560277332（Dec 4, 2026 3:33 AM）→ 比 last_seen 舊，已追蹤
+- 117727820817813779（Dec 4, 2026 4:31 AM）→ 比 last_seen 舊，已追蹤
+
+未找到比 last_seen ID (117727822070978218) 更新的貼文 ID。
+
+### 方法 C：訪問 Trump Archive ❌
+- https://www.thetrumparchive.com/ → DNS 解析失敗 (ENOTFOUND)
+- 其他第三方聚合網站（trumpstruth.org, kadoa.com, trumpalert.app 等）→ DNS 解析失敗
+
+## 步驟 3：比較結果
+搜尋到的所有貼文 ID 均小於 last_seen_id (117727822070978218)，
+無法確認是否有新貼文（網路限制無法直接訪問 Truth Social）。
+
+## 結論
+由於本執行環境的網路政策限制，無法直接訪問 truthsocial.com 及大多數第三方聚合網站。
+搜尋結果未顯示比 last_seen 更新的貼文。
+
+**不建立新貼文檔、不推播通知。**
+
+## 建議
+請在執行環境的網路設定中允許以下網域：
+- truthsocial.com
+- thetrumparchive.com（或其他可靠的 Truth Social 聚合網站）
+
