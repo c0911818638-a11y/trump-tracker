@@ -14,3 +14,22 @@
 - truthsocial.com 在此 session 的網路政策中被封鎖
 - 資料來自 WebSearch 新聞報導彙整
 - Telegram 推播將在下一步執行
+
+步驟 5 GitHub Push：成功
+- 分支：claude/affectionate-mendel-gm730z
+- 已上傳 2 篇新貼文分析
+
+步驟 6 Telegram 推播：失敗
+- 原因：api.telegram.org:443 被 egress proxy 封鎖 (HTTP 403 connect_rejected)
+- 此 session 的網路政策不允許連線至 Telegram API
+- 建議：在 Claude Code Remote session 設定中允許 api.telegram.org
+
+步驟 7 LINE 通知：
+- GitHub Push 成功，GitHub Actions 應自動觸發 line-notify.yml workflow
+- 請確認 workflow 是否正常執行
+
+執行摘要：
+- 共找到 2 篇新貼文（Dec 3 晚間）
+- GitHub 歸檔：成功
+- Telegram 推播：失敗（proxy 封鎖）
+- LINE 通知：由 GitHub Actions 處理
