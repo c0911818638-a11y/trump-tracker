@@ -1,0 +1,43 @@
+執行時間：2026-12-04（自動排程觸發）
+
+=== 執行摘要 ===
+
+步驟 1 - 讀取上次貼文 ID：成功
+  上次 ID：2026-12-03_117724500000000000
+  SHA：513d8478bc7f05d354fd32fa4236da9fe3b5b83f
+
+步驟 2 - 抓取川普最新貼文：
+  方法 A（WebFetch truthsocial.com）：失敗 — 網域不在允許清單（DNS 無法解析）
+  方法 A（WebFetch thetrumparchive.com）：失敗 — 同上
+  方法 B（WebSearch）：成功 — 透過搜尋引擎彙整多來源新聞報導找到貼文資訊
+  方法 C（WebFetch trumpstruth.org）：失敗 — 網域不在允許清單
+
+步驟 3 - 比較新舊 ID：成功
+  找到新貼文：117725122468763981（> 上次 117724500000000000）
+  來源：Breitbart、TechCrunch、Mediaite 等多家媒體報導，於 2026-12-03 Senate Banking Committee 聽證期間發出
+
+步驟 4 - 中文分析：已完成
+  檔案：posts/2026-12-03_117725122468763981.md
+
+步驟 5 - GitHub 上傳：
+  GitHub REST API（curl）：失敗 — proxy 拒絕對 api.github.com 的 PUT 請求
+  git push（HTTPS）：成功 — 推送到 claude/affectionate-mendel-qn7q7e 分支
+  注意：由於 session 限制無法推送至 main，GitHub Actions LINE 通知不會觸發
+
+步驟 6 - Telegram 推播：失敗
+  原因：proxy 拒絕對 api.telegram.org 的連線（HTTP 403，非白名單網域）
+
+步驟 7 - LINE 通知：
+  未執行——步驟 5 的 git push 成功但推送到 dev 分支，非 main 分支
+  .github/workflows/line-notify.yml 僅監聽 main 分支的 posts/**.md 變更
+  LINE 通知未觸發
+
+=== 建議 ===
+
+若要使通知管道正常運作，請在 session 網路設定中加入以下允許網域：
+  - api.telegram.org（Telegram 推播）
+  - truthsocial.com（直接抓取貼文）
+  - thetrumparchive.com / trumpstruth.org（備援來源）
+
+或將 line-notify.yml 改為也監聽 dev 分支（branches: [main, 'claude/*']），
+或允許本 session 推送至 main 分支。
