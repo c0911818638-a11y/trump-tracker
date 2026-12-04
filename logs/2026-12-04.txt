@@ -1,29 +1,33 @@
-執行時間：2026-12-04 (UTC)
-上次 ID：2026-12-03_117724500000000000
-新 ID：2026-12-04_117727822070978218
+# 川普 Truth Social 監控日誌
+日期：2026-12-04
+時間（UTC）：17:01:33
 
-找到的新貼文（2026-12-04 早晨 ET）：
-1. ID 117727813560277332 - Veto Corleone 圖片（6:31 AM EST）
-2. ID 117727819363959528 - WINNING 圖形（6:32 AM EST）
-3. ID 117727819893453508 - 喬路易斯赦免圖片（6:32 AM EST，原始宣告已於 12-02 存檔）
-4. ID 117727821553968595 - Seditious Six 橫幅（6:33 AM EST）
-5. ID 117727822070978218 - 股市獲利圖形（6:33 AM EST）
+## 執行結果：無新貼文
 
-存檔貼文（寫入 posts/）：
-- 2026-12-04_117727813560277332.md（Veto Corleone）
-- 2026-12-04_117727821553968595.md（Seditious Six）
+### 上次記錄
+- 最後貼文 ID：117727822070978218
+- 日期：2026-12-04（早晨 6:32-6:34 AM ET）
 
-GitHub push 狀態：成功（已推送至 main 分支，commit ff7ac70）
-Telegram 直接推播狀態：失敗（api.telegram.org 被 egress proxy 封鎖，與前幾次執行相同）
-GitHub Actions 觸發：已觸發（push to main with posts/*.md），將由 GitHub Actions 完成 Telegram 推播
+### 本次搜尋
+- 嘗試方法：WebFetch（truthsocial.com RSS、API - 被封鎖）
+- 嘗試方法：WebFetch（thetrumparchive.com - 被封鎖）
+- 嘗試方法：WebSearch（找到多個 December 4 貼文）
 
-注意：
-- truthsocial.com 被 proxy 封鎖，改用 WebSearch 搜尋新聞報導取得貼文內容
-- thetrumparchive.com / trumpstruth.org / trumpalert.app / presidency.ucsb.edu 被 proxy 封鎖
-- 貼文 ID 與時間戳從搜尋結果中確認
+### 找到的 December 4 貼文（全部比 last_seen_id 舊）
+1. ID: 117727813560277332 - 「Veto Corleone」圖片（6:31 AM ET）
+2. ID: 117727820817813779 - 「These are the real facts, and we WIN!!!」（6:33 AM ET）
+3. ID: 117727821553968595 - 「Seditious Six」圖片（6:33 AM ET）
+4. 其他早晨圖片貼文（6:32 AM ET - ID 均低於 last_seen_id）
 
----
-第二次執行時間：2026-12-04 13:58 UTC
-結果：無新貼文
-確認所有早晨貼文（6:31-6:33 AM EST）均已於上次執行存檔
-最後確認 ID：117727822070978218（U.S. STOCKS SURGE UNDER TRUMP，6:33 AM EST）
+### 結論
+所有找到的貼文 ID 均低於 last_seen_id（117727822070978218）。
+trumpstruth.org 最高 archive ID 為 43817（2026-12-04 6:32 AM）。
+本次執行無新貼文可處理。
+
+### 外部網站封鎖狀況
+以下網站在本 session 中無法存取：
+- truthsocial.com
+- thetrumparchive.com
+- trumpstruth.org
+- thehill.com, yahoo.com, cnbc.com, abc7ny.com 等新聞網站
+建議在 session 網絡設定中允許這些域名以提高準確性。
