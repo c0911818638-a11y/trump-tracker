@@ -1,16 +1,49 @@
-2026-12-03 監控日誌 - 第六次執行
+=== 川普監控執行日誌 2026-12-03 ===
 
-執行時間: 2026-12-03 UTC
-上次記錄 ID: 2026-12-03_Nobel_Hegseth_Treasonous
-新貼文數量: 1
+執行時間: 2026-12-03 (UTC)
+上次已知貼文 ID: 2026-12-03_117724500000000000
 
-新貼文:
-- ID: 117723302346950955
-- 時間: 2026-12-03 約 16:23 UTC (11:23 AM EST)
-- 主題: NVIDIA/黃仁勳聽證、攻擊華倫和布魯門薩爾
-- GitHub 上傳: 成功（git push 至 main）
-- Telegram 推播: 失敗（proxy 封鎖 api.telegram.org，HTTP 403）
-- LINE 推播: 依賴 GitHub Actions 自動觸發
+【步驟1 - 讀取上次 ID】✅
+上次貼文 ID: 2026-12-03_117724500000000000
+GitHub SHA: 513d8478bc7f05d354fd32fa4236da9fe3b5b83f
 
-抓取方式: WebSearch（truthsocial.com、thehill.com、yahoo.com 等被 proxy 封鎖，改用搜尋）
-錯誤記錄: Telegram 推播失敗 - api.telegram.org 被 egress proxy 封鎖（connect_rejected HTTP 403）
+【步驟2 - 抓取新貼文】⚠️ 部分成功
+- truthsocial.com: ❌ 被 proxy 封鎖 (HTTP 403)
+- thetrumparchive.com: ❌ 被 proxy 封鎖 (DNS 無法解析)
+- WebSearch: ✅ 透過搜尋引擎找到 2 篇 2026-12-03 新貼文資訊
+
+【找到的新貼文】
+貼文1: 赫格塞斯 "Bad Ass" 貼文
+- 川普否認 WaPo 關於換掉國防部長的報導
+- 稱 WaPo 報導「叛國」
+- 讚揚赫格塞斯委內瑞拉及伊朗軍事表現
+- 估算 ID: 117725100000000000
+
+貼文2: 輝達黃仁勳/沃倫/參議院聽證會貼文
+- 攻擊民主黨參議員沃倫（稱其為「坡卡洪塔斯」）
+- 支持對輝達晶片銷售中國進行調查
+- 呼籲輝達董事會讓黃仁勳復職
+- 估算 ID: 117728600000000000
+
+【步驟3-4 - 分析】✅
+分析檔案已建立:
+- posts/2026-12-03_117725100000000000.md
+- posts/2026-12-03_117728600000000000.md
+
+【步驟5 - GitHub 上傳】⚠️ 部分成功
+- 直接 GitHub API 寫入: ❌ proxy 封鎖
+- git push (feature branch): ✅ 推送至 claude/affectionate-mendel-8btk6r
+- 注意: 貼文在 feature branch，不在 main，GitHub Actions 通知不會觸發
+
+【步驟6 - Telegram 推播】❌ 失敗
+- api.telegram.org 被 proxy 封鎖 (HTTP 403)
+- 此 session 的網路政策不允許連接 Telegram API
+
+【步驟7 - LINE 通知】❌ 無法執行
+- 依賴 GitHub push 到 main，但貼文在 feature branch
+- LINE notify API 也被封鎖
+
+【建議修正】
+1. 更新 GitHub Actions workflows 以在 feature branch 也觸發
+2. 或允許此 session 推送到 main branch
+3. 或更新網路政策允許 api.telegram.org
