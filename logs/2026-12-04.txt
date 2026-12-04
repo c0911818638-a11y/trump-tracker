@@ -1,0 +1,22 @@
+執行時間：2026-12-04 (UTC)
+上次 ID：2026-12-03_117724500000000000
+新 ID：2026-12-04_117727822070978218
+
+找到的新貼文（2026-12-04 早晨 ET）：
+1. ID 117727813560277332 - Veto Corleone 圖片（6:31 AM EST）
+2. ID 117727819363959528 - WINNING 圖形（6:32 AM EST）
+3. ID 117727819893453508 - 喬路易斯赦免圖片（6:32 AM EST，原始宣告已於 12-02 存檔）
+4. ID 117727821553968595 - Seditious Six 橫幅（6:33 AM EST）
+5. ID 117727822070978218 - 股市獲利圖形（6:33 AM EST）
+
+存檔貼文（寫入 posts/）：
+- 2026-12-04_117727813560277332.md（Veto Corleone）
+- 2026-12-04_117727821553968595.md（Seditious Six）
+
+GitHub push 狀態：執行中
+Telegram 推播狀態：執行中
+
+注意：
+- truthsocial.com 被 proxy 封鎖，改用 WebSearch 搜尋新聞報導取得貼文內容
+- thetrumparchive.com / trumpstruth.org / trumpalert.app / presidency.ucsb.edu 被 proxy 封鎖
+- 貼文 ID 與時間戳從搜尋結果中確認
