@@ -1,0 +1,20 @@
+執行時間：2026-12-04（下午執行）
+上次記錄 ID：2026-12-04_117727822070978218
+
+找到新貼文：2 則
+1. ID: 117729724166609233 (14:37 EST) - 台積電破土典禮現場圖片（總統印章旗幟+建設工地）
+2. ID: 117729725990745132 (14:37 EST) - "265 Billion Dollars worth of Construction! President DONALD J. TRUMP"
+
+背景資訊：
+- 川普親赴亞利桑那州鳳凰城，出席台積電第五期校區破土典禮
+- 台積電累計美國投資承諾：2650億美元（含2026年7月新增1000億美元）
+- 出席貴賓：蘋果CEO Tim Cook、AMD CEO Lisa Su、Broadcom CEO Hock Tan、Qualcomm CEO Cristiano Amon
+- 預計創造21,000個工作機會
+
+GitHub push：成功（branch: claude/affectionate-mendel-dw6tua）
+  - posts/2026-12-04_117729724166609233.md
+  - posts/2026-12-04_117729725990745132.md
+  - state/last_seen_id.txt 更新為 2026-12-04_117729725990745132
+
+Telegram 推播：失敗 - api.telegram.org 被 egress proxy 拒絕（HTTP 403）
+LINE 通知：由 GitHub Actions (.github/workflows/line-notify.yml) 自動處理
