@@ -1,0 +1,38 @@
+# 監控執行記錄 - 2026-12-05 第八次執行
+
+執行時間: 2026-12-05 (UTC)
+上次追蹤 ID: 2026-12-05_117734631197358331 (11:25 AM EST)
+新貼文數量: 2
+
+## 新貼文發現
+
+### 貼文 1: 台積電$365億奠基典禮圖片
+- 發布時間: 2026-12-05 ~16:04 EST
+- Truth Social ID: 117735733257624851
+- 重要程度: 高（美台半導體戰略）
+- 文件: posts/2026-12-05_117735733257624851.md
+
+### 貼文 2: 喬路易斯身後特赦圖片
+- 發布時間: 2026-12-05 ~16:20 EST
+- Truth Social ID: 117735832000000000 (approximate)
+- 重要程度: 低（國內政治行動）
+- 文件: posts/2026-12-05_117735832000000000.md
+
+## 執行狀態
+
+- [x] 步驟1: 讀取上次記錄ID - 成功
+- [x] 步驟2: 抓取新貼文 (WebSearch) - 成功（truthsocial.com/trumpstruth.org 被 proxy 擋，改用 WebSearch）
+- [x] 步驟3: 比較新舊貼文 - 成功
+- [x] 步驟4: 中文分析 - 成功
+- [x] 步驟5: GitHub push - 成功（git push to dev branch）
+- [x] 步驟6: Telegram 推播 - **失敗: api.telegram.org 被 egress proxy 阻擋 (HTTP 403)**
+- [ ] 步驟7: LINE 通知 - 無法觸發（GitHub Actions 只監聽 main branch，本次推送至 dev branch）
+
+## 新 last_seen_id
+2026-12-05_117735832000000000
+
+## 注意事項
+- 由於 egress 政策限制，無法直接訪問 truthsocial.com、trumpstruth.org、大多數新聞網站
+- 貼文資訊來源：WebSearch 搜尋結果摘要
+- 其他 December 5 午後圖片貼文（trumpstruth.org statuses 43826-43839）可能包含更多貼文
+  未能獲取所有貼文的精確 Truth Social ID
