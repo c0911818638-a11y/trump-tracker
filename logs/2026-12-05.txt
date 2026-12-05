@@ -1,0 +1,23 @@
+執行時間：2026-12-05 (UTC)
+上次 ID：2026-12-04_117729725990745132
+新 ID：2026-12-04_117731381620185132
+
+找到的新貼文（2026-12-04 下午至夜間 ET）：
+1. ID 117730500000000001（估算）- AI影片《美好人生》仿作，川普配文「Wow!」(下午約 6:30 ET)
+2. ID 117731381620185132（估算）- 感謝法官庫珀允許甘迺迪藝術中心施工（晚間 9:38 PM ET）
+
+存檔貼文（寫入 posts/）：
+- 2026-12-04_117730500000000001_AIVideo-WonderfulLife-Reagan-Wow.md
+- 2026-12-04_117731381620185132_KennedyCenter-JudgeCooper-Renovation.md
+
+注意：
+- truthsocial.com 被 proxy 封鎖
+- truthsocial.com API 被 proxy 封鎖
+- thetrumparchive.com / trumpstruth.org / trumpalert.app / presidency.ucsb.edu / mediaite.com 等被 proxy 封鎖
+- yahoo.com / axios.com / nbcnews.com / redstate.com / particle.news 等被 proxy 封鎖
+- 貼文內容從 WebSearch 搜尋結果中確認
+- 貼文 ID 為估算值（基於 state ID 與時間差計算），非實際 Truth Social post ID
+- 2026-12-04 下午的背景：川普參加 TSMC 亞利桑那州破土典禮後前往雷根圖書館（雷根國家防衛論壇）
+
+GitHub push 狀態：（見本次 git commit）
+Telegram 推播狀態：待執行
