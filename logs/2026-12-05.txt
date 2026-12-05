@@ -1,0 +1,15 @@
+Trump Truth Social 監控日誌 - 2026-12-05
+
+執行時間: 2026-12-05T00:57:22Z
+上次記錄 ID: 2026-12-04_117729725990745132
+對應原文: 265 Billion Dollars worth of Construction! President DONALD J. TRUMP
+發布時間: 2026-12-04 14:37 ET
+
+執行結果: 未發現新貼文
+
+嘗試方法:
+1. 方法 A (WebFetch RSS): 失敗 - truthsocial.com DNS 解析失敗 (網路政策封鎖)
+2. 方法 B (WebSearch): 部分成功 - 最新存檔貼文為 2026-12-04，未找到 2026-12-05 新貼文
+3. 方法 C (Trump Archive): 失敗 - thetrumparchive.com / trumpstruth.org DNS 解析失敗
+
+結論: 未發現新貼文。可能原因：存檔網站尚未索引今日貼文，或川普今日尚未發文。
