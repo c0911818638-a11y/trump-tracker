@@ -150,3 +150,38 @@
   - last_seen_id.txt 保持不變: 2026-12-04_117731766722411440
 
 結論: 第五次執行無新貼文發現，結束。
+
+---
+## 第六次執行 (2026-12-05 ~19:00 UTC)
+
+步驟 1 - 讀取上次 ID:
+  last_seen_id: 2026-12-04_117731766722411440 (sha: b1ec2df1f1ec7a320eaa4dc7bc3b347ac506030d)
+
+步驟 2 - 抓取貼文:
+  - truthsocial.com: BLOCKED (DNS)
+  - thetrumparchive.com: BLOCKED (DNS)
+  - trumpstruth.org: BLOCKED (DNS)
+  - WebSearch extended mode: 搜尋 "December 5 2026" 貼文
+
+步驟 3 - 比較新舊貼文:
+  發現新貼文:
+  * 2026-12-05 11:25 EST - ID: 117734631197358331
+    類型: 影片貼文
+    主題: G20峰會/俄羅斯代表團/伊朗戰爭/核武立場
+
+步驟 4 - 分析並建立檔案:
+  建立: posts/2026-12-05_117734631197358331.md ✓
+
+步驟 5 - GitHub 更新:
+  - GitHub API: BLOCKED (proxy 403)
+  - git push to main: 成功 ✓
+  - state/last_seen_id.txt 更新: 2026-12-05_117734631197358331 ✓
+
+步驟 6 - Telegram 推播:
+  - api.telegram.org: BLOCKED (proxy 403)
+  - Telegram 推播失敗：egress proxy 拒絕連線 (HTTP 403)
+
+步驟 7 - LINE 通知:
+  - 依賴 GitHub Actions (main 已更新，應自動觸發)
+
+結論: 發現 1 篇新貼文，已寫入 GitHub，Telegram 被 proxy 封鎖，LINE 由 GitHub Actions 處理。
