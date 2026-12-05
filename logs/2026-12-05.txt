@@ -1,0 +1,39 @@
+執行時間：2026-12-05 (UTC)
+上次 ID：2026-12-04_117729725990745132
+
+結果：無新貼文
+
+搜尋摘要：
+- 透過 WebSearch 搜尋 Trump Truth Social December 5, 2026 posts
+- 未發現任何比 ID 117729725990745132 更新的貼文
+- trumpstruth.org 存檔顯示最新貼文 ID 為 117729724166609233（比上次已存檔 ID 低）
+- 無 December 5, 2026 新貼文被任何搜尋引擎索引
+
+方法嘗試：
+1. 方法 A（Truth Social RSS/API）：失敗 - truthsocial.com 被 proxy 封鎖
+2. 方法 B（WebSearch）：執行 - 多次搜尋，未找到 Dec 5 新貼文
+3. 方法 C（Trump Archive）：失敗 - thetrumparchive.com 被 proxy 封鎖
+
+封鎖網域（本次 session）：
+- truthsocial.com
+- thetrumparchive.com
+- trumpstruth.org
+- trumpalert.app
+- kadoa.com
+- rawstory.com
+- thehill.com
+- rollcall.com
+- yahoo.com
+- nbcnews.com
+- cbsnews.com
+- presidency.ucsb.edu
+- news.sbs.co.kr
+
+已知 Dec 4 貼文背景（供參考）：
+- 凌晨：Nvidia/Jensen Huang 聽證相關貼文（12-03 至 12-04）
+- 06:31-06:33 AM EST：Veto Corleone、WINNING 圖形等連發貼文
+- 下午：訪問亞利桑那 TSMC 晶片廠奠基典禮（$2650億建設）
+- 晚間 9:38 PM：甘迺迪中心建設勝利貼文
+
+Telegram 推播：無（無新貼文）
+GitHub Actions：無觸發（無新 posts/ 檔案推送）
