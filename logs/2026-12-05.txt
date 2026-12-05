@@ -40,3 +40,20 @@
 2. Mike Waltz任白宮新聞發言人 (ID: 117731766722411440 估算)
    - 重要程度: 中
    - 川普宣布任命駐聯合國大使Waltz為新聞發言人，2027/1/1起
+
+---
+
+第二次執行 - 2026-12-05 07:56 UTC
+
+步驟 1 - 上次記錄: 2026-12-04_117731766722411440
+
+步驟 2 - 搜尋新貼文:
+  - truthsocial.com: BLOCKED
+  - thetrumparchive.com: BLOCKED
+  - 其他聚合網站 (trumpstruth.org, kadoa.com, trumpalert.app 等): BLOCKED
+  - WebSearch: 未找到 2026-12-05 的新貼文
+
+步驟 3 - 比較結果:
+  無新貼文（現在是 UTC 07:56 = EST 02:56，川普尚未發文）
+
+結論: 無新貼文，不推播通知。
