@@ -1,0 +1,25 @@
+執行時間：2026-12-05 (UTC)
+上次 ID：2026-12-04_117729725990745132
+新 ID（估算）：2026-12-05_117731649067926372
+
+找到的新貼文（2026-12-04 晚上 EST）：
+1. ID 估算 117731381929318292 - 甘迺迪中心整修裁定感謝Judge Cooper（9:38 PM EST）
+   trumpstruth.org 參照 #43823
+2. ID 估算 117731649067926372 - 攻擊James Carville「最愚蠢瘋子」（10:46 PM EST）
+   trumpstruth.org 參照 #43824
+
+存檔貼文（寫入 posts/）：
+- 2026-12-04_117731381929318292_KennedyCenter-Cooper-Thankyou.md（甘迺迪中心感謝Judge Cooper）
+- 2026-12-04_117731649067926372_Carville-Dumbest-Lunatics.md（攻擊Carville）
+
+注意：
+- truthsocial.com 被 proxy 封鎖，改用 WebSearch 搜尋新聞報導取得貼文內容
+- 以下域名被 proxy 封鎖：trumpstruth.org, thetrumparchive.com, trumpalert.app, presidency.ucsb.edu, axios.com, ibtimes.co.uk, yahoo.com, thehill.com, x.com, heartlandernews.com 等
+- 貼文 ID 為基於時間差估算值（無法從搜尋結果取得實際 Truth Social ID）
+- 估算方法：依據前序貼文 ID 增量速率（約 65,558,186 ID 單位/秒）推算
+- 2026-12-05 目前為止無新貼文（搜尋未找到任何 12/05 貼文）
+
+GitHub push 狀態：推送至 claude/affectionate-mendel-5eahn4 分支（非 main，GitHub Actions 不觸發）
+Telegram 直接推播狀態：執行中（見步驟6）
+LINE 備援通道：因未推送至 main 分支，GitHub Actions 不觸發，備援無效
+主要通知管道：Telegram 直接推播
