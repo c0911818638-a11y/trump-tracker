@@ -76,3 +76,25 @@ Telegram 推播失敗: api.telegram.org 被 agent proxy 封鎖 (403 Forbidden, n
 LINE 通知: 依賴 GitHub Actions (.github/workflows/line-notify.yml) 自動觸發（GitHub push 已成功）
 
 更新後 last_seen_id: 2026-12-06_117741482683789719
+
+=== 執行摘要 (2026-12-06T23:03:28Z) ===
+上次記錄貼文 ID: 117741482683789719（4:27 PM EST，Iran NYT 文章）
+
+**本次執行結果：**
+- 比 last_seen_id 更新的貼文：**0 則**（無新貼文）
+- 發現先前遺漏的中段時間貼文（比 last_seen_id 舊，補充存檔）：**3 則**
+
+**補充存檔貼文（非新貼文，為先前監控遺漏）：**
+1. ID: 117740520777649761 (12:22 PM EST) - AI 嬰兒向軍人敬禮影片："So cute!!!"
+2. ID: 117740682748808698 (1:04 PM EST) - 2019 彭薩科拉海軍基地恐怖攻擊七週年紀念
+3. ID: 117741136572533672 (2:59 PM EST) - Floyd Mayweather vs Corley 拳擊影片
+
+**取得方法：**
+- WebSearch: 部分成功（trumpstruth.org status 43856-43862 索引資料）
+- WebFetch: 幾乎全部失敗（DNS ENOTFOUND，環境網路政策封鎖）
+
+**GitHub push:** 進行中
+**Telegram 推播:** 嘗試中（前次記錄顯示 api.telegram.org 被封鎖）
+**LINE 通知:** 無新貼文，不觸發 GitHub Actions
+
+last_seen_id: 保持不變（2026-12-06_117741482683789719）
