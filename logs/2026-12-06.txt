@@ -98,3 +98,7 @@ LINE 通知: 依賴 GitHub Actions (.github/workflows/line-notify.yml) 自動觸
 **LINE 通知:** 無新貼文，不觸發 GitHub Actions
 
 last_seen_id: 保持不變（2026-12-06_117741482683789719）
+
+Telegram 推播失敗（2026-12-06T23:04:28Z）: api.telegram.org 被 agent proxy 封鎖 (HTTP 403) - 與前次執行相同
+GitHub push 成功至 branch: claude/affectionate-mendel-ess6z4 (commit 4782a1a)
+LINE 通知：依賴 GitHub Actions，因推送至開發分支而非 main，可能不觸發
