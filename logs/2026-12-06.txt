@@ -1,0 +1,51 @@
+# 川普 Truth Social 監控日誌 — 2026-12-06
+
+**執行時間：** 2026-12-06 09:56:14 UTC
+**上次記錄 ID：** 2026-12-05_117736151830056367
+
+## 本次執行結果
+
+未發現新貼文。
+
+## 嘗試方法
+
+### 方法 A：直接存取 Truth Social
+- https://truthsocial.com/@realDonaldTrump.rss → **失敗**（網路政策封鎖：ENOTFOUND truthsocial.com）
+- https://truthsocial.com/api/v1/accounts/107780257626128497/statuses → **未嘗試**（同域名）
+
+### 方法 B：WebSearch 搜尋
+- 搜尋「Trump Truth Social posts December 6 2026」→ **未找到 12/6 新貼文**
+- 搜尋「Trump Truth Social posts today site:truthsocial.com OR site:thetrumparchive.com」→ **未找到比 last_seen_id 新的貼文**
+- 搜尋「Trump Truth Social new posts December 6 2026 truthsocial.com post ID」→ **未找到**
+
+### 方法 C：第三方封存站
+- https://thetrumparchive.com/ → **失敗**（ENOTFOUND）
+- https://www.trumpstruth.org/ → **失敗**（ENOTFOUND）
+- https://www.trumpalert.app/ → **失敗**（ENOTFOUND）
+- https://www.kadoa.com/potus/truth → **失敗**（ENOTFOUND）
+- https://www.msn.com → **失敗**（ENOTFOUND）
+- https://nbcnewyork.com → **失敗**（ENOTFOUND）
+- https://irishstar.com → **失敗**（ENOTFOUND）
+
+## 搜尋到的最新可用貼文資訊
+
+根據 WebSearch 結果：
+- 最新可確認貼文來自 2026-12-05（與 last_seen_id 相符或更早）
+- 搜尋結果中出現的 Truth Social 貼文 URL ID：117293599348325006（低於 last_seen_id）
+- 未找到 ID 大於 117736151830056367 的任何貼文
+
+## 結論
+
+**無新貼文**（或因網路限制無法確認），未產生貼文分析檔，未發送推播通知。
+last_seen_id 維持不變。
+
+## 網路限制說明
+
+此執行環境的網路政策封鎖了大部分第三方新聞及追蹤網站。
+如需完整功能，請在環境設定中開放以下域名：
+- truthsocial.com
+- thetrumparchive.com
+- trumpstruth.org
+- trumpalert.app
+- kadoa.com
+- msn.com（新聞聚合）
