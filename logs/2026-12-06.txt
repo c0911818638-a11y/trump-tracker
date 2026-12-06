@@ -1,0 +1,38 @@
+# 川普 Truth Social 監控日誌 - 2026-12-06
+
+執行時間：2026-12-06 00:58 UTC
+
+## 狀態：無新貼文
+
+上次記錄的貼文 ID：2026-12-05_117736151830056367
+（trumpstruth.org archive ID: 43840，於 2026-12-05 5:51 PM EST）
+
+## 方法嘗試記錄
+
+### 方法 A - 直接存取 Truth Social
+- truthsocial.com：ENOTFOUND（網路政策封鎖）
+- 無法直接抓取 RSS 或 API
+
+### 方法 B - WebSearch
+- 搜尋「Trump Truth Social posts December 6 2026」：無新貼文
+- 搜尋「trumpstruth.org status 43841-43845」：無結果
+- 搜尋多個關鍵字組合：均顯示 Dec 5 之前的貼文
+
+### 方法 C - 第三方 Archive（均被網路政策封鎖）
+- trumpstruth.org：ENOTFOUND
+- thetrumparchive.com：ENOTFOUND
+- trumpalert.app：ENOTFOUND
+- kadoa.com：ENOTFOUND
+- x.com：ENOTFOUND
+
+## 結論
+
+透過搜尋引擎找到的最新已確認貼文均早於或等於上次記錄的 ID。
+目前 2026-12-06 尚無確認的新貼文可供處理。
+
+## 注意
+
+建議在 Cloud Session 設定中將以下域名加入允許清單以提高準確性：
+- truthsocial.com
+- trumpstruth.org
+- thetrumparchive.com
