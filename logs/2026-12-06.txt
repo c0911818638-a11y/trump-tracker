@@ -1,63 +1,64 @@
-## 監控執行記錄 - 2026-12-06（第一次執行）
+# 執行日誌 2026-12-06
 
-**執行時間：** 2026-12-06T11:02:42Z
-**上次記錄貼文 ID：** 2026-12-05_117736151830056367
-**上次記錄貼文：** 蒸汽彈射器圖片貼文（2026年12月5日 17:51 EST，trumpstruth.org status 43840）
+## 執行時間
+2026-12-06 21:02 UTC
 
----
+## 步驟摘要
 
-## 執行結果
+### 步驟1 - 讀取上次記錄
+- 上次 ID: 117740519025132403 (SHA: 6db05a1bcd1982a30652ca408e6cdcc56bf1567d)
+- 狀態: 成功
 
-**新貼文：** 無（未發現比上次記錄更新的貼文）
+### 步驟2 - 抓取最新貼文
+- 方法A (truthsocial.com): 失敗 - 網域被代理封鎖 (ENOTFOUND)
+- 方法A (Truth Social API): 失敗 - 網域被代理封鎖
+- 方法B (WebSearch): 成功 - 透過搜尋引擎獲取貼文資訊
+- 方法C (thetrumparchive.com): 失敗 - 網域被代理封鎖
 
-## 嘗試取得方法
+### 步驟3 - 比較新舊
+- 上次 ID: 117740519025132403
+- 找到 3 則新貼文:
+  * ID 117740520777649761 (12:22 PM EST)
+  * ID 117741134045573685 (~2:59 PM EST)
+  * ID 117741136572533670 (~3:00 PM EST)
 
-| 方法 | 結果 |
-|------|------|
-| WebFetch: truthsocial.com RSS | 失敗 - DNS ENOTFOUND（環境網路政策封鎖） |
-| WebFetch: truthsocial.com API | 失敗 - DNS ENOTFOUND |
-| WebFetch: trumpstruth.org | 失敗 - DNS ENOTFOUND |
-| WebFetch: trumpalert.app | 失敗 - DNS ENOTFOUND |
-| WebFetch: thetrumparchive.com | 失敗 - DNS ENOTFOUND |
-| WebFetch: trump.fm | 失敗 - DNS ENOTFOUND |
-| WebFetch: 各新聞媒體 (thedailybeast, huffpost, foxnews, nbcnews, thehill, yahoo 等) | 均 BLOCKED |
-| WebSearch (Method B) | 部分成功 |
+### 步驟4 - 貼文分析
+- 完成 3 則貼文的中文分析
+- 分析檔案已建立於 scratchpad
 
-## 搜尋資料摘要
+### 步驟5 - GitHub 上傳
+- GitHub API 被代理封鎖 (403 Forbidden)
+- 改用 git push 成功推送至 origin/claude/affectionate-mendel-dhk6uo
+- 新增檔案:
+  * posts/2026-12-06_117740520777649761.md
+  * posts/2026-12-06_117741134045573685.md
+  * posts/2026-12-06_117741136572533670.md
+- 更新 state/last_seen_id.txt -> 2026-12-06_117741136572533670
+- 狀態: 成功 (git push)
 
-透過 WebSearch 搜尋引擎蒐集的資訊：
+### 步驟6 - Telegram 推播
+- Telegram 推播失敗：api.telegram.org 被組織 egress 政策封鎖 (HTTP 403 from proxy)
+- 所有3則貼文的 Telegram 通知均未送出
 
-**已確認的 2026-12-05 貼文（比 last_seen_id 舊）：**
-- 17:51 EST：蒸汽彈射器圖片（ID: 117736151830056367，trumpstruth.org status 43840）← 即 last_seen_id
-- 17:05 EST：CIA 白宮會議時程圖片（已存檔）
-- 16:28 EST：台積電鳳凰城破土圖片（已存檔）
-- 11:16 PM December 4：Mike Waltz 任白宮新聞發言人（trumpstruth.org status 43825）← 已存檔
-- December 4 晚：James Carville 364字攻擊貼文（法比利）← 已存檔
+### 步驟7 - LINE 通知
+- 由 GitHub Actions 自動處理 (若 workflow 已設定監聽此分支)
+- 注意: 推送到功能分支而非 main，GitHub Actions 可能未觸發
 
-**可能的新貼文（無法確認）：**
-- NBC Washington 報導川普於 2026-12-05 Saturday night 在 Truth Social 發布肯尼迪中心整修前後對比圖
-  → 無法確認貼文 ID 或精確時間戳記
-  → trumpstruth.org 快取快照顯示截至 17:51 EST 為最新，未見更新
+## 貼文清單
 
-**2026-12-06（Sunday）：**
-- 未在搜尋結果中發現任何確認的新貼文
-- 可能尚未開始發貼（此次監控執行於 11:02 UTC = 06:02 EST）
+1. 2026-12-06 17:22 UTC | ID: 117740520777649761
+   主題: 兔子影片娛樂轉發 ("So cute!!!")
+   重要程度: 低
 
-## 步驟 5 - GitHub：
-- GitHub API direct write: BLOCKED (proxy 403)
-- 改用 git commit + push 寫入
+2. 2026-12-06 19:59 UTC | ID: 117741134045573685
+   主題: Floyd Mayweather 名人背書轉發
+   重要程度: 低
 
-## 步驟 6 - Telegram：
-- 無新貼文，不推播 Telegram
-
-## 步驟 7 - LINE：
-- 無新貼文，GitHub Actions 無新觸發
+3. 2026-12-06 20:00 UTC | ID: 117741136572533670
+   主題: 民主黨期中選舉勝選被稱「清洗行動」(purge operation)
+   重要程度: 中
 
 ## 注意事項
-
-本執行環境網路政策嚴格封鎖大多數外部網站直接存取（DNS ENOTFOUND）。
-只能透過 WebSearch 搜尋引擎取得快取資料（可能有數小時至數天延遲）。
-建議在允許更多外部網域存取的環境中重新執行此監控任務以取得即時資料。
-
----
-*Last_seen_id 保持不變：2026-12-05_117736151830056367*
+- 因網路限制，部分追蹤網站無法存取 (truthsocial.com, trumpstruth.org, thetrumparchive.com 等均被代理封鎖)
+- 貼文內容主要來源為 Web 搜尋結果摘要，可能不完整
+- 預估今日共17則貼文，本次僅確認其中3則新貼文（比上次 ID 更新者）
