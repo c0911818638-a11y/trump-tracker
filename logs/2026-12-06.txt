@@ -1,63 +1,55 @@
-## 監控執行記錄 - 2026-12-06（第一次執行）
+監控執行摘要 — 2026-12-06
 
-**執行時間：** 2026-12-06T11:02:42Z
-**上次記錄貼文 ID：** 2026-12-05_117736151830056367
-**上次記錄貼文：** 蒸汽彈射器圖片貼文（2026年12月5日 17:51 EST，trumpstruth.org status 43840）
+執行時間：2026-12-06 UTC
+上次記錄 ID：2026-12-05_117736151830056367
 
----
+【步驟 1】讀取上次記錄 ✓
+  最後 ID：117736151830056367（2026-12-05）
+  SHA：6d01e911d159bf9d2f70332949a1b301b694aada
 
-## 執行結果
+【步驟 2】抓取最新貼文
+  方法 A（WebFetch truthsocial.com）：FAIL — 域名被 egress 政策封鎖
+  方法 B（WebSearch）：部分成功
+    - 找到 trumpstruth.org 存檔 #43842–#43847（共 6 則 2026-12-06 貼文）
+    - 確認 Truth Social ID：117739446411961249、117739737207757937、117739743447731605
+  方法 C（WebFetch thetrumparchive.com）：FAIL — 域名被封鎖
 
-**新貼文：** 無（未發現比上次記錄更新的貼文）
+封鎖域名清單：
+  - truthsocial.com
+  - www.thetrumparchive.com
+  - trumpstruth.org
+  - www.trumpstruth.org
+  - www.kadoa.com
+  - www.forth.news
+  - www.yahoo.com
+  - www.pbs.org
+  - www.cnbc.com
+  - www.cbsnews.com
+  - www.nbcwashington.com
+  - www.middleeasteye.net
 
-## 嘗試取得方法
+【步驟 3】比較新舊 ✓
+  新貼文：3 則（確認 Truth Social ID）+ 3 則原創貼文（ID 待確認）
+  選取分析：117739446411961249、117739737207757937、117739743447731605
 
-| 方法 | 結果 |
-|------|------|
-| WebFetch: truthsocial.com RSS | 失敗 - DNS ENOTFOUND（環境網路政策封鎖） |
-| WebFetch: truthsocial.com API | 失敗 - DNS ENOTFOUND |
-| WebFetch: trumpstruth.org | 失敗 - DNS ENOTFOUND |
-| WebFetch: trumpalert.app | 失敗 - DNS ENOTFOUND |
-| WebFetch: thetrumparchive.com | 失敗 - DNS ENOTFOUND |
-| WebFetch: trump.fm | 失敗 - DNS ENOTFOUND |
-| WebFetch: 各新聞媒體 (thedailybeast, huffpost, foxnews, nbcnews, thehill, yahoo 等) | 均 BLOCKED |
-| WebSearch (Method B) | 部分成功 |
+【步驟 4】中文分析完成 ✓
 
-## 搜尋資料摘要
+【步驟 5】GitHub 上傳
+  API PUT：FAIL — proxy 封鎖（HTTP 403）
+  git push：SUCCESS ✓
+    - posts/2026-12-06_117739446411961249.md
+    - posts/2026-12-06_117739737207757937.md
+    - posts/2026-12-06_117739743447731605.md
+    - state/last_seen_id.txt（更新為 2026-12-06_117739743447731605）
 
-透過 WebSearch 搜尋引擎蒐集的資訊：
+【步驟 6】Telegram 推播
+  狀態：FAIL — api.telegram.org:443 被 egress 政策封鎖（HTTP 403）
+  Telegram 推播失敗：egress proxy 拒絕連線（connect_rejected, HTTP 403）
 
-**已確認的 2026-12-05 貼文（比 last_seen_id 舊）：**
-- 17:51 EST：蒸汽彈射器圖片（ID: 117736151830056367，trumpstruth.org status 43840）← 即 last_seen_id
-- 17:05 EST：CIA 白宮會議時程圖片（已存檔）
-- 16:28 EST：台積電鳳凰城破土圖片（已存檔）
-- 11:16 PM December 4：Mike Waltz 任白宮新聞發言人（trumpstruth.org status 43825）← 已存檔
-- December 4 晚：James Carville 364字攻擊貼文（法比利）← 已存檔
+【步驟 7】LINE 通知
+  GitHub Actions 應已因 git push 自動觸發 .github/workflows/line-notify.yml
 
-**可能的新貼文（無法確認）：**
-- NBC Washington 報導川普於 2026-12-05 Saturday night 在 Truth Social 發布肯尼迪中心整修前後對比圖
-  → 無法確認貼文 ID 或精確時間戳記
-  → trumpstruth.org 快取快照顯示截至 17:51 EST 為最新，未見更新
-
-**2026-12-06（Sunday）：**
-- 未在搜尋結果中發現任何確認的新貼文
-- 可能尚未開始發貼（此次監控執行於 11:02 UTC = 06:02 EST）
-
-## 步驟 5 - GitHub：
-- GitHub API direct write: BLOCKED (proxy 403)
-- 改用 git commit + push 寫入
-
-## 步驟 6 - Telegram：
-- 無新貼文，不推播 Telegram
-
-## 步驟 7 - LINE：
-- 無新貼文，GitHub Actions 無新觸發
-
-## 注意事項
-
-本執行環境網路政策嚴格封鎖大多數外部網站直接存取（DNS ENOTFOUND）。
-只能透過 WebSearch 搜尋引擎取得快取資料（可能有數小時至數天延遲）。
-建議在允許更多外部網域存取的環境中重新執行此監控任務以取得即時資料。
-
----
-*Last_seen_id 保持不變：2026-12-05_117736151830056367*
+新貼文摘要：
+1. 117739446411961249 — 伊朗戰爭影片「The left went crazy」（重要程度：高）
+2. 117739737207757937 — 轉推 Lokhova/歐巴馬解密文件攻擊（重要程度：中）
+3. 117739743447731605 — 轉推 Benny Johnson 白宮聖誕節（重要程度：低）
