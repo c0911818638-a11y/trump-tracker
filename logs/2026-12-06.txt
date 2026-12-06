@@ -1,0 +1,51 @@
+日期: 2026-12-06
+執行時間: 07:58:06 UTC
+最後已知貼文 ID: 117736151830056367 (2026-12-05)
+最後已知貼文 SHA: 6d01e911d159bf9d2f70332949a1b301b694aada
+
+== 嘗試取得貼文的方法 ==
+
+方法 A - 直接 WebFetch:
+  - https://truthsocial.com/@realDonaldTrump.rss → 失敗 (ENOTFOUND - 網域被封鎖)
+  - https://truthsocial.com/api/v1/accounts/107780257626128497/statuses → 未嘗試
+  - https://www.thetrumparchive.com/ → 失敗 (ENOTFOUND - 網域被封鎖)
+
+方法 B - WebSearch:
+  - 搜尋 'Trump Truth Social posts December 6 2026' → 未找到 2026-12-06 的確認新貼文
+  - 多次搜尋找到 2026-12-04 到 2026-12-05 的貼文資訊，但無法取得 Truth Social 貼文 ID
+
+方法 C - 替代存檔網站:
+  - https://www.trumpstruth.org/ → 失敗 (ENOTFOUND)
+  - https://www.trumpalert.app/ → 失敗 (ENOTFOUND)
+  - https://www.kadoa.com/potus/truth → 失敗 (ENOTFOUND)
+  - https://tweetstream.io/ → 失敗 (ENOTFOUND)
+  - https://www.presidency.ucsb.edu/ → 失敗 (ENOTFOUND)
+  - https://probsee.com/ → 失敗 (ENOTFOUND)
+  - https://www.nbcwashington.com/ → 失敗 (ENOTFOUND)
+  - https://www.cbsnews.com/ → 失敗 (ENOTFOUND)
+  - https://nbcnews.com/ → 失敗 (ENOTFOUND)
+  - https://thehill.com/ → 失敗 (ENOTFOUND)
+  - https://yahoo.com/ → 失敗 (ENOTFOUND)
+  - https://www.msn.com/ → 失敗 (ENOTFOUND)
+  - https://en.wikipedia.org/ → 失敗 (ENOTFOUND)
+  - https://www.huffpost.com/ → 失敗 (ENOTFOUND)
+  - https://albawaba.com/ → 失敗 (ENOTFOUND)
+
+== 錯誤原因 ==
+雲端執行環境的網路政策限制了幾乎所有外部域名的 DNS 解析。
+只有 WebSearch 工具可以查詢網路，但搜尋結果無法確認
+2026-12-06 有任何新的 Trump Truth Social 貼文（貼文 ID > 117736151830056367）。
+
+== WebSearch 找到的部分資訊（無法確認為新貼文）==
+- Waltz 被任命為白宮新聞秘書 (2026-12-04 至 2026-12-05)
+- 甘迺迪中心翻修照片 (2026-12-05 Saturday night)
+- 伊朗政策/美國1.5兆美元國防預算 (日期不確定)
+- John Bolton 入獄評論 (2026-12-04)
+注意：以上資訊來自搜尋結果片段，無法取得 Truth Social 貼文 ID，
+因此無法確認是否為比 last_seen_id 更新的貼文。
+
+== 結論 ==
+由於網路限制，無法可靠地取得新貼文。本次執行未建立貼文檔案，
+未推播 Telegram 或 LINE，未更新 state/last_seen_id.txt。
+請確認網路白名單包含: truthsocial.com 或任何 Truth Social 存檔網站。
+
