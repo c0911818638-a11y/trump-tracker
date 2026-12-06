@@ -61,3 +61,18 @@
 
 ---
 *Last_seen_id 保持不變：2026-12-05_117736151830056367*
+
+=== 執行摘要 (2026-12-06T21:59:03Z) ===
+上次記錄貼文 ID: 117740519025132403
+新發現貼文數量: 3
+
+新貼文清單:
+1. ID: 117741134045573685 (2026-12-06T19:58:00Z) - 選舉竊取影片
+2. ID: 117741134824275348 (2026-12-06T19:59:00Z) - 藍色浪潮清洗論轉發
+3. ID: 117741482683789719 (2026-12-06T21:27:00Z) - 伊朗經濟危機NYT連結
+
+GitHub push: 成功 (commit 8c0dcbe)
+Telegram 推播失敗: api.telegram.org 被 agent proxy 封鎖 (403 Forbidden, no rule or network setting allows this host)
+LINE 通知: 依賴 GitHub Actions (.github/workflows/line-notify.yml) 自動觸發（GitHub push 已成功）
+
+更新後 last_seen_id: 2026-12-06_117741482683789719
