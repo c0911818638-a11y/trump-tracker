@@ -1,0 +1,36 @@
+監控執行摘要 - 2026-12-06
+
+執行時間: 2026-12-06 UTC (排程觸發)
+
+步驟 1 - 讀取上次記錄:
+  上次貼文 ID: 2026-12-05_117736151830056367
+  (蒸汽彈射器圖片貼文, 2026-12-05 22:51 UTC = 5:51 PM EST)
+  SHA: 6d01e911d159bf9d2f70332949a1b301b694aada
+
+步驟 2 - 抓取最新貼文:
+  - truthsocial.com: BLOCKED (getaddrinfo ENOTFOUND)
+  - thetrumparchive.com: BLOCKED (getaddrinfo ENOTFOUND)
+  - trumpstruth.org: BLOCKED (getaddrinfo ENOTFOUND)
+  - nbcnews.com, france24.com, tmz.com, yahoo.com, indiatvnews.com 等: BLOCKED
+  - 使用 WebSearch extended mode: 多次搜尋
+
+步驟 3 - 比較新舊貼文:
+  未發現比 ID 117736151830056367 更新的貼文。
+
+  已確認的 Dec 5 貼文（均早於或等於 last_seen_id）:
+  - 甘迺迪中心法院勝利 (117729725990745132, Dec 4 ~9:38 PM EST)
+  - Mike Waltz 任白宮新聞發言人 (117731767306603958, Dec 4 11:16 PM EST)
+  - G20/伊朗/俄羅斯影片 (117734631197358331, Dec 5 11:25 AM EST)
+  - TSMC 鳳凰城破土儀式 $365B (117735733257624851, Dec 5 4:04 PM EST)
+  - CIA 白宮會議時程 (117735794220559275, Dec 5 4:10 PM EST)
+  - 蒸汽彈射器圖片 (117736151830056367, Dec 5 5:51 PM EST) ← last_seen
+
+  尼達爾·哈桑執行死刑貼文 (Dec 5 ~2:17 PM EST) 推估早於 last_seen_id。
+  未發現 Dec 6 任何貼文。
+
+步驟 4-7 - 無新貼文:
+  - 不建立分析檔案
+  - 不推播 Telegram 或 LINE
+  - last_seen_id.txt 保持不變: 2026-12-05_117736151830056367
+
+結論: 本次執行無新貼文發現，結束。
