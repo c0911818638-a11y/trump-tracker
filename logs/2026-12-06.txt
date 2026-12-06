@@ -1,0 +1,31 @@
+執行時間: 2026-12-06
+上次記錄貼文 ID: 117736151830056367 (2026-12-05)
+
+錯誤紀錄：
+- 方法 A (WebFetch truthsocial.com): ENOTFOUND - truthsocial.com 被 cloud session 網路政策封鎖
+- 方法 A (WebFetch truthsocial.com API): 同上，域名無法解析
+- 方法 B (WebSearch): 搜尋到部分結果，但無法確認 2026-12-06 的新貼文
+  - 找到 2026-12-05 的圖片貼文（Trump's Truth archive statuses/43834, 43839）
+  - 未找到 2026-12-06 的任何貼文
+- 方法 B (第三方聚合器 WebFetch):
+  - trumpalert.app: ENOTFOUND
+  - trumpstruth.org: ENOTFOUND
+  - kadoa.com: ENOTFOUND
+- 方法 C (thetrumparchive.com): ENOTFOUND - 同樣被封鎖
+- 新聞網站 WebFetch 嘗試（均失敗）:
+  - msn.com, nbcwashington.com, thehill.com, thedailybeast.com
+  - huffpost.com, yahoo.com, cbsnews.com, politifact.com
+  - snopes.com, albawaba.com, en.wikipedia.org
+
+結論：
+cloud session 的 egress 政策封鎖了幾乎所有外部域名，無法取得川普最新貼文。
+WebSearch API 可用，但搜尋結果中無 2026-12-06 的新貼文資訊。
+可能原因：(1) 今天尚無新貼文，或 (2) 網路限制導致無法訪問相關頁面。
+
+建議：在 cloud session 網路設定中加入以下域名白名單：
+- truthsocial.com
+- thetrumparchive.com
+- trumpstruth.org
+- trumpalert.app
+
+未建立貼文檔。未推播 Telegram 或 LINE。
