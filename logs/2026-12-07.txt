@@ -66,3 +66,34 @@ Telegram 推播失敗: api.telegram.org 被 egress proxy 封鎖 (HTTP 403) — �
 === 備注 ===
 本次發現的新貼文均為轉貼（RT）非原創推文，重要性較低。
 日後若能取得更完整的內容（例如 trumpstruth.org 恢復存取），可補充分析。
+
+---
+## 第三次執行 (2026-12-07 08:58 UTC)
+
+**執行時間:** 2026-12-07 08:58 UTC
+**上次記錄 ID:** 117743177016321593
+
+=== 步驟 2: 搜尋新貼文 ===
+方法 A (WebFetch truthsocial.com): FAILED — DNS ENOTFOUND（持續封鎖）
+方法 B (WebSearch): 執行多次搜尋，結果：
+  - 搜尋 'Trump Truth Social December 7 2026' — 只回傳 12-06 貼文資訊
+  - 搜尋 'Trump Pearl Harbor Truth Social December 7 2026' — 確認珍珠港為白宮官方公告，非新 Truth Social 貼文
+  - 搜尋特定 ID (117744, 117745...) — 無結果
+  - Trump's Truth 存檔 (site:trumpstruth.org) 最新記錄均在 ID 117743139975417941 和 117743177016321593 範圍
+方法 C (所有第三方來源): 均 DNS ENOTFOUND — trumpstruth.org, thetrumparchive.com, trumpalert.app,
+  uspollingdata.com, kadoa.com, presidency.ucsb.edu, rawstory.com, mediaite.com, huffpost.com 等全部失敗
+
+=== 步驟 3: 比較結論 ===
+未發現 ID > 117743177016321593 的新貼文
+- 2026-12-07 珍珠港紀念日：前次已確認為白宮官方公告，非 Truth Social 貼文
+- WebSearch 未找到任何今日 (12-07) 新發布的貼文 ID
+
+=== 步驟 5: last_seen_id.txt ===
+無新貼文，last_seen_id.txt 保持不變: 2026-12-07_117743177016321593
+
+=== 步驟 6: Telegram 推播 ===
+無新貼文，不推播。
+
+=== 備注 ===
+本次執行確認今日（Pearl Harbor Day）暫無新 Truth Social 貼文被偵測到。
+Telegram egress proxy 封鎖情況未改變。
