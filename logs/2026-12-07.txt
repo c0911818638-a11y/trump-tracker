@@ -1,0 +1,37 @@
+執行時間: 2026-12-07 UTC
+上次記錄 ID: 2026-12-06_117741482683789719
+
+=== 步驟 1: 讀取上次記錄 ===
+成功讀取 state/last_seen_id.txt (sha: 7a161bc1fbef917b1be91957896aecb8995f42d9)
+上次貼文 ID: 117741482683789719 (2026-12-06)
+
+=== 步驟 2: 抓取最新貼文 ===
+方法 A (WebFetch truthsocial.com): FAILED — DNS 解析失敗 (主機被封鎖)
+方法 B (WebSearch): 成功取得搜尋結果
+方法 C (WebFetch thetrumparchive.com): FAILED — DNS 解析失敗
+
+=== 步驟 3: 比較新舊 ===
+找到以下新貼文 (ID > 117741482683789719):
+- 117742000205634833 (RT 視頻, 12-06 ~18:39 ET) — 內容不明確
+- 117742000808309149 (RT CENTCOM 伊朗封鎖, 12-06 ~18:39 ET) — 有文字內容
+- 117742001814603077 (RT 視頻, 12-06 ~18:39 ET) — 內容不明確
+- 117742518256650983 (白宮宴會廳建設, 12-06 ~20:50 ET) — 有文字內容
+- 2026-12-07 珍珠港紀念日貼文 — 多家媒體報導但無法取得 ID 和完整文字
+
+=== 步驟 4-5: 分析與 GitHub 上傳 ===
+已建立並推送分析檔案:
+- posts/2026-12-06_117742000808309149.md (CENTCOM 伊朗封鎖)
+- posts/2026-12-06_117742518256650983.md (白宮宴會廳建設)
+更新 state/last_seen_id.txt → 2026-12-07_117742518256650983
+GitHub push (main): 成功
+
+=== 步驟 6: Telegram 推播 ===
+Telegram 推播失敗: api.telegram.org:443 被 egress proxy 拒絕 (HTTP 403)
+
+=== 步驟 7: LINE 通知 ===
+GitHub push 成功，LINE workflow (.github/workflows/line-notify.yml) 應自動觸發
+
+=== 備注 ===
+- 本次執行受限於大量外部網站 DNS 解析失敗 (truthsocial.com, huffpost.com, yahoo.com, nbcnews.com 等均無法連線)
+- 2026-12-07 珍珠港紀念日相關貼文有媒體報導確認，但因 ID 和完整內容無法取得，本次未建立分析檔案
+- Telegram 和大多數外部服務被 egress proxy 封鎖
