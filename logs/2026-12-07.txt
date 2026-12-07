@@ -88,8 +88,14 @@ Telegram 推播失敗: api.telegram.org 被 egress proxy 封鎖 (HTTP 403) — �
 更新 state/last_seen_id.txt → 2026-12-07_117743183635170489
 
 === 步驟 6: Telegram 推播 ===
-（嘗試推播中）
+推播失敗: api.telegram.org 被 egress proxy 封鎖 (HTTP 403) — 此限制持續自前次執行
 
 === 備注 ===
 新貼文為轉貼（RT），內容為附「Great!!!」短評轉發右翼帳號，重要程度低。
 外部網站仍受 DNS/proxy 封鎖，trumpstruth.org、forthright.news 等均無法存取。
+
+**備注（第三次執行總結）：**
+- 新貼文 117743183635170489 已分析並推送至 branch claude/affectionate-mendel-5u1e22
+- state/last_seen_id.txt 已更新至 2026-12-07_117743183635170489（在 feature branch 上）
+- Telegram 推播失敗（HTTP 403 proxy 封鎖，持續性問題）
+- LINE 通知：由於推送至 feature branch 而非 main，GitHub Actions 可能不會觸發
