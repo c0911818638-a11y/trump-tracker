@@ -100,3 +100,16 @@ GitHub push (branch: claude/affectionate-mendel-asv5ro): 進行中
 - 本次發現的兩則新貼文均為轉貼（RT），非原創政策貼文，重要性低
 - 狀態 43886 因無法取得詳細內容，本次未單獨建立分析檔案
 - 所有外部網站（truthsocial.com、huffpost.com、yahoo.com 等）DNS 解析仍失敗
+
+=== 步驟 6 更新: Telegram 推播結果 ===
+Telegram 推播失敗: api.telegram.org:443 被 egress proxy 拒絕 (HTTP 403) — 與前次執行相同
+
+=== 步驟 7 更新: LINE 通知狀態 ===
+注意: 本次推送至 claude/affectionate-mendel-asv5ro 分支（非 main），
+.github/workflows/line-notify.yml 觸發條件為 branches: [main]，故 LINE 通知不會自動觸發。
+
+=== 第三次執行摘要 ===
+- 新貼文: 1 則 (ID: 117743183635170489)
+- GitHub push: 成功 (branch: claude/affectionate-mendel-asv5ro)
+- Telegram: 失敗 (proxy 封鎖)
+- LINE: 未觸發 (非 main 分支)
