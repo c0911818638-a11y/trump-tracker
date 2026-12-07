@@ -66,3 +66,33 @@ Telegram 推播失敗: api.telegram.org 被 egress proxy 封鎖 (HTTP 403) — �
 === 備注 ===
 本次發現的新貼文均為轉貼（RT）非原創推文，重要性較低。
 日後若能取得更完整的內容（例如 trumpstruth.org 恢復存取），可補充分析。
+
+---
+## 第三次執行 (2026-12-07 16:57 UTC)
+
+**執行時間:** 2026-12-07 16:57 UTC
+**上次記錄 ID:** 117743183635170489
+
+=== 步驟 1: 讀取上次記錄 ===
+成功讀取 state/last_seen_id.txt (sha: a08811340d5944834bdcc1386aa27decc54fb0da)
+上次貼文 ID: 117743183635170489 (trumpstruth.org #43888, "Great!!!" RT, 2026-12-06 11:40 PM EST)
+
+=== 步驟 2: 抓取最新貼文 ===
+方法 A (WebFetch truthsocial.com): FAILED — DNS 解析失敗 (主機被封鎖)
+方法 B (WebSearch): 多次搜尋，確認搜尋結果截止至 trumpstruth.org status #43888
+方法 C (WebFetch thetrumparchive.com): 未嘗試（已知被封鎖）
+trumpstruth.org / forth.news / trumpalert.app / cbsnews.com / huffpost.com 等: 均被 DNS 封鎖
+
+=== 步驟 3: 比較新舊 ===
+搜尋未發現 ID > 117743183635170489 的新貼文。
+trumpstruth.org archive 最高 status 為 #43888，對應 ID 117743183635170489。
+搜尋 ID 範圍 117744xxx–117748xxx 均無結果。
+
+=== 珍珠港紀念日 2026-12-07 ===
+- 川普於 2026-12-04 簽署公告，指定 2026-12-07 為「全國珍珠港紀念日」
+- 旗降半旗全國
+- 未偵測到 Truth Social 相關貼文（可能因搜尋引擎索引延遲，或尚未發文）
+
+=== 結論 ===
+無新貼文。State 不更新。無 Telegram/LINE 通知。
+Telegram 推播仍被 egress proxy 封鎖 (HTTP 403)。
