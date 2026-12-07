@@ -1,0 +1,37 @@
+執行時間: 2026-12-07 UTC（第二次執行）
+上次記錄 ID: 117742518256650983 (2026-12-07)
+
+=== 步驟 1: 讀取上次記錄 ===
+成功讀取 state/last_seen_id.txt (sha: d95de12068a5b2e3dc204ed2b334d8f9763d9956)
+上次貼文 ID: 117742518256650983 (2026-12-07)
+
+=== 步驟 2: 抓取最新貼文 ===
+方法 A (WebFetch truthsocial.com): FAILED — DNS 解析失敗 (主機被封鎖)
+方法 B (WebSearch): 成功取得搜尋結果
+方法 C (WebFetch thetrumparchive.com): FAILED — DNS 解析失敗
+方法 C (WebFetch trumpstruth.org): FAILED — DNS 解析失敗
+
+=== 步驟 3: 比較新舊 ===
+透過 WebSearch 找到以下新貼文 (ID > 117742518256650983):
+- archive status 43873 (RT, 2026-12-06 ~21:24 EST): RT 關於林肯紀念堂散步道完工
+  Truth Social 貼文 ID 片段: 11774264852882684...（截斷，無法確認完整 ID）
+- archive status 43874 (image, 2026-12-06 ~21:23 EST): 圖片貼文，內容不明確
+- archive status 43875 (2026-12-06 21:36 EST):
+  "Wow! The Turning Point Winter Gala raised over 81 Million Dollars last night at Mar-a-Lago - A Record"
+  Truth Social ID: 未知（網路限制）
+- 2026-12-07 珍珠港紀念日貼文: Yahoo News 報導「Trump marks Pearl Harbor anniversary」
+  Truth Social ID: 未知；完整文字: 未知
+
+=== 步驟 4-5: 分析與 GitHub 上傳 ===
+建立分析檔案（使用時間戳 ID，因無法確認精確 Truth Social ID）:
+- posts/2026-12-07_T023600.md (Turning Point 籌款 8100 萬，archive 43875)
+state/last_seen_id.txt: 未更新（無法確認精確最新 ID）
+
+=== 步驟 6: Telegram 推播 ===
+Telegram 推播失敗: api.telegram.org:443 被 egress proxy 拒絕 (HTTP 403)
+
+=== 備注 ===
+- 本次執行受限於大量外部網站 DNS 解析失敗
+- truthsocial.com, thetrumparchive.com, trumpstruth.org, whitehouse.gov, yahoo.com 等均無法連線
+- 珍珠港紀念日貼文確認存在（多家媒體報導），但完整內容和 ID 無法取得
+- 下次執行可重新嘗試取得完整 ID（若網路限制解除）
