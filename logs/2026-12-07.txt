@@ -35,3 +35,34 @@ GitHub push 成功，LINE workflow (.github/workflows/line-notify.yml) 應自動
 - 本次執行受限於大量外部網站 DNS 解析失敗 (truthsocial.com, huffpost.com, yahoo.com, nbcnews.com 等均無法連線)
 - 2026-12-07 珍珠港紀念日相關貼文有媒體報導確認，但因 ID 和完整內容無法取得，本次未建立分析檔案
 - Telegram 和大多數外部服務被 egress proxy 封鎖
+
+---
+## 第二次執行 (2026-12-07 UTC 午後)
+
+**執行時間:** 2026-12-07 UTC (第二次)
+**上次記錄 ID:** 117742518256650983
+
+=== 步驟 2: 新一輪搜尋 ===
+方法 B (WebSearch) 再次嘗試，取得以下額外資訊：
+
+確認新貼文（ID > 117742518256650983）：
+- 117743139975417941 (RT @AmericanVoice47, 2026-12-06 11:28 PM EST) — "game well played" 截圖轉貼
+- 117743177016321593 (RT @HBTX8, 2026-12-06 11:38 PM EST) — 川普/拜登政府 伊朗/哈馬斯/馬杜羅 對比圖
+
+搜尋時也發現以下資訊（無新貼文）：
+- 珍珠港紀念日 (Dec 7, 2026): 係白宮公告/簽署儀式，非 Truth Social 新貼文
+- NYC subway/Mamdani 聯邦干預貼文: 在 6:40 PM EST 發布，早於上次記錄ID時間(8:50 PM)，已被前次監控涵蓋
+- 聯準會利率貼文: 在 1:09 PM EST 發布，早於上次ID，已被前次監控涵蓋
+
+=== 步驟 4-5: 分析與推送 ===
+建立分析檔案:
+- posts/2026-12-06_117743139975417941.md (@AmericanVoice47 轉貼)
+- posts/2026-12-06_117743177016321593.md (@HBTX8 伊朗/哈馬斯/馬杜羅對比圖轉貼)
+更新 state/last_seen_id.txt → 2026-12-07_117743177016321593
+
+=== 步驟 6: Telegram 推播 ===
+Telegram 推播失敗: api.telegram.org 被 egress proxy 封鎖 (HTTP 403) — 此限制持續自前次執行
+
+=== 備注 ===
+本次發現的新貼文均為轉貼（RT）非原創推文，重要性較低。
+日後若能取得更完整的內容（例如 trumpstruth.org 恢復存取），可補充分析。
