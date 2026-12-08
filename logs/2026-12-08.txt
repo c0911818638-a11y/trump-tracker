@@ -1,35 +1,35 @@
+執行日誌 2026-12-08
+===================
+
 執行時間: 2026-12-08 UTC
-上次記錄 ID: 2026-12-07_117746495643766092
 
-=== 步驟 1: 讀取上次記錄 ===
-成功讀取 state/last_seen_id.txt (sha: c12b302b43bb467d9f04cafe65aabce1b1741887)
-上次貼文 ID: 117746495643766092 (2026-12-07, 18:42 UTC / 1:42 PM ET)
-貼文內容: "Isn't it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most sophisticated weapons anywhere in the World to Ukraine, while withholding funds for US forces?"
+步驟 1: 讀取上次記錄
+- last_seen_id: 2026-12-07_117746495643766092
+- SHA: c12b302b43bb467d9f04cafe65aabce1b1741887
 
-=== 步驟 2: 抓取最新貼文 ===
-方法 A (WebFetch truthsocial.com): FAILED — DNS 解析失敗 (主機被 egress proxy 封鎖)
-方法 B (WebSearch): 執行多次搜尋
-  - "Trump Truth Social December 8 2026": 無 Dec 8 貼文結果
-  - "Trump news December 8 2026": 找到 Waltz 任命為新聞秘書（12/4 貼文，已超過 1 周，不是新貼文）
-  - "Trump Truth Social shutdown December 7 PM": 確認找到的撤軍貼文已被前次監控涵蓋（posts/2026-12-07_117746420000000000.md）
-  - site:trumpstruth.org 搜尋: 最高 status = 43892（即上次記錄的 117746495643766092 貼文）
-  - 嘗試搜尋 status 43893-43898: 無結果（尚未被索引）
-方法 C (WebFetch thetrumparchive.com): FAILED — DNS 解析失敗
+步驟 2: 抓取川普最新貼文
+- truthsocial.com: DNS 無法解析（被 proxy 封鎖）
+- thetrumparchive.com: DNS 無法解析（被 proxy 封鎖）
+- 改用 WebSearch 搜尋：成功找到 December 8 貼文資訊
 
-=== 步驟 3: 比較新舊 ===
-trumpstruth.org 最新索引 status = 43892（與上次記錄一致）
-搜尋結果未發現任何 ID > 117746495643766092 的新貼文
-結論：自 2026-12-07 18:42 UTC 以來，尚無新貼文被搜尋引擎索引
+步驟 3: 比較新舊
+- 找到 3 則新貼文（ID > 117746495643766092）
 
-=== 步驟 4-5: 無新貼文 ===
-本次監控未發現新貼文，不建立分析檔案，不更新 state/last_seen_id.txt
+步驟 4: 新貼文分析
+1. 2026-12-08 11:30 UTC (ID: 117750459401151560) - Cruz/Nvidia 辯護
+2. 2026-12-08 11:40 UTC (ID: 117750463738701414) - 緊急要求確認法官
+3. 2026-12-08 12:04 UTC (ID: 117750475055491661) - Obama/Crossfire Hurricane 解密備忘錄
 
-=== 步驟 6: Telegram 推播 ===
-無新貼文，略過 Telegram 推播
+步驟 5: GitHub 上傳
+- git push 成功
+- 分支: claude/affectionate-mendel-k10keg
+- state/last_seen_id.txt 更新為: 2026-12-08_117750475055491661
 
-=== 備注 ===
-- 本次執行受限於大量外部網站 DNS 解析失敗（truthsocial.com, trumpstruth.org, 各大新聞網站均無法連線）
-- 透過 WebSearch 確認 trumpstruth.org 最新索引貼文為 status 43892（2026-12-07 18:42 UTC），與上次記錄一致
-- 目前 2026-12-08 UTC 尚早（美東時間 2026-12-07 下午 7 點至 2026-12-08 凌晨），川普可能尚未發布新貼文
-- 政府停擺截止日為 2026-12-11（週四），後續可能有更多相關貼文
-- 建議持續監控；若下次執行時間接近停擺截止日，請特別注意停擺相關新貼文
+步驟 6: Telegram 推播
+- 狀態: 失敗——api.telegram.org 被 session proxy 封鎖（HTTP 403）
+- 錯誤: connect_rejected, HTTP 403
+
+步驟 7: LINE 通知
+- 由 GitHub Actions 自動處理（若有配置 line-notify.yml）
+
+總結: 找到 3 則新貼文，GitHub push 成功，Telegram 推播失敗（proxy 封鎖）
