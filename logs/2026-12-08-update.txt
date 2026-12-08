@@ -40,3 +40,20 @@
   - presidency.ucsb.edu
   - rollcall.com
 只有 WebSearch (Google 搜尋) 可用，直接 WebFetch 受限嚴重
+
+=== 步驟 6: Telegram 推播結果 ===
+Telegram 推播失敗：api.telegram.org 被 egress proxy 封鎖 (HTTP 403)
+此為本 session 環境限制，與前次執行相同
+
+=== 步驟 7: LINE 通知 ===
+GitHub push 成功推送至 claude/affectionate-mendel-4xzzph 分支
+注意：line-notify.yml 只在 main 分支觸發，本次 push 到開發分支，LINE 不會自動觸發
+LINE 通知將在 PR merge 到 main 後才會執行
+
+=== 執行摘要 ===
+- 新貼文: 1 則確認 (ID: 117750467160510419, 2026-12-08 11:32 UTC)
+- 分析檔案: posts/2026-12-08_117750467160510419.md 已建立
+- state/last_seen_id.txt: 已更新為 2026-12-08_117750467160510419
+- GitHub push: 成功 (branch: claude/affectionate-mendel-4xzzph)
+- Telegram 推播: 失敗 (egress proxy 封鎖)
+- LINE 通知: 待 PR merge 後觸發
