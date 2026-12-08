@@ -1,0 +1,52 @@
+執行時間: 2026-12-08 02:00 UTC
+上次記錄 ID: 2026-12-07_117746495643766092
+
+=== 步驟 1: 讀取上次記錄 ===
+成功讀取 state/last_seen_id.txt (sha: c12b302b43bb467d9f04cafe65aabce1b1741887)
+上次貼文 ID: 117746495643766092 (2026-12-07)
+上次貼文內容: 批評國會對烏克蘭援助慷慨但對美軍資金吝嗇
+
+=== 步驟 2: 抓取最新貼文 ===
+方法 A (WebFetch truthsocial.com/@realDonaldTrump.rss): FAILED
+  → 代理伺服器返回 403 Forbidden (truthsocial.com 未在允許清單)
+方法 A2 (WebFetch API endpoint): FAILED
+  → 代理伺服器返回 403 Forbidden
+方法 B (WebSearch): 部分成功（取得貼文描述，但無具體 ID）
+方法 C (WebFetch thetrumparchive.com): FAILED — DNS 解析失敗
+其他嘗試: trumpstruth.org, trumpalert.app, uspollingdata.com, kadoa.com,
+  foxbaltimore.com, thehill.com, nbcwashington.com, ibtimes.co.uk,
+  www.presidency.ucsb.edu — 全部 DNS 解析失敗
+
+=== 步驟 3: 比較新舊 ===
+無法取得具有確切 ID 的新貼文。
+
+從 WebSearch 找到的 2026-12-07 貼文資訊（無法確認 ID 是否 > 117746495643766092）：
+- 兔子逃脫影片: "Don't ever mess with nature!" (確認為 2026-12-06，已被前次追蹤涵蓋)
+- James Carville 攻擊貼文: 稱其「maximally unattractive, both inside and out」
+  (媒體指出為「Friday night」貼文，可能為 2026-12-04/05，已被前次涵蓋)
+- 白宮宴會廳建設: "The columns are starting to rise on the Magnificent Ballroom..."
+  (2026-12-06 Sunday，已被前次涵蓋)
+- 甘迺迪藝術中心裝修照片 (2026-12-06，已被前次涵蓋)
+- 林肯紀念堂散步道設計圖 (日期不確定)
+- Floyd Mayweather 稱讚貼文 (日期不確定)
+
+無法確認 2026-12-08 是否有新貼文。
+
+=== 結論 ===
+本次執行無法確認任何比 last_seen_id (117746495643766092) 更新的貼文。
+state/last_seen_id.txt 維持不變。
+
+=== 步驟 6: Telegram 推播 ===
+無新貼文確認，不嘗試 Telegram 推播。
+
+=== 網路限制摘要 ===
+此雲端執行環境的 egress proxy 封鎖了幾乎所有外部新聞和社交媒體域名。
+主要障礙：
+1. truthsocial.com → 403 Forbidden（代理明確封鎖）
+2. 所有第三方追蹤網站 → DNS 解析失敗
+3. api.telegram.org → 403 Forbidden（已知自前次執行）
+
+建議：在網路設定中允許以下域名以恢復正常功能：
+- truthsocial.com（主要來源）
+- www.thetrumparchive.com 或 www.trumpstruth.org（備援）
+- api.telegram.org（Telegram 推播）
