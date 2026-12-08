@@ -1,0 +1,45 @@
+日期: 2026-12-08 
+
+錯誤摘要：
+- 無法取得川普 Truth Social 貼文
+- 上次記錄 ID: 2026-12-07_117746495643766092
+
+嘗試的方法：
+1. Method A - WebFetch https://truthsocial.com/@realDonaldTrump.rss
+   結果: ENOTFOUND (truthsocial.com 被 proxy 擋下，不在允許的網路網域清單)
+
+2. Method A - WebFetch https://truthsocial.com/api/v1/accounts/107780257626128497/statuses
+   結果: 未嘗試（因 truthsocial.com 已確認不可達）
+
+3. Method B - WebSearch 搜尋
+   結果: 有摘要資訊但無具體貼文 ID，無法確認是否為新貼文
+   - 找到 Dec 6-7 的貼文資訊（Fed rate cut, Carville, Mamdani）
+   - 無法確認是否有 Dec 8 的新貼文（比 last_seen_id 新）
+
+4. Method C - WebFetch https://www.thetrumparchive.com/
+   結果: ENOTFOUND（thetrumparchive.com 被 proxy 擋下）
+
+5. 其他嘗試的網站（全部 ENOTFOUND）：
+   - www.trumpstruth.org
+   - www.kadoa.com
+   - www.trumpalert.app
+   - www.presidency.ucsb.edu
+   - justthenews.com
+   - 247wallst.com
+   - newrepublic.com
+   - www.thedailybeast.com
+   - www.yahoo.com / yahoo.com
+   - www.nbcnews.com
+   - housingwire.com
+   - www.rawstory.com
+   - www.washingtonpost.com
+   - www.whitehouse.gov
+   - foxnews.com
+   - kiplinger.com
+   - www.forth.news
+   - usnewsamerica.com
+   - www.fox5dc.com
+
+結論: 此 cloud session 的 egress 政策封鎖了大多數外部域名。
+無法取得比 last_seen_id 更新的貼文（帶有具體 ID）。
+依步驟 8：不建立貼文檔，不推播 Telegram 或 LINE。
