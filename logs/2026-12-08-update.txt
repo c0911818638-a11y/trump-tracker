@@ -1,0 +1,42 @@
+執行時間: 2026-12-08 UTC (第二次執行)
+上次記錄 ID: 2026-12-07_117746495643766092
+
+=== 步驟 1: 讀取上次記錄 ===
+成功讀取 state/last_seen_id.txt (sha: c12b302b43bb467d9f04cafe65aabce1b1741887)
+上次貼文 ID: 117746495643766092 (2026-12-07, 18:42 UTC / 1:42 PM ET)
+
+=== 步驟 2: 抓取最新貼文 ===
+方法 A (WebFetch truthsocial.com): FAILED — DNS 解析失敗 (主機被 egress proxy 封鎖)
+方法 B (WebSearch): 執行多次搜尋
+  - 本次執行相比第一次執行，trumpstruth.org 已索引更多貼文
+  - 確認新貼文: status 43895-43904，時間戳 2026-12-08 11:32-11:35 UTC
+  - 確認主要新貼文 ID: 117750467160510419 (Dec 8, 6:32 AM EST)
+  - 多則轉貼 @1776WeThePeople1776Q 帳號內容
+  - 其中一則附評語 "Thank you!"
+
+=== 步驟 3: 新貼文清單 ===
+1. ID: 117750467160510419 (2026-12-08 11:32 UTC) — 轉貼 @1776WeThePeople1776Q/117742708759065999
+2. 其他早晨轉貼 (11:33-11:35 UTC) — 附評語 "Thank you!" 及其他轉貼
+
+=== 步驟 4-5: 分析檔案已建立 ===
+- posts/2026-12-08_117750467160510419.md
+- state/last_seen_id.txt 更新為 2026-12-08_117750467160510419
+
+=== 步驟 6: Telegram 推播 ===
+嘗試中...
+
+=== 外部網站封鎖狀況 ===
+被 egress proxy 封鎖的網站:
+  - truthsocial.com
+  - thetrumparchive.com
+  - trumpstruth.org
+  - trumpalert.app
+  - uspollingdata.com
+  - kadoa.com
+  - newrepublic.com
+  - meduza.io
+  - cnbc.com
+  - yahoo.com
+  - presidency.ucsb.edu
+  - rollcall.com
+只有 WebSearch (Google 搜尋) 可用，直接 WebFetch 受限嚴重
