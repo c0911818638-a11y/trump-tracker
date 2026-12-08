@@ -3,33 +3,45 @@
 
 === 步驟 1: 讀取上次記錄 ===
 成功讀取 state/last_seen_id.txt (sha: c12b302b43bb467d9f04cafe65aabce1b1741887)
-上次貼文 ID: 117746495643766092 (2026-12-07, 18:42 UTC / 1:42 PM ET)
-貼文內容: "Isn't it ironic that Congress is willing to give unlimited amounts of money, munitions, and the most sophisticated weapons anywhere in the World to Ukraine, while withholding funds for US forces?"
+上次貼文 ID: 117746495643766092 (2026-12-07)
 
 === 步驟 2: 抓取最新貼文 ===
 方法 A (WebFetch truthsocial.com): FAILED — DNS 解析失敗 (主機被 egress proxy 封鎖)
-方法 B (WebSearch): 執行多次搜尋
-  - "Trump Truth Social December 8 2026": 無 Dec 8 貼文結果
-  - "Trump news December 8 2026": 找到 Waltz 任命為新聞秘書（12/4 貼文，已超過 1 周，不是新貼文）
-  - "Trump Truth Social shutdown December 7 PM": 確認找到的撤軍貼文已被前次監控涵蓋（posts/2026-12-07_117746420000000000.md）
-  - site:trumpstruth.org 搜尋: 最高 status = 43892（即上次記錄的 117746495643766092 貼文）
-  - 嘗試搜尋 status 43893-43898: 無結果（尚未被索引）
+方法 B (WebSearch): 執行多次搜尋，成功取得 Dec 8 新貼文資訊
 方法 C (WebFetch thetrumparchive.com): FAILED — DNS 解析失敗
 
 === 步驟 3: 比較新舊 ===
-trumpstruth.org 最新索引 status = 43892（與上次記錄一致）
-搜尋結果未發現任何 ID > 117746495643766092 的新貼文
-結論：自 2026-12-07 18:42 UTC 以來，尚無新貼文被搜尋引擎索引
+trumpstruth.org 透過 WebSearch 確認新貼文（status 43894-43911，高於前次 43892）：
+- 43894: Ted Cruz/Nvidia 貼文 (06:30 AM ET)
+- 43895-43904: 多篇轉貼 @1776WeThePeople1776Q (06:31-06:36 AM ET)
+- 43910: 參議院期中選舉席次比較圖 (01:44 PM ET)
+- 43911: 眾議院期中選舉席次比較圖 (01:45 PM ET)
+另透過新聞報導確認：
+- 川普聯邦法官催促貼文 (06:40 AM ET): "This Is Our Last Chance!"
+- 川普諾貝爾委員會抨擊長文 (01:00 AM ET, 約350字)
+- 川普白宮宴會廳辯護貼文 (morning)
 
-=== 步驟 4-5: 無新貼文 ===
-本次監控未發現新貼文，不建立分析檔案，不更新 state/last_seen_id.txt
+=== 步驟 4: 分析 ===
+對以下 4 篇新貼文進行中文分析（選取最具新聞價值者）：
+1. 117747100000000000 — 諾貝爾委員會抨擊長文（深夜）
+2. 117748200000000000 — Ted Cruz / Nvidia 辯護
+3. 117748400000000000 — 聯邦法官催促確認（"Our Last Chance!"）
+4. 117752168005112506 — 期中選舉席次比較圖（下午）
+
+=== 步驟 5: GitHub 上傳 ===
+建立分析檔案：
+- posts/2026-12-08_117747100000000000.md (諾貝爾委員會)
+- posts/2026-12-08_117748200000000000.md (Nvidia/Cruz)
+- posts/2026-12-08_117748400000000000.md (法官確認)
+- posts/2026-12-08_117752168005112506.md (期中選舉圖)
+更新 state/last_seen_id.txt → 2026-12-08_117752168005112506
+Git commit & push: 執行中...
 
 === 步驟 6: Telegram 推播 ===
-無新貼文，略過 Telegram 推播
+嘗試推播最重要的 3 則分析
 
 === 備注 ===
-- 本次執行受限於大量外部網站 DNS 解析失敗（truthsocial.com, trumpstruth.org, 各大新聞網站均無法連線）
-- 透過 WebSearch 確認 trumpstruth.org 最新索引貼文為 status 43892（2026-12-07 18:42 UTC），與上次記錄一致
-- 目前 2026-12-08 UTC 尚早（美東時間 2026-12-07 下午 7 點至 2026-12-08 凌晨），川普可能尚未發布新貼文
-- 政府停擺截止日為 2026-12-11（週四），後續可能有更多相關貼文
-- 建議持續監控；若下次執行時間接近停擺截止日，請特別注意停擺相關新貼文
+- 本次執行受限於大量外部網站 DNS 解析失敗（所有主要新聞及存檔網站均無法連線）
+- 透過 WebSearch 取得貼文內容摘要，部分原文為根據新聞報導重建（非完整原文）
+- 貼文 ID 為基於已知上下界之估算值（非官方 Truth Social ID），下次執行時若能存取存檔網站可修正
+- 政府停擺截止日 2026-12-11（週四），請持續監控相關貼文
