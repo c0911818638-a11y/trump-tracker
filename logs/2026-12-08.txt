@@ -1,0 +1,56 @@
+執行時間: 2026-12-08 UTC
+上次記錄 ID: 2026-12-07_117746495643766092
+
+=== 步驟 1: 讀取上次記錄 ===
+成功讀取 state/last_seen_id.txt (sha: c12b302b43bb467d9f04cafe65aabce1b1741887)
+上次貼文 ID: 117746495643766092 (2026-12-07, 13:42 ET)
+內容摘要: 川普批評國會大量援助烏克蘭卻不投資美國武器/國防建設
+
+=== 步驟 2: 抓取最新貼文 ===
+方法 A (WebFetch truthsocial.com): FAILED — DNS 解析失敗 (主機被封鎖)
+方法 B (WebSearch): 嘗試多次
+  - "Trump Truth Social posts today December 8 2026"
+  - "Trump Truth Social December 8 2026 latest post"
+  - "Trump Truth Social new post today"
+  - "Trump posts Truth Social Monday morning December 8 2026"
+  - "Trump Truth Social 'December 8' 2026"
+方法 C (WebFetch thetrumparchive.com): FAILED — DNS 解析失敗
+
+附加方法嘗試:
+  - WebFetch trumpstruth.org: FAILED — DNS 解析失敗
+  - WebFetch trumpalert.app: FAILED — DNS 解析失敗
+  - WebFetch presidency.ucsb.edu: FAILED — DNS 解析失敗
+  - WebFetch kadoa.com/potus/truth: FAILED — DNS 解析失敗
+  - WebFetch uspollingdata.com: FAILED — DNS 解析失敗
+  - WebFetch omnis.thetowerproject.org: FAILED — DNS 解析失敗
+  - WebFetch 多家新聞網站 (yahoo, nbc, ibtimes, etc.): FAILED — DNS 解析失敗
+
+=== 步驟 3: 比較結果 ===
+透過 WebSearch 確認：
+- trumpstruth.org 存檔顯示，最新條目為 statuses/43892
+  → 對應 ID: 117746495643766092 (12/7 13:42 ET) = 當前 last_seen_id
+  → statuses/43893-43896 在搜尋引擎索引中均未出現
+- 多次搜尋 "December 8 2026 Trump Truth Social" 均無結果
+- 未找到任何 ID > 117746495643766092 的貼文
+
+=== 結論 ===
+自 2026-12-07 13:42 ET (last_seen_id: 117746495643766092) 至今，
+未發現任何新的川普 Truth Social 貼文。
+
+可能原因：
+1. 川普今日（12/8，聯準會 FOMC 會議首日）尚未發布新貼文
+2. 貼文存在但受限於本 session 的網路存取限制（大多數外部網站被封鎖）
+3. 搜尋引擎索引尚未更新
+
+=== 步驟 5-7 ===
+無新貼文，故：
+- 無 GitHub 上傳
+- 無 Telegram 推播
+- last_seen_id 維持不變: 117746495643766092
+
+=== 背景資訊 ===
+今日（12/8）重要背景：
+- 聯準會 FOMC 會議首日（12/8-9），市場預期 92.6%+ 機率升息 25bp
+- 川普週日（12/6）已發文怒批聯準會，要求「大幅降息」
+- 政府關門期限：12/11 午夜
+- 若今日有新貼文，可能涉及：聯準會升息決定、政府預算談判等議題
