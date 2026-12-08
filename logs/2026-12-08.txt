@@ -1,0 +1,22 @@
+執行時間：2026-12-08 05:59 UTC
+
+狀態：無新貼文
+
+上次記錄貼文 ID：2026-12-07_117746495643766092
+（trumpstruth.org 狀態 43892 - 國會/烏克蘭貼文，2026-12-07 1:42 PM EST）
+
+檢查方式：
+- truthsocial.com：無法連線（網域未在環境允許清單）
+- thetrumparchive.com：無法連線
+- trumpstruth.org：無法連線（僅能搜尋，無法直接存取）
+- WebSearch：已搜尋 2026-12-08 貼文，最新索引貼文仍為 trumpstruth.org 狀態 43892（2026-12-07 1:42 PM EST）
+
+結論：截至本次執行時間，未發現比 last_seen_id 更新的貼文。
+搜尋引擎可能尚未索引今日（2026-12-08）的最新貼文。
+
+建議：
+若需更可靠的監控，請在環境網路政策中加入以下網域：
+- truthsocial.com
+- trumpstruth.org
+- www.thetrumparchive.com
+- www.presidency.ucsb.edu
