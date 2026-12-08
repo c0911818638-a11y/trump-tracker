@@ -1,0 +1,54 @@
+執行時間: 2026-12-08T02:57:52Z
+上次記錄 ID: 2026-12-07_117746495643766092
+
+=== 步驟 1: 讀取上次記錄 ===
+成功讀取 state/last_seen_id.txt (sha: c12b302b43bb467d9f04cafe65aabce1b1741887)
+上次貼文 ID: 117746495643766092 (2026-12-07)
+（上次追蹤：珍珠港85週年、政府停擺撤軍威脅、批評國會援烏，commit d70315c）
+
+=== 步驟 2: 抓取最新貼文 ===
+方法 A (WebFetch truthsocial.com RSS): FAILED — DNS ENOTFOUND (主機被網路政策封鎖)
+方法 A (WebFetch truthsocial.com API): FAILED — DNS ENOTFOUND
+方法 C (WebFetch thetrumparchive.com): FAILED — DNS ENOTFOUND
+方法 C (WebFetch trumpstruth.org): FAILED — DNS ENOTFOUND
+方法 C (WebFetch trumpalert.app): FAILED — DNS ENOTFOUND
+方法 C (WebFetch uspollingdata.com): FAILED — DNS ENOTFOUND
+方法 C (WebFetch kadoa.com): FAILED — DNS ENOTFOUND
+方法 B (WebSearch 新聞聚合): 成功取得搜尋結果
+  — 新聞媒體 WebFetch (yahoo.com, nbcwashington.com, ibtimes.co.uk, fox5dc.com 等): 均 DNS ENOTFOUND
+
+=== 步驟 3: 比較新舊 ===
+搜尋結果顯示的最新川普 Truth Social 貼文：
+  - 2026-12-07 (週一): 珍珠港85週年紀念 (oann.com 報導)
+  - 2026-12-07 (週一): 政府停擺將迫使撤離歐亞非駐軍 / 停止對烏援助
+    （Axios 報導：貼文時間約 1:23 PM ET 12月7日）
+  - 2026-12-07 (週一): NFL 相關貼文（Sunday Night Football 後）
+  - 2026-12-06 (週日): James Carville 攻擊 ("maximally unattractive")
+  - 2026-12-06 (週日): 紐約市地鐵犯罪 / Mamdani 聯邦干預提議
+
+以上所有貼文均已於前次執行（2026-12-07T21:01:10Z）追蹤完畢（commit d70315c）。
+
+2026-12-08 當日（本次執行時間 02:57 UTC = 21:57 EST 前日）：
+  — 多輪 WebSearch 均未發現 2026-12-08 的新貼文
+  — 推測原因：
+    (a) 本次執行時為 EST 凌晨/深夜，川普尚未發文；
+    (b) 搜尋引擎索引尚未收錄最新貼文；
+    (c) 網路政策封鎖所有可直接確認的來源
+
+**結論：未發現比 ID 117746495643766092 更新的貼文**
+
+=== 步驟 4-5: 無新貼文，不建立分析檔案 ===
+state/last_seen_id.txt 保持不變: 2026-12-07_117746495643766092
+
+=== 步驟 6: Telegram 推播 ===
+無新貼文，不推播 Telegram。
+（備注：api.telegram.org 持續被 egress proxy 以 HTTP 403 封鎖）
+
+=== 步驟 7: LINE 通知 ===
+無新貼文，GitHub Actions 無新觸發。
+
+=== 環境限制備注 ===
+本執行環境網路政策嚴格封鎖幾乎所有外部網站直接 WebFetch 存取（DNS ENOTFOUND）。
+只能透過 WebSearch 搜尋引擎取得快取搜尋摘要資料（可能有數小時延遲）。
+Telegram Bot API (api.telegram.org) 被 egress proxy 以 403 Forbidden 封鎖。
+建議在允許更多外部網域存取的環境中重新執行以取得即時資料。
