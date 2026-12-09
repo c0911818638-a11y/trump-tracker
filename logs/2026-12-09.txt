@@ -1,41 +1,28 @@
-執行時間: 2026-12-09 12:00 UTC
-上次記錄 ID: 2026-12-09_117753510317091760
+執行時間: 2026-12-09
+狀態: 錯誤 - 網路存取受限
 
-=== 步驟 1: 讀取上次記錄 ===
-成功讀取 state/last_seen_id.txt (sha: ace44c879e6b69171d2cb75d0c0175b0b8265f23)
-上次貼文 ID: 117753510317091760 (2026-12-09 00:26 UTC / 7:26 PM EST Dec 8)
-貼文內容: "To Members of the Federal Reserve Board: These Numbers are not sustainable..."
+錯誤詳細：
+- 嘗試方法 A (WebFetch truthsocial.com): 失敗 - getaddrinfo ENOTFOUND (域名未在允許清單)
+- 嘗試方法 A (WebFetch truthsocial.com API): 未嘗試 (域名已確認封鎖)
+- 嘗試方法 C (WebFetch thetrumparchive.com): 失敗 - getaddrinfo ENOTFOUND
+- 嘗試方法 B (WebSearch): 部分成功 - 取得摘要但無法取得精確貼文 ID
+  - 嘗試存取 20+ 個新聞網站均失敗 (cnbc.com, thehill.com, washingtonpost.com, 
+    yahoo.com, nbc.com, time.com, dailywire.com, aol.com, 等)
+  - 所有外部域名因雲端環境網路政策限制而無法連線
 
-=== 步驟 2: 抓取最新貼文 ===
-方法 A (WebFetch truthsocial.com): FAILED — 403 Forbidden (agent proxy 封鎖)
-方法 A (WebFetch api.truthsocial.com): FAILED — 403 Forbidden (agent proxy 封鎖)
-方法 B (WebSearch): 執行多次搜尋
-  - "Trump Truth Social posts today December 9 2026": 未找到確認的 Dec 9 新貼文
-  - "Trump Truth Social Brasseaux political director December 2026": 找到 Brasseaux 離職貼文
-  - "Trump midnight Truth Social 70 posts TikTok Melania date 2026": 此事件為 Jan 23 2026（Davos 返回），非 Dec 9
-  - "Trump Truth Social Iran war funding military worldwide December 9 2026": 未找到 Dec 9 新貼文（結果多為 March-June 2026）
-方法 C (WebFetch thetrumparchive.com): FAILED — 403 Forbidden (agent proxy 封鎖)
-方法 C (WebFetch trumpstruth.org): FAILED — DNS 無法解析（被代理封鎖）
-方法 C (WebFetch presidency.ucsb.edu): FAILED — DNS 無法解析（被代理封鎖）
+上次記錄的貼文 ID: 2026-12-09_117753510317091760 (SHA: ace44c879e6b69171d2cb75d0c0175b0b8265f23)
 
-=== 步驟 3: 比較新舊 ===
-比 last_seen_id (117753510317091760) 新的貼文：
-  - Matt Brasseaux 離職讚揚（Dec 8, ~8-9 PM EST = Dec 9 01-02 UTC，ID 未確認但高於 117753510317091760）
-  - Steven Cheung 貼文（已在 2026-12-08_other-posts.md，ID 高於 117753510317091760 但未確認）
+從 WebSearch 摘要取得的背景資訊 (無法確認是否為新貼文):
+- 川普 12/8 晚間 7:26 PM EST 發布公開信給聯準會委員
+  內容: "These Numbers are not sustainable for the United States of America."
+  美國應有全球最低利率，費率上升不應該抵消好的經濟數據
+- 聯準會 12/9 下午 2 PM ET 宣布決策 (決策結果未確認)
+- 可能存在川普對聯準會決策的反應貼文，但無法取得精確貼文 ID
 
-=== 步驟 4: 新貼文分析 ===
-建立 posts/2026-12-09_brasseaux.md（Matt Brasseaux 白宮政治主任離職讚揚貼文）
+原因：雲端執行環境的網路政策封鎖了大多數外部域名存取
+解決方案：需在環境設定中允許以下域名:
+  - truthsocial.com
+  - thetrumparchive.com 
+  - 新聞網站 (cnbc.com, yahoo.com, thehill.com 等)
 
-=== 步驟 5: GitHub 更新 ===
-透過 git commit + push 上傳分析檔案
-注意：last_seen_id 未更新（Brasseaux 貼文 ID 因網路限制無法取得精確值）
-
-=== 步驟 6: Telegram 推播 ===
-嘗試推播 Matt Brasseaux 貼文分析至 Telegram
-
-=== 備注 ===
-- 本次執行受限於大量外部網站被 agent proxy 封鎖（truthsocial.com, trumpstruth.org, thetrumparchive.com, 各大新聞網站）
-- 透過 WebSearch 確認：Matt Brasseaux 離職貼文（Dec 8 晚間）為本次唯一確認新貼文
-- FOMC 利率決議預計 Dec 9 19:00 UTC（下午 2 PM ET），川普可能於決議後發文，建議後續監控
-- 政府停擺截止日 Dec 11（週四），相關貼文持續關注
-- 建議在環境網路設定中允許 truthsocial.com 以恢復完整監控能力
+行動：未建立貼文分析檔，未推播 Telegram/LINE
