@@ -1,14 +1,14 @@
 # 川普 Truth Social 新貼文
 
 **發布時間：** 2026-12-09 21:21 UTC（下午 4:21 ET）
-**貼文 ID：** 未確認（估計高於 117756659671648986，聯準會宣佈升息後約 2 小時發文）
-**連結：** https://truthsocial.com/@realDonaldTrump
+**貼文 ID：** 117758446023682177
+**連結：** https://truthsocial.com/@realDonaldTrump/posts/117758446023682177
 
 ---
 
 ## 原文
 
-"The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America"
+The Federal Reserve is doing everything possible to kill the potentially Greatest Economy in the History of America. Rather than raising Rates, they should lower them, with all of that tremendous amount of monetary differential being used to pay down debt — Our Interest Costs would be lowered, and our Economy would soar. The amount of this differential is massive. Instead, the Fed says, "The Economy is really strong, let's kill it." They've got the Inflation "yips," and don't realize that SUCCESS does not cause Inflation, STUPIDITY does. LET OUR COUNTRY GROW LIKE NEVER BEFORE! We should pay the lowest Interest Rate in the World, because we keep most of these countries solvent, and even bring them to an elite status. With one swipe of my pen, ending their dependency on us, they would be elite no longer. LOWER INTEREST RATES! President DONALD J. TRUMP
 
 ---
 
@@ -36,4 +36,4 @@
 ---
 
 > 資料來源：WebSearch 搜尋結果彙整（thehill.com、gsmglobalnews.com、nbcnews.com 等）
-> 注意：貼文原文透過多家媒體引用確認，確切 Truth Social ID 因網路限制無法取得；下次執行時建議更新 last_seen_id
+> 貼文完整原文及 ID 117758446023682177 已於 2026-12-09 第三次執行時透過搜尋確認
