@@ -1,0 +1,19 @@
+執行時間: 2026-12-09 UTC
+上次記錄 ID: 2026-12-07_117746495643766092
+
+新發現貼文: 1 則
+1. 貼文 ID: 117753598890885362
+   發布時間: 2026-12-09 00:48 UTC (2026-12-08 19:48 EST)
+   主題: 川普宣布白宮通訊主任Steven Cheung月底離任
+   檔案: posts/2026-12-08_117753598890885362.md
+
+GitHub push: 成功 (branch: claude/affectionate-mendel-gqqbqh)
+新 last_seen_id: 2026-12-08_117753598890885362
+
+Telegram 推播失敗: api.telegram.org 被 egress proxy 封鎖 (HTTP 403)
+LINE 通知: 未觸發（GitHub push 至 dev branch，LINE workflow 僅在 main branch 觸發）
+
+注意:
+- 除確認的 Steven Cheung 貼文外，可能存在其他 2026-12-08 貼文（ID 117752493091325753 等），
+  但無法取得內容（truthsocial.com、多數第三方追蹤網站均被 proxy 封鎖）。
+- 建議考慮讓 LINE 推播 workflow 也在 dev branch 觸發，或將 dev branch 合併至 main。
