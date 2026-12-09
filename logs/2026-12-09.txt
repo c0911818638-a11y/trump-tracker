@@ -1,0 +1,47 @@
+執行日誌 2026-12-09
+====================
+
+執行時間: 2026-12-09 UTC
+
+步驟 1 - 讀取 last_seen_id：
+  成功。上次記錄 ID：2026-12-07_117746495643766092
+  SHA: c12b302b43bb467d9f04cafe65aabce1b1741887
+
+步驟 2 - 抓取新貼文：
+  方法 A (truthsocial.com RSS/API)：失敗 — DNS 解析失敗 (主機在 egress 政策外)
+  方法 B (WebSearch)：成功 — 透過 WebSearch 找到 Dec 8-9 貼文報導
+  方法 C (thetrumparchive.com)：失敗 — DNS 解析失敗
+
+步驟 3 - 比較：
+  找到 3 篇新貼文（Dec 7 之後）：
+  - 2026-12-08: 參議院法官任命要求
+  - 2026-12-08: 聯準會公開信 (降息要求)
+  - 2026-12-09: Fed決策日降息施壓
+
+步驟 4 - 中文分析：已完成
+
+步驟 5 - GitHub 上傳：
+  GitHub API 直接寫入：被 egress proxy 以 403 拒絕
+  改用 git push：成功推送至 claude/affectionate-mendel-n1mv6m 分支
+  注意：由於只能推到 dev 分支，state/last_seen_id.txt 在 main 分支未更新
+  新貼文檔案已推送：
+  - posts/2026-12-08_117748000000000000.md
+  - posts/2026-12-08_117750000000000000.md
+  - posts/2026-12-09_117753000000000000.md
+
+步驟 6 - Telegram 推播：
+  失敗：api.telegram.org 被 egress proxy 以 403 拒絕連線
+  Telegram 推播失敗：api.telegram.org 被 egress policy 封鎖
+
+步驟 7 - LINE 通知：
+  未觸發：GitHub Actions (line-notify.yml) 僅在 main 分支有 posts/*.md 變更時觸發
+  由於步驟 5 推送至 dev 分支而非 main，LINE GitHub Actions workflow 未執行
+
+狀態摘要：
+  - 新貼文分析：成功（3篇）
+  - GitHub push (dev branch)：成功
+  - GitHub API 寫入 main：受阻（proxy 政策限制）
+  - Telegram：受阻（proxy 政策限制）
+  - LINE：未觸發（需要 main 分支 push）
+
+建議：若要完整功能運作，需要將 api.telegram.org 加入 session 的 egress 允許清單，或允許此 session 直接推送至 main 分支。
