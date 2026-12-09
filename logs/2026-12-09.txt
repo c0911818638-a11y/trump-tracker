@@ -1,0 +1,41 @@
+執行時間: 2026-12-09 (UTC) / 2026-12-08 晚間 (EST)
+監控對象: @realDonaldTrump Truth Social
+
+上次記錄 ID: 2026-12-07_117746495643766092
+本次最新 ID: 2026-12-08_117752168005112506
+
+新貼文發現數: 3 則
+
+--- 貼文清單 ---
+
+1. ID: 117750467160510419 (約 05:51 EST)
+   主題: 歐巴馬/Crossfire Hurricane 轉貼
+   檔案: posts/2026-12-08_117750467160510419.md
+
+2. ID: 117750500509776297 (06:40 EST)
+   主題: 司法提名最後機會 (確認 ID)
+   檔案: posts/2026-12-08_117750500509776297.md
+
+3. ID: 117752168005112506 (13:44 EST)
+   主題: 中期選舉席位對比圖表
+   檔案: posts/2026-12-08_117752168005112506.md
+
+--- 步驟執行結果 ---
+
+步驟 1 (讀取 last_seen_id): 成功
+步驟 2 (抓取貼文):
+  - truthsocial.com 直接存取: 失敗 (proxy 403)
+  - thetrumparchive.com: 失敗 (proxy DNS)
+  - WebSearch 搜尋: 成功（找到關鍵貼文資訊）
+步驟 3 (比較新舊): 成功，發現 3 則新貼文
+步驟 4 (中文分析): 成功，建立 3 份分析文件
+步驟 5 (GitHub 上傳):
+  - GitHub API direct: 失敗 (proxy 擋住)
+  - git push (claude/affectionate-mendel-3b2yzn): 成功
+步驟 6 (Telegram 推播): 失敗——api.telegram.org 被 egress proxy 封鎖 (HTTP 403)
+步驟 7 (LINE/GitHub Actions): 已觸發 git push，但 push 目標為 dev branch，LINE workflow 觸發條件待確認
+
+其他發現的 12/08 貼文 (未建立個別分析檔，資訊來自 WebSearch):
+- Ted Cruz/Nvidia 推文 (06:30 EST) - trumpstruth.org status 43894
+- 白宮宴會廳建設進度 (07:04 EST) - trumpstruth.org status 43909
+- Nidal Hasan 恐怖主義聲明 (15:07 EST) - trumpstruth.org status 43912
