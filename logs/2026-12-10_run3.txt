@@ -1,0 +1,25 @@
+執行時間: 2026-12-10 (排程觸發)
+上次記錄的貼文 ID: 2026-12-10_117761711368547254
+
+抓取來源:
+- truthsocial.com: BLOCKED (getaddrinfo ENOTFOUND)
+- trumpstruth.org: BLOCKED (getaddrinfo ENOTFOUND)
+- thetrumparchive.com: BLOCKED (getaddrinfo ENOTFOUND)
+- WebSearch: 成功
+
+新貼文發現: 1 篇
+- ID: 117763600257404139
+- 時間: 2026-12-10 19:12 UTC (下午 2:12 ET)
+- 內容: "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE!"
+- 來源確認: trumpstruth.org/statuses/43930
+
+GitHub 上傳: 成功 (git push to claude/affectionate-mendel-zeedb8)
+- 貼文檔: posts/2026-12-10_117763600257404139_Fed_INSANE.md
+- 狀態更新: state/last_seen_id.txt -> 2026-12-10_117763600257404139
+
+Telegram 推播: 失敗
+- 錯誤: api.telegram.org:443 — connect_rejected, HTTP 403
+- 原因: 此 session 的網路設定不允許連接 api.telegram.org
+- 建議: 在環境設定中允許 api.telegram.org 以啟用 Telegram 推播功能
+
+LINE 通知: 未執行 (GitHub push 推送至開發分支，LINE GitHub Actions 僅監控 main 分支)
