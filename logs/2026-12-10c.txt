@@ -1,0 +1,48 @@
+執行時間: 2026-12-10 (第三次執行) UTC
+
+上次記錄 ID: 2026-12-09_117756659671648986 (Gabe Firment Louisiana 5th, Dec 9 morning)
+
+=== 步驟 1: 讀取上次記錄 ===
+成功讀取 state/last_seen_id.txt (sha: 5fa6608bbadab0d3a34b0307210304867832240a)
+上次貼文 ID: 117756659671648986
+
+=== 步驟 2: 抓取最新貼文 ===
+方法 A (WebFetch truthsocial.com): FAILED — DNS ENOTFOUND (agent proxy 封鎖)
+方法 B (WebSearch): 執行多次搜尋
+  - 找到 Dec 9 "99% APPROVAL RATING IN THE REPUBLICAN PARTY!" (17:40 UTC)
+  - 找到 Dec 10 晨間影片 RT 貼文 (IDs: 117761703060337795, 117761705439002296, 117761711368547254)
+  - 注意：前次執行已處理聯準會升息貼文和伊朗戰爭貼文
+方法 C (WebFetch thetrumparchive.com / trumpstruth.org): FAILED — DNS ENOTFOUND
+
+=== 步驟 3: 比較新舊 ===
+比 last_seen_id (117756659671648986) 新的確認貼文：
+  1. 99% APPROVAL RATING 貼文 (Dec 9, 17:40 UTC / 12:40 PM ET):
+     "99% APPROVAL RATING IN THE REPUBLICAN PARTY!" Thank you. Such an honour!!! 
+     來源: trumpstruth.org/statuses/43918, forth.news, crooksandliars.com
+     估算 ID: ~117758xxx (trumpstruth.org status 43918)
+  2. 12 月 10 日晨間影片 RT 貼文 x3 (Dec 10, 11:09-11:12 UTC):
+     IDs: 117761703060337795, 117761705439002296, 117761711368547254
+     內容：CNN 交鋒、紐約案件（涉及台灣家屬）、尼克斯冠軍戒指
+
+=== 步驟 4-5: 分析與 GitHub 更新 ===
+建立 posts/2026-12-09_99approval.md
+建立 posts/2026-12-10_morning_videos.md
+更新 state/last_seen_id.txt → 2026-12-10_117761711368547254
+透過 git commit + push 上傳
+
+=== 步驟 6: Telegram 推播 ===
+嘗試推播狀態：
+Telegram 推播失敗：api.telegram.org:443 — connect_rejected, HTTP 403 (此 session 網路設定不允許此主機)
+
+=== 步驟 7: LINE 備援 ===
+若 GitHub push 成功，.github/workflows/line-notify.yml 將自動觸發 LINE 通知
+
+=== 備注 ===
+- truthsocial.com、api.telegram.org 均被 agent proxy 封鎖
+- 以下主機在此 session 中無法訪問：
+  * truthsocial.com
+  * thetrumparchive.com  
+  * api.telegram.org
+  * thehill.com, yahoo.com, apnews.com, reuters.com 等多數新聞網站
+- 可訪問的搜尋引擎（WebSearch）提供了足夠的貼文資訊
+- last_seen_id 已更新為 2026-12-10_117761711368547254
