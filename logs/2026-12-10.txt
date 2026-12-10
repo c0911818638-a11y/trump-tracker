@@ -1,0 +1,20 @@
+日期: 2026-12-10
+執行時間: 2026-12-10T01:56:16Z
+上次記錄 ID: 2026-12-09_117756659671648986
+
+錯誤記錄:
+- 方法A: truthsocial.com - ENOTFOUND (網域被 egress 政策封鎖)
+- 方法A: truthsocial.com API endpoint - 同上
+- 方法B: WebSearch 搜尋成功，但找不到 2026-12-10 的具體貼文 ID 或完整內文
+- 方法C: thetrumparchive.com - ENOTFOUND (網域被 egress 政策封鎖)
+- 嘗試其他追蹤網站: trumpalert.app, kadoa.com, tweetstream.io, uspollingdata.com,
+  rollcall.com, yahoo.com, thehill.com, cnbc.com, kiplinger.com,
+  washingtonpost.com, snopes.com, apnews.com, reuters.com, abc.net.au
+  全部被 egress 政策封鎖
+
+結論: 無法取得有效貼文資料，本次執行不產生貼文檔案，不發送通知。
+需要在 session 網路設定中允許以下網域之一才能正常運作:
+  - truthsocial.com
+  - thetrumparchive.com
+  - trumpalert.app
+  - 或其他 Trump Truth Social 追蹤服務網域
