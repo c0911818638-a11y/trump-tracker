@@ -18,4 +18,7 @@
 
 已更新 last_seen_id.txt 至 2026-12-09_117761713045815695
 
-Telegram 推播: 嘗試中（見本次執行）
+Telegram 推播: 失敗 — api.telegram.org:443 被網路政策（egress policy）封鎖（HTTP 403 connect_rejected）
+LINE 通知: GitHub Actions 僅在 push 至 main 分支時觸發；本次推送至 claude/affectionate-mendel-57v7cv，LINE workflow 未觸發
+
+注意: 分析檔案已提交至 dev branch，LINE/Telegram 推播將在 PR 合併至 main 後由 GitHub Actions 自動執行。
