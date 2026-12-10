@@ -1,0 +1,21 @@
+執行時間: 2026-12-10 (UTC) - 第二次執行
+狀態: 發現1則新貼文
+
+搜尋摘要:
+- 嘗試存取 truthsocial.com：ENOTFOUND（網路政策封鎖）
+- 嘗試存取 thetrumparchive.com：ENOTFOUND
+- WebSearch 方法成功找到新貼文
+
+上次已知貼文 ID: 2026-12-09_117756659671648986
+新發現貼文 ID: 2026-12-09_117761713045815695
+
+新貼文摘要:
+1. 2026-12-09_117761713045815695_IranWar-NoDemocrats.md
+   - 發布時間: 2026-12-09 23:58 UTC (6:58 PM ET)
+   - 主題: 川普宣稱美伊戰爭勝利，拒絕民主黨撤軍訴求，重申伊朗核武紅線
+   - 原文: "We're in the process of winning the war with Iran and the Democrats are
+     demanding that we bring home the troops, and quit. Iran can NEVER have a nuclear weapon!"
+
+已更新 last_seen_id.txt 至 2026-12-09_117761713045815695
+
+Telegram 推播: 嘗試中（見本次執行）
