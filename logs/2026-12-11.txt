@@ -32,7 +32,14 @@
 透過 git commit + push 上傳
 
 === 步驟 6: Telegram 推播 ===
-嘗試 Telegram 推播...（見下方結果）
+Telegram 推播失敗：api.telegram.org:443 — connect_rejected, HTTP 403（此 session 網路設定不允許此主機）
+貼文 1 推播未成功（聯準會 INSANE 貼文）
+貼文 2 推播未成功（FED IS KILLING THE MARKET）
+
+=== 步驟 7: LINE 備援 ===
+注意：本 session 推送至 claude/affectionate-mendel-l7wtbd 分支，非 main 分支
+GitHub Actions line-notify.yml 僅在 main 分支觸發，本次推播不會自動發送 LINE
+若需 LINE 通知，需將 claude/affectionate-mendel-l7wtbd 合併至 main
 
 === 市場背景 ===
 道瓊斯指數 2026-12-10 收跌 1,587 點（3.1%），創本年度最大單日跌幅之一
