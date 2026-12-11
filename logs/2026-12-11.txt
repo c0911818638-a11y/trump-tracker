@@ -1,0 +1,20 @@
+日期：2026-12-11
+執行時間：2026-12-11 08:55:56 UTC
+錯誤記錄：
+
+【步驟1】成功讀取上次貼文 ID：2026-12-10_117761711368547254
+  SHA: f588511b180c504d41b7f1861d1d99ec61978666
+
+【步驟2】抓取最新貼文嘗試結果：
+  方法A - https://truthsocial.com/@realDonaldTrump.rss：ENOTFOUND（網域不在 session 允許清單中）
+  方法A - Truth Social API：HTTP 403 被 proxy 擋下
+  方法B - WebSearch 搜尋 Dec 11 2026：無新貼文結果，最新為 Dec 10
+  方法B - 追蹤器網站 (trumpalert.app, uspollingdata.com, kadoa.com, tweetstream.io)：ENOTFOUND
+  方法C - https://www.thetrumparchive.com/：ENOTFOUND
+  方法C - trumpstruth.org：ENOTFOUND
+
+【結論】
+  所有抓取方法均失敗或無法取得 Dec 11 新貼文。
+  網路政策限制：truthsocial.com 及大多數追蹤器未在 session 允許清單中。
+  Web 搜尋結果顯示最新貼文為 Dec 10，與上次記錄的 ID 相符或更早。
+  本次不建立貼文檔，不推播 Telegram。
