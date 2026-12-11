@@ -1,0 +1,28 @@
+# 監控日誌 - 2026-12-11
+
+## 執行時間
+2026-12-11 05:56:14 UTC
+
+## 狀態
+❌ 無法取得貼文
+
+## 錯誤詳情
+
+### 方法 A - Truth Social 直接存取
+- https://truthsocial.com/@realDonaldTrump.rss → 被網路政策封鎖 (connect_rejected, HTTP 403)
+- https://truthsocial.com/api/v1/accounts/107780257626128497/statuses → 被網路政策封鎖
+
+### 方法 B - WebSearch 搜尋
+- 搜尋「Trump Truth Social posts December 11 2026」→ 無 2026-12-11 貼文結果
+- 搜尋結果顯示最新貼文來自 2026-12-10（伊朗戰事）
+
+### 方法 C - 第三方網站
+- truthsocial.com、thetrumparchive.com、trumpstruth.org、kadoa.com、trumpalert.app 等均被封鎖
+
+## 結論
+本次 cloud session 的網路政策封鎖了大多數外部域名，
+無法取得川普最新 Truth Social 貼文。
+目前已記錄的最新貼文 ID：117761711368547254（2026-12-10）
+
+## 建議
+需在 session 網路設定中允許 truthsocial.com 或 thetrumparchive.com
