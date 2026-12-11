@@ -1,0 +1,44 @@
+執行時間: 2026-12-11 (UTC)
+
+上次記錄 ID: 2026-12-10_117761711368547254 (Dec 10 晨間影片第三則：尼克斯冠軍戒指)
+
+=== 步驟 1: 讀取上次記錄 ===
+成功讀取 state/last_seen_id.txt (sha: f588511b180c504d41b7f1861d1d99ec61978666)
+上次貼文 ID: 117761711368547254
+
+=== 步驟 2: 抓取最新貼文 ===
+方法 A (WebFetch truthsocial.com): FAILED — DNS ENOTFOUND (agent proxy 封鎖)
+方法 B (WebSearch): 執行多次搜尋
+  - 找到 Dec 10 晨間 Iran 戰爭 ReTruth (ID: 117761713045815695, ~11:12 UTC)
+  - 找到 Dec 10 晚間「THE FED IS KILLING THE MARKET!!!」(ID: 117764851076599104, 00:30 UTC Dec 11)
+  - Dec 11 貼文：搜尋未發現任何已索引的新貼文（尚早）
+方法 C (WebFetch thetrumparchive.com / trumpstruth.org): FAILED — DNS ENOTFOUND
+
+=== 步驟 3: 比較新舊 ===
+比 last_seen_id (117761711368547254) 新的確認貼文：
+  1. Iran 戰爭 ReTruth (Dec 10, 06:12 AM ET):
+     "RT @realDonaldTrump: We're in the process of winning the war with Iran..."
+     ID: 117761713045815695
+     來源: trumpstruth.org/statuses/43928, 前次搜尋確認
+  2. THE FED IS KILLING THE MARKET!!! (Dec 10, 7:30 PM ET):
+     "THE FED IS KILLING THE MARKET!!! President DJT"
+     ID: 117764851076599104
+     來源: trumpstruth.org/statuses/43931, Daily Beast, GSM News
+
+=== 步驟 4-5: 分析與 GitHub 更新 ===
+建立 posts/2026-12-10_117761713045815695.md (Iran 戰爭 ReTruth)
+建立 posts/2026-12-10_117764851076599104.md (THE FED IS KILLING THE MARKET)
+更新 state/last_seen_id.txt → 2026-12-11_117764851076599104
+透過 git commit + push 上傳
+
+=== 步驟 6: Telegram 推播 ===
+嘗試推播狀態：
+Telegram 推播失敗：api.telegram.org:443 — connect_rejected, HTTP 403 (agent proxy 封鎖)
+
+=== 步驟 7: LINE 備援 ===
+若 GitHub push 成功，.github/workflows/line-notify.yml 將自動觸發 LINE 通知
+
+=== 備注 ===
+- truthsocial.com、api.telegram.org 均被 agent proxy 封鎖（持續問題）
+- 本次找到 2 篇新貼文：伊朗戰爭 ReTruth 和聯準會批評
+- last_seen_id 更新至 2026-12-11_117764851076599104
