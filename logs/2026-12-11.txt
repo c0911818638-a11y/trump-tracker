@@ -1,0 +1,24 @@
+[2026-12-11] 無法取得川普 Truth Social 貼文
+
+嘗試方法：
+1. 方法A WebFetch truthsocial.com -> ENOTFOUND (未在允許的網域中)
+2. 方法B WebSearch 多個關鍵字 -> 只找到 2026-12-10 的貼文，ID 均 <= 上次已知 ID
+3. 方法C WebFetch thetrumparchive.com -> ENOTFOUND
+4. WebFetch trumpstruth.org, trumpalert.app, kadoa.com -> ENOTFOUND
+5. WebFetch 多個新聞來源 (thehill.com, nbcnews.com, thedailybeast.com, 247wallst.com 等) -> 全部 ENOTFOUND
+
+根本原因：雲端執行環境 egress policy 限制大多數外部網域無法存取
+
+上次已知貼文 ID：117761711368547254 (2026-12-10)
+本次未找到比此 ID 更新的貼文
+
+新聞背景（來自 WebSearch 搜尋片段，無法驗證具體貼文 ID）：
+- 川普多次批評聯準會升息，稱其「正在扼殺美國最偉大的經濟」
+- 川普宣布美中貿易休戰將延長（貿易休戰原定 1 月 10 日到期）
+- 川普宣稱美國在伊朗戰爭中「正在獲勝」
+
+建議：在雲端執行環境的網路設定中，將以下網域加入允許清單：
+- truthsocial.com
+- trumpstruth.org
+- thetrumparchive.com
+- trumpalert.app
