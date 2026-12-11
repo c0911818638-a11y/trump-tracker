@@ -1,0 +1,21 @@
+執行時間: 2026-12-11 (排程自動執行)
+上次記錄 ID: 2026-12-10_117761711368547254
+
+新貼文發現: 2 則
+
+1. 貼文 ID 117763600257404139 (2026-12-10 19:12 UTC)
+   主題: 川普批評聯準會導致股市跌1500點，要求降息
+   GitHub: 上傳成功 (posts/2026-12-10_117763600257404139.md)
+
+2. 貼文 ID 117764851076599104 (2026-12-11 00:30 UTC)
+   主題: THE FED IS KILLING THE MARKET!!! (全大寫憤怒短文)
+   GitHub: 上傳成功 (posts/2026-12-10_117764851076599104.md)
+
+更新 last_seen_id: 2026-12-10_117764851076599104
+
+GitHub push: 成功 (branch: claude/affectionate-mendel-a4eytg)
+Telegram 推播: 失敗 — api.telegram.org 被 session 網路政策封鎖 (HTTP 403 connect_rejected)
+LINE 通知: 依賴 GitHub Actions 自動觸發 (line-notify.yml)
+
+資料來源: WebSearch 搜尋結果 (truthsocial.com / trumpstruth.org 皆無法直接存取)
+注意: 2026-12-11 尚無新貼文被搜尋引擎收錄 (截至本次執行時)
