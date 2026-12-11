@@ -1,0 +1,24 @@
+[2026-12-11] 監控執行摘要
+=======================
+執行時間: 2026-12-11 (UTC)
+上次記錄貼文 ID: 2026-12-10_117761711368547254
+
+抓取結果:
+- 方法 A (WebFetch truthsocial.com): 失敗 — 網域被 egress 政策封鎖 (ENOTFOUND)
+- 方法 B (WebSearch): 執行成功，但未找到 2026-12-11 的新貼文
+  - 搜尋結果顯示最新貼文為 2026-12-10，ID: 117761711368547254（與 last_seen_id 相同）
+  - 多個聚合網站 (trumpalert.app, trumpstruth.org, kadoa.com, uspollingdata.com) 均被網域政策封鎖
+- 方法 C (WebFetch thetrumparchive.com): 失敗 — 網域被 egress 政策封鎖 (ENOTFOUND)
+
+結論:
+- 無新貼文（比 ID 117761711368547254 更新的貼文未被索引或尚未發布）
+- 注意：由於 truthsocial.com 直接存取受阻，可能存在尚未被搜尋引擎索引的最新貼文
+- 未執行 GitHub 貼文上傳（無新貼文）
+- 未執行 Telegram 推播（無新貼文）
+- last_seen_id.txt 維持不變
+
+建議：在此 cloud session 中開放以下網域以提升抓取成功率：
+  - truthsocial.com
+  - thetrumparchive.com
+  - trumpstruth.org
+  - trumpalert.app
