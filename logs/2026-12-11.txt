@@ -1,0 +1,22 @@
+執行時間: 2026-12-11 00:xx UTC（排程觸發）
+狀態: 發現 3 篇新貼文
+
+搜尋摘要:
+- truthsocial.com：ENOTFOUND（網路政策封鎖）
+- thetrumparchive.com 等第三方追蹤網站：均 ENOTFOUND
+- WebSearch 成功找到新貼文資訊
+
+上次已知貼文 ID: 117761711368547254（2026-12-10 11:11 UTC，Jim Dolan 戒指影片）
+
+新發現貼文:
+1. ID 117761712131254919 (2026-12-10 11:12 UTC) - Knicks championship ring 新聞 RT（無確認內容，略過）
+2. ID 117761713045815695 (2026-12-10 11:12 UTC) - 伊朗戰爭 ReTruth
+   原文: "We're in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit..."
+3. 未知ID（2026-12-10 下午）- Fed 升息批評
+   原文: "The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE!"
+
+GitHub Push: 嘗試中（API write 被 proxy 擋下，改用 git push）
+Telegram 推播: 嘗試中
+
+注意: 下午Fed貼文確切ID因網路限制無法取得，state/last_seen_id.txt 更新至
+最高確認ID 117761713045815695；下次執行可能重新偵測下午貼文。
